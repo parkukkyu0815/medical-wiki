@@ -1,0 +1,1178 @@
+{
+ "note": "plausible은 입력 오류 탐지용 한계이며 정상 범위가 아니다. LOINC 코드 고지는 DATA_LICENSES.md 참조.",
+ "tests": [
+  {
+   "key": "hemoglobin",
+   "ko": "혈색소",
+   "en": "Hemoglobin",
+   "abbr": "Hb",
+   "unit": "g/dL",
+   "units": {
+    "g/dL": {
+     "factor": "1"
+    },
+    "g/L": {
+     "factor": "0.1"
+    }
+   },
+   "plausible": [
+    "2",
+    "25"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "헤모글로빈",
+    "HGB",
+    "혈색소량"
+   ],
+   "loinc": {
+    "code": "718-7",
+    "display": "Hemoglobin [Mass/volume] in Blood",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "hematocrit",
+   "ko": "적혈구용적률",
+   "en": "Hematocrit",
+   "abbr": "Hct",
+   "unit": "%",
+   "units": {
+    "%": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "5",
+    "75"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "헤마토크릿"
+   ]
+  },
+  {
+   "key": "wbc",
+   "ko": "백혈구수",
+   "en": "White blood cell count",
+   "abbr": "WBC",
+   "unit": "10*3/uL",
+   "units": {
+    "10*3/uL": {
+     "factor": "1"
+    },
+    "10*9/L": {
+     "factor": "1"
+    },
+    "/uL": {
+     "factor": "0.001"
+    }
+   },
+   "plausible": [
+    "0.1",
+    "500"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "백혈구"
+   ]
+  },
+  {
+   "key": "platelet",
+   "ko": "혈소판수",
+   "en": "Platelet count",
+   "abbr": "PLT",
+   "unit": "10*3/uL",
+   "units": {
+    "10*3/uL": {
+     "factor": "1"
+    },
+    "10*9/L": {
+     "factor": "1"
+    },
+    "/uL": {
+     "factor": "0.001"
+    }
+   },
+   "plausible": [
+    "1",
+    "3000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "혈소판"
+   ]
+  },
+  {
+   "key": "ferritin",
+   "ko": "페리틴",
+   "en": "Ferritin",
+   "abbr": "",
+   "unit": "ng/mL",
+   "units": {
+    "ng/mL": {
+     "factor": "1"
+    },
+    "ug/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "0.5",
+    "100000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "저장철",
+    "Ferritin"
+   ],
+   "loinc": {
+    "code": "2276-4",
+    "display": "Ferritin [Mass/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "glucose_fasting",
+   "ko": "공복혈당",
+   "en": "Fasting glucose",
+   "abbr": "FBS",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "18.016"
+    }
+   },
+   "plausible": [
+    "10",
+    "1500"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "공복 혈당",
+    "FPG",
+    "식전혈당"
+   ]
+  },
+  {
+   "key": "glucose_random",
+   "ko": "임의혈당",
+   "en": "Random glucose",
+   "abbr": "",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "18.016"
+    }
+   },
+   "plausible": [
+    "10",
+    "2000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "수시혈당"
+   ]
+  },
+  {
+   "key": "hba1c",
+   "ko": "당화혈색소",
+   "en": "Hemoglobin A1c",
+   "abbr": "HbA1c",
+   "unit": "%",
+   "units": {
+    "%": {
+     "factor": "1"
+    },
+    "mmol/mol": {
+     "factor": "0.09148",
+     "offset": "2.152"
+    }
+   },
+   "plausible": [
+    "3",
+    "20"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "당화헤모글로빈",
+    "A1C"
+   ],
+   "loinc": {
+    "code": "4548-4",
+    "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "total_cholesterol",
+   "ko": "총콜레스테롤",
+   "en": "Total cholesterol",
+   "abbr": "TC",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "38.67"
+    }
+   },
+   "plausible": [
+    "30",
+    "1500"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "콜레스테롤"
+   ]
+  },
+  {
+   "key": "ldl_cholesterol",
+   "ko": "LDL 콜레스테롤",
+   "en": "LDL cholesterol",
+   "abbr": "LDL-C",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "38.67"
+    }
+   },
+   "plausible": [
+    "5",
+    "1200"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "LDL",
+    "저밀도지단백콜레스테롤"
+   ]
+  },
+  {
+   "key": "hdl_cholesterol",
+   "ko": "HDL 콜레스테롤",
+   "en": "HDL cholesterol",
+   "abbr": "HDL-C",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "38.67"
+    }
+   },
+   "plausible": [
+    "3",
+    "250"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "HDL",
+    "고밀도지단백콜레스테롤"
+   ]
+  },
+  {
+   "key": "triglyceride",
+   "ko": "중성지방",
+   "en": "Triglyceride",
+   "abbr": "TG",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "88.57"
+    }
+   },
+   "plausible": [
+    "10",
+    "12000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "트리글리세라이드"
+   ]
+  },
+  {
+   "key": "creatinine",
+   "ko": "크레아티닌",
+   "en": "Creatinine",
+   "abbr": "Cr",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "umol/L": {
+     "factor": "0.011312"
+    }
+   },
+   "plausible": [
+    "0.1",
+    "40"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "혈청 크레아티닌",
+    "SCr"
+   ],
+   "loinc": {
+    "code": "2160-0",
+    "display": "Creatinine [Mass/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "egfr",
+   "ko": "추정사구체여과율",
+   "en": "Estimated GFR",
+   "abbr": "eGFR",
+   "unit": "mL/min/{1.73_m2}",
+   "units": {
+    "mL/min/{1.73_m2}": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "1",
+    "200"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "사구체여과율",
+    "신사구체여과율"
+   ]
+  },
+  {
+   "key": "bun",
+   "ko": "혈액요소질소",
+   "en": "Blood urea nitrogen",
+   "abbr": "BUN",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "2.801"
+    }
+   },
+   "plausible": [
+    "1",
+    "300"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "요소질소"
+   ]
+  },
+  {
+   "key": "uric_acid",
+   "ko": "요산",
+   "en": "Uric acid",
+   "abbr": "UA",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "umol/L": {
+     "factor": "0.016812"
+    }
+   },
+   "plausible": [
+    "0.2",
+    "40"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": []
+  },
+  {
+   "key": "sodium",
+   "ko": "나트륨",
+   "en": "Sodium",
+   "abbr": "Na",
+   "unit": "mmol/L",
+   "units": {
+    "mmol/L": {
+     "factor": "1"
+    },
+    "meq/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "90",
+    "200"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "소디움"
+   ],
+   "loinc": {
+    "code": "2951-2",
+    "display": "Sodium [Moles/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "potassium",
+   "ko": "칼륨",
+   "en": "Potassium",
+   "abbr": "K",
+   "unit": "mmol/L",
+   "units": {
+    "mmol/L": {
+     "factor": "1"
+    },
+    "meq/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "1",
+    "12"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "포타슘"
+   ],
+   "loinc": {
+    "code": "2823-3",
+    "display": "Potassium [Moles/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "calcium",
+   "ko": "칼슘",
+   "en": "Calcium",
+   "abbr": "Ca",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "mmol/L": {
+     "factor": "4.008"
+    }
+   },
+   "plausible": [
+    "3",
+    "25"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "총칼슘"
+   ]
+  },
+  {
+   "key": "ast",
+   "ko": "AST",
+   "en": "Aspartate aminotransferase",
+   "abbr": "AST",
+   "unit": "U/L",
+   "units": {
+    "U/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "1",
+    "30000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "SGOT",
+    "아스파르테이트아미노전이효소"
+   ]
+  },
+  {
+   "key": "alt",
+   "ko": "ALT",
+   "en": "Alanine aminotransferase",
+   "abbr": "ALT",
+   "unit": "U/L",
+   "units": {
+    "U/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "1",
+    "30000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "SGPT",
+    "알라닌아미노전이효소"
+   ],
+   "loinc": {
+    "code": "1742-6",
+    "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "ggt",
+   "ko": "감마지티피",
+   "en": "Gamma-glutamyl transferase",
+   "abbr": "GGT",
+   "unit": "U/L",
+   "units": {
+    "U/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "1",
+    "10000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "감마GTP",
+    "γ-GTP",
+    "r-GTP"
+   ]
+  },
+  {
+   "key": "total_bilirubin",
+   "ko": "총빌리루빈",
+   "en": "Total bilirubin",
+   "abbr": "",
+   "unit": "mg/dL",
+   "units": {
+    "mg/dL": {
+     "factor": "1"
+    },
+    "umol/L": {
+     "factor": "0.05847"
+    }
+   },
+   "plausible": [
+    "0.05",
+    "80"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "빌리루빈"
+   ]
+  },
+  {
+   "key": "albumin",
+   "ko": "알부민",
+   "en": "Albumin",
+   "abbr": "Alb",
+   "unit": "g/dL",
+   "units": {
+    "g/dL": {
+     "factor": "1"
+    },
+    "g/L": {
+     "factor": "0.1"
+    }
+   },
+   "plausible": [
+    "0.5",
+    "8"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": []
+  },
+  {
+   "key": "crp",
+   "ko": "C-반응단백",
+   "en": "C-reactive protein",
+   "abbr": "CRP",
+   "unit": "mg/L",
+   "units": {
+    "mg/L": {
+     "factor": "1"
+    },
+    "mg/dL": {
+     "factor": "10"
+    }
+   },
+   "plausible": [
+    "0.01",
+    "700"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "씨알피",
+    "C반응단백"
+   ],
+   "loinc": {
+    "code": "1988-5",
+    "display": "C reactive protein [Mass/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "hs_crp",
+   "ko": "고감도 C-반응단백",
+   "en": "High-sensitivity CRP",
+   "abbr": "hs-CRP",
+   "unit": "mg/L",
+   "units": {
+    "mg/L": {
+     "factor": "1"
+    },
+    "mg/dL": {
+     "factor": "10"
+    }
+   },
+   "plausible": [
+    "0.01",
+    "700"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "고감도CRP"
+   ],
+   "loinc": {
+    "code": "30522-7",
+    "display": "C reactive protein [Mass/volume] in Serum or Plasma by High sensitivity method",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "esr",
+   "ko": "적혈구침강속도",
+   "en": "Erythrocyte sedimentation rate",
+   "abbr": "ESR",
+   "unit": "mm/h",
+   "units": {
+    "mm/h": {
+     "factor": "1"
+    },
+    "mm/hr": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "0",
+    "200"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": []
+  },
+  {
+   "key": "tsh",
+   "ko": "갑상선자극호르몬",
+   "en": "Thyrotropin",
+   "abbr": "TSH",
+   "unit": "uIU/mL",
+   "units": {
+    "uIU/mL": {
+     "factor": "1"
+    },
+    "mIU/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "0.001",
+    "1000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "갑상샘자극호르몬"
+   ],
+   "loinc": {
+    "code": "3016-3",
+    "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "free_t4",
+   "ko": "유리 티록신",
+   "en": "Free thyroxine",
+   "abbr": "fT4",
+   "unit": "ng/dL",
+   "units": {
+    "ng/dL": {
+     "factor": "1"
+    },
+    "pmol/L": {
+     "factor": "0.0777"
+    }
+   },
+   "plausible": [
+    "0.05",
+    "15"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "유리T4",
+    "Free T4"
+   ],
+   "loinc": {
+    "code": "3024-7",
+    "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "vitamin_d",
+   "ko": "25-OH 비타민 D",
+   "en": "25-hydroxyvitamin D",
+   "abbr": "25(OH)D",
+   "unit": "ng/mL",
+   "units": {
+    "ng/mL": {
+     "factor": "1"
+    },
+    "nmol/L": {
+     "factor": "0.4006"
+    }
+   },
+   "plausible": [
+    "1",
+    "300"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "비타민D",
+    "비타민 D"
+   ]
+  },
+  {
+   "key": "d_dimer",
+   "ko": "D-이합체",
+   "en": "D-dimer",
+   "abbr": "",
+   "unit": "ug/mL{FEU}",
+   "units": {
+    "ug/mL{FEU}": {
+     "factor": "1"
+    },
+    "mg/L{FEU}": {
+     "factor": "1"
+    },
+    "ng/mL{FEU}": {
+     "factor": "0.001"
+    }
+   },
+   "plausible": [
+    "0.01",
+    "200"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": [
+    "디다이머",
+    "D-dimer"
+   ]
+  },
+  {
+   "key": "nt_probnp",
+   "ko": "NT-proBNP",
+   "en": "N-terminal pro-BNP",
+   "abbr": "NT-proBNP",
+   "unit": "pg/mL",
+   "units": {
+    "pg/mL": {
+     "factor": "1"
+    },
+    "ng/L": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "1",
+    "200000"
+   ],
+   "specimen": "blood",
+   "group": "lab",
+   "synonyms": []
+  },
+  {
+   "key": "urine_acr",
+   "ko": "요 알부민/크레아티닌비",
+   "en": "Urine albumin-to-creatinine ratio",
+   "abbr": "ACR",
+   "unit": "mg/g",
+   "units": {
+    "mg/g": {
+     "factor": "1"
+    },
+    "mg/mmol": {
+     "factor": "8.840"
+    }
+   },
+   "plausible": [
+    "0.1",
+    "30000"
+   ],
+   "specimen": "urine",
+   "group": "lab",
+   "synonyms": [
+    "UACR"
+   ]
+  },
+  {
+   "key": "sbp",
+   "ko": "수축기혈압",
+   "en": "Systolic blood pressure",
+   "abbr": "SBP",
+   "unit": "mm[Hg]",
+   "units": {
+    "mm[Hg]": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "40",
+    "300"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": [
+    "최고혈압",
+    "수축기 혈압"
+   ],
+   "loinc": {
+    "code": "8480-6",
+    "display": "Systolic blood pressure",
+    "verified_by": "LOINC 2.83 subset (dismech@800e4a3f)"
+   }
+  },
+  {
+   "key": "dbp",
+   "ko": "이완기혈압",
+   "en": "Diastolic blood pressure",
+   "abbr": "DBP",
+   "unit": "mm[Hg]",
+   "units": {
+    "mm[Hg]": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "20",
+    "200"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": [
+    "최저혈압",
+    "이완기 혈압"
+   ]
+  },
+  {
+   "key": "heart_rate",
+   "ko": "심박수",
+   "en": "Heart rate",
+   "abbr": "HR",
+   "unit": "/min",
+   "units": {
+    "/min": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "20",
+    "350"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": [
+    "맥박",
+    "맥박수"
+   ]
+  },
+  {
+   "key": "spo2",
+   "ko": "산소포화도",
+   "en": "Oxygen saturation",
+   "abbr": "SpO2",
+   "unit": "%",
+   "units": {
+    "%": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "30",
+    "100"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": []
+  },
+  {
+   "key": "body_weight",
+   "ko": "체중",
+   "en": "Body weight",
+   "abbr": "",
+   "unit": "kg",
+   "units": {
+    "kg": {
+     "factor": "1"
+    },
+    "[lb_av]": {
+     "factor": "0.45359237"
+    }
+   },
+   "plausible": [
+    "1",
+    "400"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": [
+    "몸무게"
+   ]
+  },
+  {
+   "key": "bmi",
+   "ko": "체질량지수",
+   "en": "Body mass index",
+   "abbr": "BMI",
+   "unit": "kg/m2",
+   "units": {
+    "kg/m2": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "8",
+    "100"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": []
+  },
+  {
+   "key": "waist",
+   "ko": "허리둘레",
+   "en": "Waist circumference",
+   "abbr": "",
+   "unit": "cm",
+   "units": {
+    "cm": {
+     "factor": "1"
+    },
+    "[in_i]": {
+     "factor": "2.54"
+    }
+   },
+   "plausible": [
+    "30",
+    "250"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": []
+  },
+  {
+   "key": "body_temperature",
+   "ko": "체온",
+   "en": "Body temperature",
+   "abbr": "BT",
+   "unit": "Cel",
+   "units": {
+    "Cel": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "25",
+    "45"
+   ],
+   "specimen": "none",
+   "group": "vital",
+   "synonyms": []
+  },
+  {
+   "key": "ahi",
+   "ko": "무호흡저호흡지수",
+   "en": "Apnea-hypopnea index",
+   "abbr": "AHI",
+   "unit": "/h",
+   "units": {
+    "/h": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "0",
+    "200"
+   ],
+   "specimen": "none",
+   "group": "function",
+   "synonyms": [
+    "수면무호흡지수"
+   ]
+  },
+  {
+   "key": "lvef",
+   "ko": "좌심실박출률",
+   "en": "Left ventricular ejection fraction",
+   "abbr": "LVEF",
+   "unit": "%",
+   "units": {
+    "%": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "5",
+    "90"
+   ],
+   "specimen": "none",
+   "group": "function",
+   "synonyms": [
+    "박출률",
+    "심박출률"
+   ]
+  },
+  {
+   "key": "reflux_time",
+   "ko": "정맥 역류 시간",
+   "en": "Venous reflux time",
+   "abbr": "",
+   "unit": "s",
+   "units": {
+    "s": {
+     "factor": "1"
+    },
+    "ms": {
+     "factor": "0.001"
+    }
+   },
+   "plausible": [
+    "0",
+    "30"
+   ],
+   "specimen": "none",
+   "group": "function",
+   "synonyms": [
+    "역류시간"
+   ]
+  },
+  {
+   "key": "abi",
+   "ko": "발목상완지수",
+   "en": "Ankle-brachial index",
+   "abbr": "ABI",
+   "unit": "1",
+   "units": {
+    "1": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "0.1",
+    "3"
+   ],
+   "specimen": "none",
+   "group": "function",
+   "synonyms": [
+    "발목상완혈압지수"
+   ]
+  },
+  {
+   "key": "orthostatic_hr_increase",
+   "ko": "기립 시 심박수 증가",
+   "en": "Orthostatic heart rate increase",
+   "abbr": "",
+   "unit": "/min",
+   "units": {
+    "/min": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "-50",
+    "150"
+   ],
+   "specimen": "none",
+   "group": "function",
+   "synonyms": [
+    "기립심박수증가"
+   ]
+  },
+  {
+   "key": "orthostatic_sbp_drop",
+   "ko": "기립 시 수축기혈압 감소",
+   "en": "Orthostatic systolic BP drop",
+   "abbr": "",
+   "unit": "mm[Hg]",
+   "units": {
+    "mm[Hg]": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "-80",
+    "150"
+   ],
+   "specimen": "none",
+   "group": "function",
+   "synonyms": []
+  },
+  {
+   "key": "orthostatic_dbp_drop",
+   "ko": "기립 시 이완기혈압 감소",
+   "en": "Orthostatic diastolic BP drop",
+   "abbr": "",
+   "unit": "mm[Hg]",
+   "units": {
+    "mm[Hg]": {
+     "factor": "1"
+    }
+   },
+   "plausible": [
+    "-60",
+    "100"
+   ],
+   "specimen": "none",
+   "group": "function",
+   "synonyms": []
+  }
+ ]
+}
