@@ -1,4 +1,61 @@
 {
   "retracted": {},
-  "corrected": {}
+  "corrected": {
+    "29509871": [
+      {
+        "type": "ErratumIn",
+        "pmid": "29677283"
+      }
+    ],
+    "32749493": [
+      {
+        "type": "ErratumIn",
+        "pmid": "33231645"
+      }
+    ],
+    "36049498": [
+      {
+        "type": "ErratumIn",
+        "pmid": "36216002"
+      }
+    ],
+    "38828931": [
+      {
+        "type": "ErratumIn",
+        "pmid": "39679956"
+      },
+      {
+        "type": "ErratumIn",
+        "pmid": "40464739"
+      }
+    ],
+    "39885176": [
+      {
+        "type": "ErratumIn",
+        "pmid": "40691448"
+      }
+    ],
+    "40526155": [
+      {
+        "type": "ErratumIn",
+        "pmid": "41006711"
+      }
+    ],
+    "40900603": [
+      {
+        "type": "ErratumIn",
+        "pmid": "40952747"
+      },
+      {
+        "type": "ErratumIn",
+        "pmid": "40986422"
+      }
+    ],
+    "41824590": [
+      {
+        "type": "ErratumIn",
+        "pmid": "43123511"
+      }
+    ]
+  }
 }

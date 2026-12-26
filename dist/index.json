@@ -2901,7 +2901,16 @@
   }
  },
  "retracted_pmids": [],
- "corrected_pmids": [],
+ "corrected_pmids": [
+  "29509871",
+  "32749493",
+  "36049498",
+  "38828931",
+  "39885176",
+  "40526155",
+  "40900603",
+  "41824590"
+ ],
  "counts": {
   "docs": 59,
   "claims": 390,
@@ -2913,5 +2922,5 @@
   "doctors_verified": 1020,
   "devices_verified": 3
  },
- "content_sha256": "b54c01acd3d15edea56d42f8d00dfbd2aadbecea11ff829d167afe2d231d9daa"
+ "content_sha256": "4c0bc5feff47ec06ea6f348b1a40ad04dfca2115efcc01453acb0db596e25b95"
 }

@@ -2016,6 +2016,3538 @@
       "priority": 1,
       "found_on": "2026-12-26",
       "status": "open"
+    },
+    {
+      "key": "43116945:새 근거",
+      "pmid": "43116945",
+      "title": "Readiness-Based Nursing Assessment for Risk-Stratified Mobilization After Lumbar Fusion in a Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116945/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "premature-beats"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43241950:새 근거",
+      "pmid": "43241950",
+      "title": "Diagnostic performance of artificial intelligence algorithms in predicting atrial fibrillation from sinus-rhythm electrocardiograms: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241950/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43193861:새 근거",
+      "pmid": "43193861",
+      "title": "Preprocedural neutrophil-to-lymphocyte ratio and recurrence after atrial fibrillation ablation: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193861/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43187137:새 근거",
+      "pmid": "43187137",
+      "title": "Antithrombotic Therapy in Patients With Atrial Fibrillation After TAVR: A Prespecified Analysis of ENVISAGE-TAVI AF.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187137/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43179639:새 근거",
+      "pmid": "43179639",
+      "title": "Long-term exposure to fine particulate matter (PM2.5) and incident atrial fibrillation in adults: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179639/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43173364:새 근거",
+      "pmid": "43173364",
+      "title": "SGLT2 inhibitors and post-ablation atrial fibrillation recurrence and cardiac remodeling in patients with atrial fibrillation and type 2 diabetes mellitus: a cohort study and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173364/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "atrial-fibrillation",
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43162289:새 근거",
+      "pmid": "43162289",
+      "title": "P Wave Markers for Incident Atrial Fibrillation After Acute Myocardial Infarction: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162289/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43160334:새 근거",
+      "pmid": "43160334",
+      "title": "Postcardioversion P-Wave Morphology and Early Recurrence of Atrial Fibrillation: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160334/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43155502:새 근거",
+      "pmid": "43155502",
+      "title": "Differential impact of catheter ablation across heart failure phenotypes in atrial fibrillation: a grade assessed systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155502/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "echocardiography",
+        "heart-failure",
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43144762:새 근거",
+      "pmid": "43144762",
+      "title": "Cryoballoon vs. radiofrequency ablation: cardiac sympathetic activity in paroxysmal atrial fibrillation with and without heart failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144762/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43140233:새 근거",
+      "pmid": "43140233",
+      "title": "SGLT2 Inhibitors After Catheter Ablation for Atrial Fibrillation: A Reconstructed Kaplan-Meier Individual Patient Data and Trial Sequential Meta-Analysis of Randomized Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140233/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "heart-failure",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43140225:새 근거",
+      "pmid": "43140225",
+      "title": "Age-specific outcomes of edoxaban monotherapy versus dual antithrombotic therapy in patients with atrial fibrillation and stable coronary artery disease: a secondary analysis of the EPIC-CAD randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140225/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43139045:새 근거",
+      "pmid": "43139045",
+      "title": "New-onset atrial fibrillation in the intensive care unit and its long-term outcomes: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139045/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43134158:새 근거",
+      "pmid": "43134158",
+      "title": "Effects of lifestyle and risk factor management on new-onset or recurrent atrial fibrillation: a meta-analysis by the EHRA Scientific Initiatives Committee.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134158/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "heart-failure",
+        "hypertension",
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43132321:새 근거",
+      "pmid": "43132321",
+      "title": "Habitual physical activity and risk of mortality and adverse clinical outcomes in patients with atrial fibrillation: A systematic review and meta-analysis of 62,141 participants.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132321/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "heart-failure",
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43126528:새 근거",
+      "pmid": "43126528",
+      "title": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126528/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43120456:새 근거",
+      "pmid": "43120456",
+      "title": "Risk factors for new-onset atrial fibrillation after percutaneous coronary intervention: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120456/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43114862:새 근거",
+      "pmid": "43114862",
+      "title": "Efficacy and Safety of Vernakalant for Cardioversion of Atrial Fibrillation (AF): A Meta-Analysis of Randomized Controlled Trials (RCTs).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114862/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43102007:새 근거",
+      "pmid": "43102007",
+      "title": "Direct Oral Anticoagulants Versus Warfarin According to Antiplatelet Therapy Use in Atrial Fibrillation: A Patient-Level Meta-Analysis of 4 Randomized Trials From COMBINE-AF.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102007/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43089979:새 근거",
+      "pmid": "43089979",
+      "title": "Circulating MicroRNAs as Molecular Biomarkers of Atrial Fibrillation Recurrence After Catheter Ablation: A Systematic Review and Candidate-Centered Evidence Map.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43089979/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43237762:새 근거",
+      "pmid": "43237762",
+      "title": "The Effects of Slow-Breathing Interventions on Blood Pressure Parameters in Adults with Hypertension: A Systematic Review with Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237762/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43231507:새 근거",
+      "pmid": "43231507",
+      "title": "Creating a Stakeholder-Engaged, Pragmatic Randomized Controlled Trial: Patient Intervention Design Study of the CHARMED Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231507/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43226181:새 근거",
+      "pmid": "43226181",
+      "title": "Effects of Vagus Nerve Stimulation on Hypertension: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226181/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension",
+        "heart-rate-variability"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43218230:새 근거",
+      "pmid": "43218230",
+      "title": "Switching From Different Antihypertensives to a Triple Combination Polypill.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218230/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43217647:새 근거",
+      "pmid": "43217647",
+      "title": "[Changes in cardiorespiratory function in arterial hypertension depending on the muscle mass involved in aerobic exercise (a randomized controlled trial)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217647/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43210545:새 근거",
+      "pmid": "43210545",
+      "title": "Quality Improvement Collaborative for Pediatric Hypertension Care: A Stepped-Wedge, Cluster-Randomized Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210545/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43209051:새 근거",
+      "pmid": "43209051",
+      "title": "Isometric Exercise Training for Blood Pressure Reduction: A Systematic Review With Evidence Mapping of Mechanisms and Research Gaps.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209051/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "blood-pressure-on-standing",
+        "hypertension",
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43203477:새 근거",
+      "pmid": "43203477",
+      "title": "Food-Is-Medicine Intervention for DASH Adherence and Blood Pressure: The THRIVE Pilot Randomized Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203477/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43203028:새 근거",
+      "pmid": "43203028",
+      "title": "The Burden of Hypertension among Adults in Angola: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203028/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200373:새 근거",
+      "pmid": "43200373",
+      "title": "Effect of interval aquatic exercise on cardiovascular and salivary nitrite acute responses in hypertensive postmenopausal women.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200373/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43193926:새 근거",
+      "pmid": "43193926",
+      "title": "Acute pharmacologic treatment versus observation for severe asymptomatic hypertension in emergency and acute care settings: a systematic review of short-term outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193926/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43193920:새 근거",
+      "pmid": "43193920",
+      "title": "Ibuprofen and postpartum blood pressure: revisiting safety in hypertensive disorders of pregnancy - a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193920/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43188052:새 근거",
+      "pmid": "43188052",
+      "title": "Low-dose combination antihypertensive therapy versus standard therapy in adults with hypertension: a systematic review and meta-analysis of randomized controlled trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188052/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43182493:새 근거",
+      "pmid": "43182493",
+      "title": "Effects of Tai Chi and high-intensity interval training on blood pressure control: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182493/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43175065:새 근거",
+      "pmid": "43175065",
+      "title": "Synthesising Evidence on the Relationship Between Genetics, Diet and Blood Pressure: A Systematic Review of Observational and Intervention Studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175065/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43172302:새 근거",
+      "pmid": "43172302",
+      "title": "Hypertensive choroidopathy and ocular manifestations: A systematic review of case reports on clinical presentation, imaging, pathophysiology, and management.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172302/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43171616:새 근거",
+      "pmid": "43171616",
+      "title": "Beyond Blood Pressure: A Systematic Review of the Effects of Antihypertensive Drug Classes on Endothelial-Related Outcomes and Arterial Stiffness in Adults with Hypertension.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171616/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43171095:새 근거",
+      "pmid": "43171095",
+      "title": "Hypertension Management Among People Living With HIV: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171095/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43162433:새 근거",
+      "pmid": "43162433",
+      "title": "Effects of Sacubitril/Valsartan on Cardiac Remodeling in Hypertensive Patients Without Reduced Ejection Fraction: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162433/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43156113:새 근거",
+      "pmid": "43156113",
+      "title": "Effects of Monoglucosyl Rutin on Systolic Blood Pressure: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156113/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43150079:새 근거",
+      "pmid": "43150079",
+      "title": "Balloon pulmonary angioplasty combined with riociguat for the treatment of inoperable chronic thromboembolic pulmonary hypertension (PRACTICE study).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150079/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43148037:새 근거",
+      "pmid": "43148037",
+      "title": "[Prevalence and factors associated with arterial hypertension in Mexico's indigenous population: a systematic review].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148037/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43146733:새 근거",
+      "pmid": "43146733",
+      "title": "Ophthalmic artery Doppler in the postpartum period after hypertensive disorders of pregnancy: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146733/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43139011:새 근거",
+      "pmid": "43139011",
+      "title": "Home-based heat therapy in postmenopausal women with hypertension. II. Effect on peripheral vascular function.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139011/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43136134:새 근거",
+      "pmid": "43136134",
+      "title": "Genetic association of ACE insertion/deletion polymorphism with essential hypertension: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136134/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43134960:새 근거",
+      "pmid": "43134960",
+      "title": "Barriers and facilitators to yoga participation and delivery for the prevention and management of obesity, diabetes, and hypertension: a qualitative systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134960/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43130039:새 근거",
+      "pmid": "43130039",
+      "title": "Community health worker-led interventions for hypertension.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130039/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43127151:새 근거",
+      "pmid": "43127151",
+      "title": "Impact of cardiometabolic and psychiatric comorbidities on hypoglossal nerve stimulation outcomes in obstructive sleep apnea: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127151/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "obstructive-sleep-apnea",
+        "polysomnography",
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43121186:새 근거",
+      "pmid": "43121186",
+      "title": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121186/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43094231:새 근거",
+      "pmid": "43094231",
+      "title": "Comparative effectiveness of blood pressure-lowering interventions in adults living with HIV: a systematic review and network meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094231/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43086743:새 근거",
+      "pmid": "43086743",
+      "title": "Timing of planned birth in women with gestational hypertension or pre-eclampsia without severe features: protocol for a multicentre, stratified randomised controlled trial (OPTIMoM-TIME: optimising management of mothers with hypertension: timing of birth).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086743/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43223657:새 근거",
+      "pmid": "43223657",
+      "title": "Effect of ivabradine on exercise capacity in heart failure patients with reduced ejection fraction: a multicentre randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223657/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43218218:새 근거",
+      "pmid": "43218218",
+      "title": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218218/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "transient-ischemic-attack"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43209059:새 근거",
+      "pmid": "43209059",
+      "title": "Clinical Efficacy of SGLT2 Inhibitors in Chronic Heart Failure and Chronic Kidney Disease: A Systematic Review and Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209059/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "heart-failure",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43206909:새 근거",
+      "pmid": "43206909",
+      "title": "Cardiorenal effects of SGLT2 inhibitors, GLP-1 receptor agonists, and nonsteroidal mineralocorticoid receptor antagonists in type 2 diabetes: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206909/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200335:새 근거",
+      "pmid": "43200335",
+      "title": "A combined virtual reality-guided breathing and range-of-motion exercise program for sleep quality in patients with heart failure: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200335/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43196348:새 근거",
+      "pmid": "43196348",
+      "title": "The Impact of 4 Weeks of the Interval Nordic Walking, Virtual Reality Exergame and Music Rehabilitation on HRV, Electro-Echocardiography and Exercise Tolerance Capacity Among Internet Addiction Patients With CHFrEF: A Prospective Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196348/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "echocardiography",
+        "heart-failure",
+        "heart-rate-variability"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43186236:새 근거",
+      "pmid": "43186236",
+      "title": "A Phone-Delivered Intervention to Promote Well-Being and Adherence in Heart Failure: Protocol for the Reach for Health Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186236/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43176191:새 근거",
+      "pmid": "43176191",
+      "title": "SGLT-2i Improve Imaging and Serum Biomarkers of MASLD in the Context of CKM Syndrome: Umbrella Review and Meta-Analysis of RCTs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176191/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "fatty-liver-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43173391:새 근거",
+      "pmid": "43173391",
+      "title": "Effect of SGLT2 inhibitors on arrhythmic and device-therapy outcomes in heart failure patients with ICD/CRT-D: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173391/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43168005:새 근거",
+      "pmid": "43168005",
+      "title": "Dapagliflozin's impact on health- related quality of life and mortality in patients of chronic heart failure with reduced ejection fraction: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168005/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43167561:새 근거",
+      "pmid": "43167561",
+      "title": "Sacubitril valsartan modulates CD4+/CD8 + ratio and correlates with alleviated heart failure progression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167561/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "echocardiography",
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43166580:새 근거",
+      "pmid": "43166580",
+      "title": "Lung ultrasound-defined pulmonary decongestion with early dapagliflozin in acute heart failure: A randomized trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166580/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43155596:새 근거",
+      "pmid": "43155596",
+      "title": "Palliative care needs of heart failure patients: a meta-synthesis of qualitative studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155596/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43140309:새 근거",
+      "pmid": "43140309",
+      "title": "GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140309/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43139666:새 근거",
+      "pmid": "43139666",
+      "title": "Patient-reported barriers and enablers of medication adherence in heart failure: A systematic review with narrative synthesis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139666/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43138127:새 근거",
+      "pmid": "43138127",
+      "title": "Effects of Exercise Mode and Intensity on Retinal Microvascular Structure and Function in Heart Failure Patients with Preserved Ejection Fraction: A Pilot Exercise Intervention Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138127/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43137935:새 근거",
+      "pmid": "43137935",
+      "title": "Application of AI in Heart Failure Care Pathways: Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137935/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43136002:새 근거",
+      "pmid": "43136002",
+      "title": "Incretin therapy in obesity-related heart failure with mildly reduced or preserved ejection fraction: a meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136002/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43122502:새 근거",
+      "pmid": "43122502",
+      "title": "Efficacy of Digital Interventions in Improving Medication Adherence Among Patients With Chronic Heart Failure: A GRADE-Assessed Systematic Review and Meta-Analysis With Trial Sequential Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122502/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "echocardiography",
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43104316:새 근거",
+      "pmid": "43104316",
+      "title": "SGLT2 inhibitors for heart failure outcomes across baseline glycemic status: a systematic review and stratified meta-analysis of independent parent trial populations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104316/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus",
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43096150:새 근거",
+      "pmid": "43096150",
+      "title": "Role of Cardiac Magnetic Resonance in Predicting Response to Cardiac Resynchronization Therapy: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096150/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "echocardiography",
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43218315:새 근거",
+      "pmid": "43218315",
+      "title": "Clinical efficacy of ezetimibe add-on to atorvastatin on lipid profile in post-PCI patients: evidence from a south indian population.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218315/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43206718:새 근거",
+      "pmid": "43206718",
+      "title": "The precision medicine potential of LDL-C-lowering therapies for cardiovascular prevention: a meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206718/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "dyslipidemia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200016:새 근거",
+      "pmid": "43200016",
+      "title": "Effects of higher-protein dietary interventions on lipid profile in adults with type 2 diabetes mellitus: a systematic review and meta-analysis of randomized controlled trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200016/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "dyslipidemia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43175009:새 근거",
+      "pmid": "43175009",
+      "title": "Time-Restricted Eating With or Without Energy Restriction in Dyslipidemic Females with Overweight or Obesity: An Eight-Week Three-Arm Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175009/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "dyslipidemia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43158107:새 근거",
+      "pmid": "43158107",
+      "title": "Estimation of Longitudinal Lipid Levels Among Cohorts of Patients With Type 2 Diabetes in the ACCORD Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158107/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43155034:새 근거",
+      "pmid": "43155034",
+      "title": "Efficacy and Safety of Oral PCSK9 Inhibitors in Adults With Hypercholesterolemia: A GRADE-Assessed Meta-Analysis and Meta-Regression of Randomized Controlled Trials With Trial Sequential Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155034/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43150325:새 근거",
+      "pmid": "43150325",
+      "title": "CREB3L3 associated severe hypertriglyceridemia: targeted NGS identification of a novel truncating variant and systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150325/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43142943:새 근거",
+      "pmid": "43142943",
+      "title": "Aortic stenosis in familial hypercholesterolemia: A meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142943/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43130152:새 근거",
+      "pmid": "43130152",
+      "title": "Effect of Nigella Sativa on Hemodynamic, Glyco-Lipid Parameters and on Adipocytokines in Dysglycemic and Dyslipidemic Menopausal Women.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130152/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "dyslipidemia",
+        "hypertension",
+        "wearable-heart-monitor"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43116949:새 근거",
+      "pmid": "43116949",
+      "title": "Efficacy and Safety of the Ayurveda Formulation \"Trikatu\" in Dyslipidemia: Protocol for a Prospective, Single-Center, Randomized, Double-Blind, Placebo-Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116949/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "dyslipidemia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43100047:새 근거",
+      "pmid": "43100047",
+      "title": "The association of childhood maltreatment, depression, and their combination with adiposity and dyslipidemia: an individual participant data meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100047/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "dyslipidemia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43092873:새 근거",
+      "pmid": "43092873",
+      "title": "Effects of Plant Sterol Supplementation on Inflammation, Endothelial Dysfunction, and Oxidative Stress in Adults with Overweight or Obesity and Mild Hypercholesterolemia: A Randomized, Double-Blind, Placebo-Controlled Crossover Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092873/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43164524:새 근거",
+      "pmid": "43164524",
+      "title": "Beyond patency: how much do we know about quality of life after dedicated venous stenting for post-thrombotic syndrome? A systematic review and exploratory meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164524/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43162240:새 근거",
+      "pmid": "43162240",
+      "title": "The Role of the Microcirculation in Chronic Venous Disease: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162240/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-venous-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43116599:새 근거",
+      "pmid": "43116599",
+      "title": "Management of patients with varicose disease and lipedema: Results of a randomized, prospective single-center study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116599/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-venous-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43210637:새 근거",
+      "pmid": "43210637",
+      "title": "Early versus late heparin in the prevention of venous thromboembolism among patients with spontaneous intracerebral hemorrhage: A meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210637/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43184777:새 근거",
+      "pmid": "43184777",
+      "title": "Timing of pharmacologic thromboprophylaxis in hip fracture surgery: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184777/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43172660:새 근거",
+      "pmid": "43172660",
+      "title": "ROXI-APEX Protocol: A Phase 3, Randomized, Open-Label Study to Evaluate the Efficacy and Safety of REGN7508, a Monoclonal Antibody Targeting Factor XI, Compared With Apixaban and Enoxaparin in Patients After Total Knee Arthroplasty.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172660/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43171037:새 근거",
+      "pmid": "43171037",
+      "title": "Risk Prediction Model of Venous Thromboembolism in Patients Undergoing Abdominopelvic Surgery for Malignant Tumor: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171037/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "d-dimer-test",
+        "deep-vein-thrombosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43169022:새 근거",
+      "pmid": "43169022",
+      "title": "Association between progestin-only contraceptives and first venous thrombotic event: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169022/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43103373:새 근거",
+      "pmid": "43103373",
+      "title": "12-h Versus 24-h initiation of prophylactic unfractionated heparin after elective brain tumor surgery: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103373/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43226383:새 근거",
+      "pmid": "43226383",
+      "title": "Wet Trigger Point Injections and Dry Needling as Peripheral Neuromodulation Strategies for Myofascial Pain in Tension-Type Headache and Migraine: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226383/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43206673:새 근거",
+      "pmid": "43206673",
+      "title": "Heart rate variability in migraine patients: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206673/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-rate-variability",
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43194491:새 근거",
+      "pmid": "43194491",
+      "title": "Efficacy and Safety of Fremanezumab in Chronic Migraine: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194491/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43182853:새 근거",
+      "pmid": "43182853",
+      "title": "Association between eptinezumab treatment and the proportion of participants experiencing status migrainosus episodes: A post hoc analysis of the DELIVER trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182853/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43174904:새 근거",
+      "pmid": "43174904",
+      "title": "Omega-3 Polyunsaturated Fatty Acid Interventions for Migraine Prevention: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174904/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43161723:새 근거",
+      "pmid": "43161723",
+      "title": "Comparative efficacy and safety of pharmacological prophylactic agents for migraine in children and adolescents: a systematic review and bayesian network meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161723/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43150013:새 근거",
+      "pmid": "43150013",
+      "title": "Migraine induction via CGRP across the menstrual cycle: a randomised placebo-controlled double-blind human provocation trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150013/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43140089:새 근거",
+      "pmid": "43140089",
+      "title": "Erenumab versus topiramate for the prevention of migraine - analysis of acute medication use and super-responders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140089/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43140054:새 근거",
+      "pmid": "43140054",
+      "title": "A systematic review of economic evaluations of pharmacological interventions for adults with episodic migraine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140054/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43114235:새 근거",
+      "pmid": "43114235",
+      "title": "Efficacy and safety of greater occipital and related peripheral nerve blocks for migraine in pregnancy: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114235/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43108143:새 근거",
+      "pmid": "43108143",
+      "title": "Ancestry-specific and multi-ancestry genome-wide association studies of restless legs syndrome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108143/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "restless-legs-syndrome"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43205968:새 근거",
+      "pmid": "43205968",
+      "title": "Splintless versus conventional maxillomandibular advancement surgery for obstructive sleep apnoea: a protocol of a single-centre randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205968/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "obstructive-sleep-apnea"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43150538:새 근거",
+      "pmid": "43150538",
+      "title": "Systematic review and meta-analysis of blood VEGF and EPO levels in adults with obstructive sleep apnea.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150538/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "obstructive-sleep-apnea"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43106287:새 근거",
+      "pmid": "43106287",
+      "title": "Transoral robotic and related tongue-base procedures, predominantly performed as multilevel surgery, for obstructive sleep apnea: an up-to-date meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106287/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "obstructive-sleep-apnea",
+        "polysomnography"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43232774:새 근거",
+      "pmid": "43232774",
+      "title": "EEG Characterization Analysis of Insomnia Patients Undergoing Transcutaneous Auricular Vagus Nerve Stimulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232774/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia",
+        "polysomnography"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43224310:새 근거",
+      "pmid": "43224310",
+      "title": "Effects of transcutaneous auricular vagus nerve stimulation on lateral hypothalamic functional connectivity in chronic insomnia: a randomized, sham-controlled fMRI study with exploratory prediction of treatment response.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224310/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43209101:새 근거",
+      "pmid": "43209101",
+      "title": "Cognitive behavioral therapy for insomnia to reduce systemic inflammation in people with HIV.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209101/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43203478:새 근거",
+      "pmid": "43203478",
+      "title": "Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203478/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43201006:새 근거",
+      "pmid": "43201006",
+      "title": "Association between insomnia and cognitive impairment in cerebral small vessel disease: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201006/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43199923:새 근거",
+      "pmid": "43199923",
+      "title": "Effects of the modified MIND diet on oxidative stress, inflammation, and quality of life in women with type 2 diabetes and insomnia symptoms: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199923/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43167499:새 근거",
+      "pmid": "43167499",
+      "title": "Psychometric evaluation of the PROMIS SD SF 8b and ISI for sleep disturbances associated with menopause.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167499/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis",
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43164652:새 근거",
+      "pmid": "43164652",
+      "title": "Digital Cognitive Behavioural Therapy for Insomnia in Fibromyalgia: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164652/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43162217:새 근거",
+      "pmid": "43162217",
+      "title": "[Dose-response relationship between acupuncture parameters and therapeutic effects on primary insomnia: Meta-regression analysis based on randomized controlled trials].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162217/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43150058:새 근거",
+      "pmid": "43150058",
+      "title": "The effectiveness of CBT-based interventions for sleep outcomes in people living with HIV: a systematic review and meta-analysis of randomized controlled trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150058/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43148867:새 근거",
+      "pmid": "43148867",
+      "title": "Insomnia as a predictor of incident anxiety: A systematic review and meta-analysis of prospective cohort studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148867/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43142671:새 근거",
+      "pmid": "43142671",
+      "title": "An Online Guided Written Exposure Therapy for Symptoms of Posttraumatic Stress Disorder: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142671/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43113445:새 근거",
+      "pmid": "43113445",
+      "title": "Efficacy of Auricular Acupressure Combined With Auricular Scraping for Insomnia in Patients Undergoing Bronchoscopy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113445/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43233384:새 근거",
+      "pmid": "43233384",
+      "title": "A Text Message Intervention (TEXT4myBACK) to Support People With Low Back Pain: Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233384/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43226389:새 근거",
+      "pmid": "43226389",
+      "title": "Effect of Verapamil as an Adjuvant to Epidural Steroid Injection in Chronic Lumbar Radicular Pain: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226389/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43226388:새 근거",
+      "pmid": "43226388",
+      "title": "Prolotherapy Injection Using Platelet-Rich Plasma for Patients Suffering from Chronic Sacroiliac Pain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226388/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200331:새 근거",
+      "pmid": "43200331",
+      "title": "Effects of an 8-week 4D pro suspension training program on plantar pressure symmetry in women with chronic low back pain: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200331/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200293:새 근거",
+      "pmid": "43200293",
+      "title": "Dry cupping therapy for non-specific chronic low back pain: A prospective, randomized, sham-controlled, single-blind trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200293/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200285:새 근거",
+      "pmid": "43200285",
+      "title": "Efficacy of incorporating iliopsoas dry needling into conventional physiotherapy for chronic low back pain: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200285/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200275:새 근거",
+      "pmid": "43200275",
+      "title": "Effectiveness of physiotherapy-guided self-management programmes for adult patients with chronic non-specific low back pain in low- and middle-income countries: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200275/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200250:새 근거",
+      "pmid": "43200250",
+      "title": "Aquatic therapy for chronic low back Pain: Effects on sleep-related outcomes and clinical implications-A systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200250/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain",
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43171581:새 근거",
+      "pmid": "43171581",
+      "title": "Effect of an AI-Assisted Physiotherapy Program in Patients With Nonspecific Low Back Pain: Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171581/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43167724:새 근거",
+      "pmid": "43167724",
+      "title": "The effect of functional inspiratory muscle training on diaphragm function and core stabilisation in patients with chronic non-specific low back pain: a randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167724/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43155680:새 근거",
+      "pmid": "43155680",
+      "title": "Effects of high-frequency rTMS targeting the primary motor cortex on pain, function, and brain network connectivity in patients with chronic nonspecific low back pain: an exploratory fNIRS analysis of a randomized sham-controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155680/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43148590:새 근거",
+      "pmid": "43148590",
+      "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43143543:새 근거",
+      "pmid": "43143543",
+      "title": "Two-week balneotherapy in a spa setting for chronic low back pain in older adults: a pilot randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143543/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43137056:새 근거",
+      "pmid": "43137056",
+      "title": "External Feedback From a Trunk Harness During Lumbar Stabilisation Self-Exercise in Patients With Low Back Pain and Movement Control Disorder: A Randomised Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137056/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43127949:새 근거",
+      "pmid": "43127949",
+      "title": "Effects of Blood Flow Restriction Training on Core Musculature: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127949/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain",
+        "nerve-conduction-emg"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43123775:새 근거",
+      "pmid": "43123775",
+      "title": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43123774:새 근거",
+      "pmid": "43123774",
+      "title": "The Effectiveness of Informed Consent Used with a Spine Model in Patients Undergoing Lumbar Epidural Steroid Injection: A Prospective Randomized Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123774/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43122944:새 근거",
+      "pmid": "43122944",
+      "title": "Effects of Traditional Chinese Acupoint Massage Combined with Tailored Tai Chi on Low Back Pain in Patients with Lumbar Disc Herniation: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122944/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43106617:새 근거",
+      "pmid": "43106617",
+      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106617/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43104694:새 근거",
+      "pmid": "43104694",
+      "title": "Attitudes and Beliefs of Physiotherapists Towards Low Back Pain: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104694/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43096779:새 근거",
+      "pmid": "43096779",
+      "title": "Effects of Mechanical Diagnosis and Therapy and Related Interventions for Low Back Pain According to Reported Therapist Training Status: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096779/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43094170:새 근거",
+      "pmid": "43094170",
+      "title": "Effects of Rehabilitation Interventions on Low Back Pain in People With Lower Limb Amputation: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094170/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43091498:새 근거",
+      "pmid": "43091498",
+      "title": "Quadriceps Femoris Versus Lumbar Paraspinal Soft Tissue Mobilization in Patients with Low Back Pain Associated with Lumbar Disc Herniation: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43091498/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43217625:새 근거",
+      "pmid": "43217625",
+      "title": "[Pathogenetic therapeutic action of intra-tissue electrical stimulation in gonartrosis in elderly patients].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217625/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200429:새 근거",
+      "pmid": "43200429",
+      "title": "Kinesio taping for knee osteoarthritis: A single-blind, randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200429/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43190826:새 근거",
+      "pmid": "43190826",
+      "title": "Clinical outcomes and survivorship of robotic-assisted patellofemoral arthroplasty: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190826/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43180983:새 근거",
+      "pmid": "43180983",
+      "title": "The role of treatment outcomes in determining responder classification and baseline predictors of responder status in knee osteoarthritis rehabilitation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180983/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43176217:새 근거",
+      "pmid": "43176217",
+      "title": "Osteoarthritis and Incident All-Cause Dementia: A Systematic Review and Meta-Analysis of Observational Studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176217/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43116597:새 근거",
+      "pmid": "43116597",
+      "title": "Clinical efficacy of intra-articular injections of hyaluronic acid and type I collagen in patients with degenerative-dystrophic diseases of the temporomandibular joint and comorbid urinary system pathology: Non-inferiority prospective randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116597/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43114955:새 근거",
+      "pmid": "43114955",
+      "title": "Female-Specific Clinical Risk Factors Associated With Hip Osteoarthritis: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114955/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43114384:새 근거",
+      "pmid": "43114384",
+      "title": "Increased walking speed and reduced knee adduction moment following open-wedge high tibial osteotomy: a systematic review and meta-analysis of post-surgery gait biomechanics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114384/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43112910:새 근거",
+      "pmid": "43112910",
+      "title": "Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112910/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43092815:새 근거",
+      "pmid": "43092815",
+      "title": "Intermittent Local Muscle Vibration Produces Smaller Knee Joint Position Sense Errors than Continuous Vibration: A Randomized Crossover Study in Knee Osteoarthritis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092815/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43091390:새 근거",
+      "pmid": "43091390",
+      "title": "Clinical and Structural Outcomes of Platelet-Rich Plasma and Mesenchymal Stromal Cell Therapies for Knee Osteoarthritis: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43091390/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43235934:새 근거",
+      "pmid": "43235934",
+      "title": "A Randomized Multicenter Double-blind Placebo-controlled Prospective Study to Evaluate the Efficacy and Safety of Magnesium + Vitamin D Supplement as an Add-on Therapy to Oral Hypoglycemic Agents in Type 2 Diabetic Patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235934/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43233487:새 근거",
+      "pmid": "43233487",
+      "title": "Glycemic Control in Adults With Type 2 Diabetes Using Smartphone Apps: Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233487/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43230108:새 근거",
+      "pmid": "43230108",
+      "title": "Association of BRI with type 2 diabetes mellitus and its diagnostic discrimination: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230108/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43229654:새 근거",
+      "pmid": "43229654",
+      "title": "Effects of Traditional Resistance Training and Low-Load Blood Flow Restriction Training on Serum Asprosin and TNF-α in Men With Type 2 Diabetes: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229654/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43227217:새 근거",
+      "pmid": "43227217",
+      "title": "Facilitators and barriers of implementing a culturally tailored diabetes prevention program with Latino men: a qualitative analysis of the HOMBRE trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227217/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43226878:새 근거",
+      "pmid": "43226878",
+      "title": "Long-term effects of gastric bypass on energy and glucose homeostasis and related hormonal pathways: a pilot study from an 8-year observational follow-up of the surgical arm of an RCT.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226878/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus",
+        "heart-rate-variability"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43213322:새 근거",
+      "pmid": "43213322",
+      "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43210797:새 근거",
+      "pmid": "43210797",
+      "title": "Facilitators and barriers to implementing a mobile diabetes prevention intervention among Chinese Americans: Perspectives from community health workers and community partners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210797/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43208633:새 근거",
+      "pmid": "43208633",
+      "title": "Circulating Micro Ribonucleic Acids Biomarkers Associated with Type 2 Diabetes Mellitus: A PRISMA 2020 Systematic Review and Quantitative Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208633/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43204863:새 근거",
+      "pmid": "43204863",
+      "title": "Comparing the Effects on Glycemic Control of mHealth Interventions Incorporating Human-Delivered or Automated Personalized Physical Activity Guidance Among Adults With Type 2 Diabetes: Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204863/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43204075:새 근거",
+      "pmid": "43204075",
+      "title": "Diagnostic Accuracy of the ADA Diabetes Risk Test for Prediabetes and Undiagnosed Type 2 Diabetes: A Systematic Review and Bivariate Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204075/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200498:새 근거",
+      "pmid": "43200498",
+      "title": "Potential effects of massage therapy and curcumin supplementation as complementary therapies on metabolic and inflammation parameters in type 2 diabetic patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200498/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200477:새 근거",
+      "pmid": "43200477",
+      "title": "Effects of osteopathic manipulative treatment on protective sensitivity in patients with type 2 diabetes: A randomized clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200477/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200411:새 근거",
+      "pmid": "43200411",
+      "title": "Effectiveness of reflexology in the management of type 2 diabetes mellitus: A systematic review of randomized controlled trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200411/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus",
+        "peripheral-artery-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200343:새 근거",
+      "pmid": "43200343",
+      "title": "Comparative effects of walking meditation and massage on foot peripheral blood flow in persons with type-2 diabetic peripheral neuropathy: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200343/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43199980:새 근거",
+      "pmid": "43199980",
+      "title": "Efficacy of probiotics as an adjuvant therapy for periodontitis in patients with type 2 diabetes mellitus: an updated meta-analysis of randomized controlled trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199980/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43199973:새 근거",
+      "pmid": "43199973",
+      "title": "Shear wave elastography for early assessment of exercise intervention effects in type 2 diabetes: a methodological study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199973/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43199700:새 근거",
+      "pmid": "43199700",
+      "title": "Efficacy of crocin supplementation on atherogenic indices and endothelial function in people with type 2 diabetes under metformin treatment: a randomized double-blind controlled clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199700/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "dyslipidemia"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43199439:새 근거",
+      "pmid": "43199439",
+      "title": "A pilot randomized controlled trial of medically tailored groceries and resource coaching: secondary and exploratory diet and health outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199439/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43195836:새 근거",
+      "pmid": "43195836",
+      "title": "Exercise and metabolic outcomes in type 2 diabetes and prediabetes: a meta-analysis stratified by study-level baseline homeostasis model assessment of insulin resistance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195836/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43194034:새 근거",
+      "pmid": "43194034",
+      "title": "Beyond effectiveness: a systematic review of reach, implementation and other public health-relevant aspects of smartphone application-based interventions to prevent type 2 diabetes mellitus in individuals with prediabetes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194034/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43189005:새 근거",
+      "pmid": "43189005",
+      "title": "Epigenetic Alterations and Their Associations With Metabolic Outcomes in Prediabetes: A Systematic Review of Intervention Studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189005/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43188768:새 근거",
+      "pmid": "43188768",
+      "title": "Clinical Effectiveness of Personalized Medicine for Metabolic Disorders: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188768/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "metabolic-syndrome"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43188059:새 근거",
+      "pmid": "43188059",
+      "title": "Effects of pre-pregnancy care for women with type 1 or type 2 diabetes: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188059/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43182485:새 근거",
+      "pmid": "43182485",
+      "title": "Sarcopenia is associated with increased all-cause mortality risk in older adults with Type 2 Diabetes Mellitus: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182485/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43181745:새 근거",
+      "pmid": "43181745",
+      "title": "Effect of structured lifestyle modification counselling on lifestyle practices and glycaemic control among Type-2 Diabetes patients in Northern Nigeria (SLIC-T2D trial): a randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181745/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43174905:새 근거",
+      "pmid": "43174905",
+      "title": "Cultural Beliefs and Values Related to Diet, Physical Activity and Type 2 Diabetes Screening After Gestational Diabetes Mellitus: A Systematic Review of Qualitative Studies on European, South Asian, and Chinese Postpartum Women.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174905/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43173425:새 근거",
+      "pmid": "43173425",
+      "title": "Association of sodium-glucose cotransporter 2 inhibitors with glaucoma risk in patients with type 2 diabetes: a systematic review and meta-analysis of observational studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173425/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43164666:새 근거",
+      "pmid": "43164666",
+      "title": "Prevalence of Thyroid Dysfunction in Type 2 Diabetes Mellitus: a Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164666/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus",
+        "hypothyroidism"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43161735:새 근거",
+      "pmid": "43161735",
+      "title": "Effectiveness and sustainability of mhealth interventions for improving diabetes management: combined analysis of cluster-randomised crossover trial in Western Rajasthan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161735/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43160485:새 근거",
+      "pmid": "43160485",
+      "title": "Optimizing a digital health outreach intervention to increase postpartum screening among patients with gestational diabetes: Rationale and design of the health system-based SUNRISE factorial randomized trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160485/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43155893:새 근거",
+      "pmid": "43155893",
+      "title": "Application of a Retrieval-Augmented Generation and Large Language Model-Based Intelligent Question-Answering System in Health Education for Patients With Type 2 Diabetes: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155893/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43155012:새 근거",
+      "pmid": "43155012",
+      "title": "A Randomised Controlled Trial of Swiss Ball and Frenkel Exercises in Patients with Type 2 Diabetes Mellitus and Diabetic Peripheral Neuropathy: Effects on Balance, Glycaemic Control, and Neuropathic Symptoms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155012/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43153500:새 근거",
+      "pmid": "43153500",
+      "title": "Gender differences in quality of life among adults with diabetes: A systematic review and meta-analysis across generic and disease-specific questionnaires.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153500/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43152786:새 근거",
+      "pmid": "43152786",
+      "title": "ADHERE-DM: Assessing Bupropion for self-care adherence and glycaemic control in multimorbid type 2 diabetes mellitus with mild depression: A cross-over randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152786/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43150589:새 근거",
+      "pmid": "43150589",
+      "title": "[Effects of remote lifestyle intervention on self-management and metabolic-related indicators in overweight or obese patients with type 2 diabetes mellitus].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150589/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus",
+        "dyslipidemia",
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43138251:새 근거",
+      "pmid": "43138251",
+      "title": "Effects of different exercise modalities on CRP-related inflammatory biomarkers in patients with type 2 diabetes mellitus: A systematic review, network meta-analysis, and dose-response meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138251/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43134487:새 근거",
+      "pmid": "43134487",
+      "title": "From cardiorenal research to emerging cardiovascular-kidney-metabolic frontiers: the knowledge landscape and clinical evidence interpretation in type 2 diabetes-related research (2000-2026).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134487/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "heart-failure",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43132287:새 근거",
+      "pmid": "43132287",
+      "title": "Clinical evidence and potential mechanisms of Jiaotai Pill in type 2 diabetes mellitus: Integrating meta-analysis, computational analyses, and in vitro experiments.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132287/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43130307:새 근거",
+      "pmid": "43130307",
+      "title": "Educational telephone intervention and self-care adherence in people with diabetes mellitus: randomized clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130307/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43120591:새 근거",
+      "pmid": "43120591",
+      "title": "First and recurrent cardiovascular events in patients with type 2 diabetes: pre-specified and post-hoc analyses of the CAROLINA and CARMELINA trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120591/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43115131:새 근거",
+      "pmid": "43115131",
+      "title": "Gut microbiome alterations and depression in patients with diabetes mellitus: a systematic review and narrative synthesis of the gut-metabolic-brain axis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115131/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43111554:새 근거",
+      "pmid": "43111554",
+      "title": "Pioglitazone revisited: a systematic review and meta-analysis of cardiovascular, metabolic, and hepatic outcomes in patients with insulin resistance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111554/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43108636:새 근거",
+      "pmid": "43108636",
+      "title": "Association of FTO rs17817449 and LEPR rs1137101 Polymorphisms With Obesity and Type 2 Diabetes in Bangladeshi Adults: A Case-Control Study With Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108636/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43108615:새 근거",
+      "pmid": "43108615",
+      "title": "Effects of Bariatric Surgery in Individuals with PTEN Hamartoma Tumor Syndrome: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108615/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43108401:새 근거",
+      "pmid": "43108401",
+      "title": "Dyadic Self-Management Program for Glycemic Control and Quality of Life in Adults With Type 2 Diabetes: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108401/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43105565:새 근거",
+      "pmid": "43105565",
+      "title": "Can individual gastrointestinal microbiome composition and diversity predict individual clinical response to anti-diabetic medication in human adults? A systematic review and narrative synthesis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105565/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43104917:새 근거",
+      "pmid": "43104917",
+      "title": "Diagnostic prediction models for metabolic dysfunction-associated fatty liver disease and related fatty-liver phenotypes among patients with type 2 diabetes: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104917/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "fatty-liver-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43103542:새 근거",
+      "pmid": "43103542",
+      "title": "Shared genetic architecture of major depressive disorder and type 2 diabetes highlights a candidate axis linking stress and metabolism.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103542/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43100988:새 근거",
+      "pmid": "43100988",
+      "title": "Once-weekly versus once-daily basal insulin in adults with type 2 diabetes: a systematic review and meta-analysis of randomized trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100988/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43097300:새 근거",
+      "pmid": "43097300",
+      "title": "Adjunctive ursodeoxycholic acid in type 2 diabetes: a randomized controlled open-label pilot study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097300/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43095768:새 근거",
+      "pmid": "43095768",
+      "title": "Dose optimization study of hydroxychloroquine as add-on therapy in patients with uncontrolled type 2 diabetes mellitus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095768/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43094186:새 근거",
+      "pmid": "43094186",
+      "title": "Probiotic Supplementation Reduces Waist Circumference in Adults With Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094186/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43086892:새 근거",
+      "pmid": "43086892",
+      "title": "Association of metformin use with vitamin B12 deficiency and peripheral neuropathy in type 2 diabetes mellitus: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086892/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "vitamin-b12-deficiency"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43126224:새 근거",
+      "pmid": "43126224",
+      "title": "Hyperglycemia during insulin-like growth factor-1 inhibitor therapy for thyroid eye disease: A systematic review and meta-analysis of ascertainment and baseline glycemic risk.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126224/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43229123:새 근거",
+      "pmid": "43229123",
+      "title": "The effect of sequential antiresorptive therapy after denosumab discontinuation on fracture risk: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229123/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200494:새 근거",
+      "pmid": "43200494",
+      "title": "Effects of multicomponent training on bone mineral density and quality of life in postmenopausal women: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200494/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43162550:새 근거",
+      "pmid": "43162550",
+      "title": "Comparative densitometric efficacy and safety of denosumab, teriparatide, romosozumab, oral bisphosphonates, and intravenous bisphosphonates in the treatment of glucocorticoid-induced osteoporosis: a systematic review and bayesian network meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162550/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43126295:새 근거",
+      "pmid": "43126295",
+      "title": "Machine learning for the classification of osteoporosis and low bone mineral density in adults: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126295/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43115274:새 근거",
+      "pmid": "43115274",
+      "title": "The impact of high and low BMI on osteoporosis risk: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115274/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43108233:새 근거",
+      "pmid": "43108233",
+      "title": "Robot-assisted versus conventional pedicle screw fixation for lumbar degenerative disease in osteoporosis or low bone mass: a systematic review and meta-analysis of chinese clinical evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108233/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43104747:새 근거",
+      "pmid": "43104747",
+      "title": "Artificial Intelligence for Bone Health Assessment in Hand and Wrist Radiographs: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104747/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43101084:새 근거",
+      "pmid": "43101084",
+      "title": "Effects of aerobic, resistance, and combined exercise on postmenopausal women with osteopenia or osteoporosis: a systematic review and network meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101084/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43229459:새 근거",
+      "pmid": "43229459",
+      "title": "Efficacy of Virtual Reality in Managing Symptoms for Hemodialysis Patients: A Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229459/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43224210:새 근거",
+      "pmid": "43224210",
+      "title": "Chronic kidney disease prevalence in the Gulf Cooperation Council countries.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224210/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "metabolic-syndrome",
+        "hypertension",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43218555:새 근거",
+      "pmid": "43218555",
+      "title": "Health-related quality of life in adults with chronic kidney disease with and without diabetes: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218555/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43196783:새 근거",
+      "pmid": "43196783",
+      "title": "[Therapeutic management of cardiovascular disease in chronic kidney disease - a systematic review].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196783/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "dyslipidemia",
+        "hypertension",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43190018:새 근거",
+      "pmid": "43190018",
+      "title": "Inflammatory biomarkers and erythropoietin resistance in hemodialysis: a systematic review of neutrophil-to-lymphocyte ratio, platelet-to-lymphocyte ratio, and lymphocyte-to-monocyte ratio.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190018/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43180678:새 근거",
+      "pmid": "43180678",
+      "title": "Palliative care integration in advanced chronic kidney disease: a qualitative systematic review and thematic synthesis of patient and caregiver lived experiences, challenges, and perceived supportive strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180678/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43180231:새 근거",
+      "pmid": "43180231",
+      "title": "Effects of Yoga-Based Diaphragmatic Breathing and Systematic Relaxation on Depression, Anxiety, Stress, and Disease-Related Adverse Events in End-Stage Renal Disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180231/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43168024:새 근거",
+      "pmid": "43168024",
+      "title": "Efficacy of ferric carboxymaltose versus iron sucrose in non-dialysis dependent chronic kidney disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168024/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease",
+        "iron-deficiency"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43159135:새 근거",
+      "pmid": "43159135",
+      "title": "Does It Matter When a Kidney Is Transplanted? In-Hours Versus out-of-Hours Outcomes in 169 429 Recipients: A Systematic Review, Meta-Analysis, and Meta-Regression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159135/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43155526:새 근거",
+      "pmid": "43155526",
+      "title": "The effect of HIF-PHIs on anemia in non-dialysis-dependent CKD patients: a systematic review and network meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155526/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43137048:새 근거",
+      "pmid": "43137048",
+      "title": "Weight loss with or without behavioral intervention and clinical outcomes in chronic kidney disease: insights from the FROM-J 10 study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137048/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43119420:새 근거",
+      "pmid": "43119420",
+      "title": "[Survival outcomes of dialysis versus conservative care among older adults with advanced chronic kidney disease: a systematic review and meta-analysis].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119420/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43117557:새 근거",
+      "pmid": "43117557",
+      "title": "QKidney® risk assessment by community pharmacists: How well does it agree with general practitioner health summary data?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117557/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43116904:새 근거",
+      "pmid": "43116904",
+      "title": "Associated Factors and Prediction Models for Frailty in Maintenance Hemodialysis Patients: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116904/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43109375:새 근거",
+      "pmid": "43109375",
+      "title": "Efficacy and Safety of Melatonin in Patients With Chronic Kidney Disease on Hemodialysis: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109375/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43170824:새 근거",
+      "pmid": "43170824",
+      "title": "Effect of increasing lean red meat intake on iron status in physically-active females with suboptimal iron status or iron deficiency non-anaemia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170824/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "iron-deficiency"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43234475:새 근거",
+      "pmid": "43234475",
+      "title": "Diagnostic yield of the addition of a resting echocardiogram to pre-participation cardiovascular screening in young competitive athletes: a secondary analysis of a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234475/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "echocardiography"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43209158:새 근거",
+      "pmid": "43209158",
+      "title": "Universal versus risk factor-based screening for the diagnosis of gestational diabetes or diabetes in pregnancy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209158/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43181772:새 근거",
+      "pmid": "43181772",
+      "title": "Closing the cervical screening cascade gap toward WHO 90-70-90 elimination targets: A systematic review and meta-analysis of 25 studies in 11 countries.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181772/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43166426:새 근거",
+      "pmid": "43166426",
+      "title": "Impact of quantitative information in a colorectal cancer screening decision aid on informed decision making: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166426/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43152923:새 근거",
+      "pmid": "43152923",
+      "title": "Accuracy of various neuropathy screening tools for diabetic peripheral neuropathy: a systematic review and network meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152923/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43144688:새 근거",
+      "pmid": "43144688",
+      "title": "Sexual and reproductive health screening in an Australian child and youth mental health service: a cluster randomised controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144688/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43133459:새 근거",
+      "pmid": "43133459",
+      "title": "Improving participation in breast cancer screening through a tailored reminder letter: a randomized controlled trial tackling socioeconomic inequities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133459/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "29509871:ErratumIn:29677283",
+      "pmid": "29509871",
+      "title": "The Diagnosis and Management of Thyroid Nodules: A Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29509871/",
+      "level": "review",
+      "reason": "정정 공고",
+      "docs": [
+        "thyroid-nodule"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "32749493:ErratumIn:33231645",
+      "pmid": "32749493",
+      "title": "Heart Failure With Reduced Ejection Fraction: A Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32749493/",
+      "level": "review",
+      "reason": "정정 공고",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "36049498:ErratumIn:36216002",
+      "pmid": "36049498",
+      "title": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36049498/",
+      "level": "systematic_review",
+      "reason": "정정 공고",
+      "docs": [
+        "dyslipidemia"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "38828931:ErratumIn:39679956",
+      "pmid": "38828931",
+      "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828931/",
+      "level": "guideline",
+      "reason": "정정 공고",
+      "docs": [
+        "vitamin-d-test"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "38828931:ErratumIn:40464739",
+      "pmid": "38828931",
+      "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828931/",
+      "level": "guideline",
+      "reason": "정정 공고",
+      "docs": [
+        "vitamin-d-test"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "39885176:ErratumIn:40691448",
+      "pmid": "39885176",
+      "title": "Chronic kidney disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39885176/",
+      "level": "review",
+      "reason": "정정 공고",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "40526155:ErratumIn:41006711",
+      "pmid": "40526155",
+      "title": "Diagnosis and treatment of vertigo and dizziness : Interdisciplinary guidance paper for clinical practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40526155/",
+      "level": "consensus",
+      "reason": "정정 공고",
+      "docs": [
+        "dizziness"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "40900603:ErratumIn:40952747",
+      "pmid": "40900603",
+      "title": "Hypothyroidism: A Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40900603/",
+      "level": "review",
+      "reason": "정정 공고",
+      "docs": [
+        "hypothyroidism"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "40900603:ErratumIn:40986422",
+      "pmid": "40900603",
+      "title": "Hypothyroidism: A Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40900603/",
+      "level": "review",
+      "reason": "정정 공고",
+      "docs": [
+        "hypothyroidism"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "41824590:ErratumIn:43123511",
+      "pmid": "41824590",
+      "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41824590/",
+      "level": "guideline",
+      "reason": "정정 공고",
+      "docs": [
+        "dyslipidemia"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
     }
   ]
 }
