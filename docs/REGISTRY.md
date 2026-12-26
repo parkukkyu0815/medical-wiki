@@ -57,7 +57,7 @@ python3 scripts/collect_registry.py
 
 ## 장비 `registry/devices.json`
 
-`id`, `name`, `manufacturer`, `category`, `verification`이 필수다. 제조사 매뉴얼이나 허가 정보를 직접 연 경우만 `verified`다. 병원에 그 장비가 있다는 사실과 내 검사에 그 장비가 쓰였다는 사실은 다르다.
+`id`, `name`, `manufacturer`, `category`, `doc`(관련 지식 문서), `verification`이 필수다. `models`가 기록의 모델명과 같아야 '모델 일치'로 잇는다. `medwiki device`가 이 목록을 쓴다. 제조사 매뉴얼이나 허가 정보를 직접 연 경우만 `verified`다. 병원에 그 장비가 있다는 사실과 내 검사에 그 장비가 쓰였다는 사실은 다르다.
 
 ## 추천 순서
 

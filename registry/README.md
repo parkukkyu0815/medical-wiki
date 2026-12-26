@@ -29,3 +29,9 @@
 
 | 장비 | 제조사 | 종류 | 상태 | 근거 |
 |---|---|---|---|---|
+| [Apple Watch 심전도 앱 2.x](wiki/devices.md) | Apple | 휴대용 심전도 | 공식 페이지 확인 | [열기](https://www.apple.com/legal/ifu/ecg/ecg-ifu-2-en_US.pdf) |
+| [삼성 헬스 모니터 심전도 앱 1.3](wiki/devices.md) | 삼성전자 | 휴대용 심전도 | 공식 페이지 확인 | [열기](https://images.samsung.com/samsung-health/ifu/IFU_ECG_KR.pdf) |
+| [삼성 헬스 모니터 혈압 앱](wiki/devices.md) | 삼성전자 | 커프 없는 혈압계 | 공식 페이지 확인 | [열기](https://images.samsung.com/kdp/apps/samsung-health-monitor/pdf/IFU_BP_KR_v1.1_2024-12%20%28v4.2%29.pdf) |
+| [인바디 다이얼 H30](wiki/devices.md) | 인바디 | 체성분 분석기 | 확인 필요 후보 | [열기](https://inbody.com/assets/download/InBody_H30_User_Manual_2023_Rev02_KR_230530.pdf) |
+| [ResMed AirSense 10](wiki/devices.md) | ResMed | 양압기 | 확인 필요 후보 | [열기](https://document.resmed.com/en-us/documents/products/machine/airsense-series/user-guide/airsense10_userguide_eur0_row.pdf) |
+| [OMRON HEM-7380 계열 위팔 혈압계](wiki/devices.md) | OMRON | 자동혈압계 | 확인 필요 후보 | [열기](https://www.omron-healthcare.com/storage/files/manuals/hem-7380-e/im1_2_web_im-hem-7380-e-en-02-09-2023.pdf) |

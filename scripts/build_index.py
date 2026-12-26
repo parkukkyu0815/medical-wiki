@@ -96,6 +96,9 @@ def build():
     for x in docr:
         if x["hospital_id"] not in hid:
             raise SystemExit(f"의료진 {x['id']}: 없는 병원")
+    for x in dev:
+        if x["doc"] not in {e["id"] for e in entries}:
+            raise SystemExit(f"장비 {x['id']}: 없는 지식 문서 {x['doc']}")
     for x in [*hosp, *docr, *dev]:
         v = x["verification"]
         if v["status"] == "verified" and (v.get("method") != "official_page_opened" or not v.get("evidence_urls") or not v.get("checked_on")):
@@ -107,7 +110,7 @@ def build():
     index = {"format": "medwiki-index/1", "notice": "일반 의학 정보. 의료진 검토를 받지 않은 문서가 있으므로 review_status를 확인할 것.",
              "docs": entries, "files": {"registry": {"path": "dist/registry.json", "sha256": sha256(reg)}}, "retracted_pmids": sorted(flags["retracted"]), "corrected_pmids": sorted(flags["corrected"]),
              "counts": {"docs": len(entries), "claims": sum(e["claims"] for e in entries), "claims_verified": sum(e["claims_verified"] for e in entries), "hospitals": len(hosp), "doctors": len(docr), "devices": len(dev),
-                        "hospitals_verified": sum(x["verification"]["status"] == "verified" for x in hosp), "doctors_verified": sum(x["verification"]["status"] == "verified" for x in docr)}}
+                        "hospitals_verified": sum(x["verification"]["status"] == "verified" for x in hosp), "doctors_verified": sum(x["verification"]["status"] == "verified" for x in docr), "devices_verified": sum(x["verification"]["status"] == "verified" for x in dev)}}
     index["content_sha256"] = sha256(json.dumps(index, ensure_ascii=False, sort_keys=True))
     files["dist/index.json"] = json.dumps(index, ensure_ascii=False, indent=1) + "\n"
     dom = {}
@@ -128,7 +131,15 @@ def build():
     head = "<!-- 자동 생성: scripts/build_index.py -->"
     files["registry/README.md"] = "\n".join([head, "# 병원·의료진·장비 등록 현황", "", "`공식 페이지 확인`은 병원 공식 페이지를 직접 열어 본 경우만입니다. `확인 필요 후보`는 추천 대상이 아닙니다. 순위나 평가가 아니라 병원이 공개한 진료 분야를 옮긴 목록입니다.", "", "## 병원", "",
         table(["병원", "지역", "상태", "확인일", "의료진(공식 확인)", "의료진(확인 필요)", "공식 홈페이지"], [[f"[{h['name']}](wiki/{h['id']}.md)", h["region"], st[h["verification"]["status"]], h["verification"].get("checked_on") or "", str(count(h["id"], "verified")), str(count(h["id"], "needs_check")), link(h.get("url"), "열기")] for h in hosp]), "", "## 장비", "",
-        table(["장비", "제조사", "종류", "상태", "근거"], [[x["name"], x["manufacturer"], x["category"], st[x["verification"]["status"]], link(next(iter(x["verification"].get("evidence_urls", [])), None), "열기")] for x in dev]), ""])
+        table(["장비", "제조사", "종류", "상태", "근거"], [[f"[{x['name']}](wiki/devices.md)", x["manufacturer"], x["category"], st[x["verification"]["status"]], link(next(iter(x["verification"].get("evidence_urls", [])), None), "열기")] for x in dev]), ""])
+    o = [head, "# 장비 정보", "", "제조사 설명서를 직접 읽은 것만 `공식 페이지 확인`입니다. 성능 수치는 제조사가 발표한 값입니다. 장비 정보는 내 검사에 그 장비가 쓰였다는 뜻이 아닙니다.", ""]
+    for x in dev:
+        o += [f"## {x['name']} ({x['manufacturer']})", "", f"- 상태: {st[x['verification']['status']]} · 확인일 {x['verification']['checked_on']} · " + " · ".join(link(u, "근거") for u in x["verification"]["evidence_urls"])]
+        for k, label in (("document", "읽은 문서"), ("models", "모델"), ("principle", "측정 원리"), ("purpose", "목적"), ("do_not_use", "쓰면 안 되는 경우"), ("conditions", "측정 조건"), ("limits", "한계"), ("error_factors", "오류 요인"), ("manufacturer_reported", "제조사 발표 성능"), ("version_note", "판에 따른 차이"), ("uncertain", "확인하지 못한 것")):
+            if x.get(k):
+                o.append(f"- {label}: {'; '.join(x[k]) if isinstance(x[k], list) else x[k]}")
+        o += [f"- 관련 지식: [{x['doc']}](../../knowledge/wiki/{x['doc']}.md)", ""]
+    files["registry/wiki/devices.md"] = "\n".join(o)
     for h in hosp:
         mark = lambda x: "" if x["status"] == "verified" else " (확인 필요)"
         o = [head, f"# {h['name']}", "", f"상태: {st[h['verification']['status']]} · 확인일 {h['verification']['checked_on']} · {link(h.get('url'), '공식 홈페이지')}", ""]

@@ -1402,10 +1402,10 @@
    "criteria": [],
    "path": "dist/docs/blood-pressure-monitor.json",
    "markdown": "knowledge/wiki/blood-pressure-monitor.md",
-   "sha256": "0ab52e1e917efa782c6a25cf467d7865c33e512e183f2a10dd8e4e3438940dc5",
+   "sha256": "54b1e3cd6c7fbe8458894def871bcfaa48c8ecad340037ce88c41f17feb28104",
    "review_status": "source_checked",
    "last_checked": "2026-12-26",
-   "claims": 7,
+   "claims": 8,
    "claims_verified": 3,
    "pmids": [
     "29384983",
@@ -1953,10 +1953,10 @@
    "criteria": [],
    "path": "dist/docs/wearable-heart-monitor.json",
    "markdown": "knowledge/wiki/wearable-heart-monitor.md",
-   "sha256": "d9889851ad8b2d8e62ff64e557bd803c9bdcc74462eceeec369b3149a06e92f8",
+   "sha256": "a303b7c64e94a34d0625822b6a1b1288b32c8ce0790479dbab36d94f88eb713f",
    "review_status": "source_checked",
    "last_checked": "2026-12-26",
-   "claims": 9,
+   "claims": 10,
    "claims_verified": 4,
    "pmids": [
     "32921618",
@@ -2897,20 +2897,21 @@
  "files": {
   "registry": {
    "path": "dist/registry.json",
-   "sha256": "320c9fb1a1a884db5ff8cef790cc5925f2f7a7249da6b4167bf16948ac0a26f9"
+   "sha256": "8714ab879cef3325ec4f1bff213bcca8990347b4a4aa2c84b97130fcb8f718e5"
   }
  },
  "retracted_pmids": [],
  "corrected_pmids": [],
  "counts": {
   "docs": 59,
-  "claims": 388,
+  "claims": 390,
   "claims_verified": 211,
   "hospitals": 17,
   "doctors": 1031,
-  "devices": 0,
+  "devices": 6,
   "hospitals_verified": 15,
-  "doctors_verified": 1020
+  "doctors_verified": 1020,
+  "devices_verified": 3
  },
- "content_sha256": "6cee0d2ee1a76f1006f02148751c5f4c6705d40720f4a346359a1475880ab589"
+ "content_sha256": "b54c01acd3d15edea56d42f8d00dfbd2aadbecea11ff829d167afe2d231d9daa"
 }

@@ -336,7 +336,7 @@ def find_device(registry: dict, device: dict) -> list[dict]:
         exact = bool(model) and any(norm(m).replace(" ", "") == model.replace(" ", "") for m in x.get("models", []))
         if exact or any(term_hit(t, text) for t in [x["name"], *x.get("aliases", []), *x.get("models", [])]):
             out.append({"id": x["id"], "name": x["name"], "match": "모델 일치" if exact else "이름만 비슷함(모델 확인 필요)", "doc": x.get("doc"), "verification": x["verification"]["status"], "checked_on": x["verification"].get("checked_on"),
-                        "limits": x.get("limits", []), "urls": x["verification"].get("evidence_urls", [])})
+                        **{k: x[k] for k in ("do_not_use", "conditions", "limits", "error_factors", "uncertain") if x.get(k)}, "urls": x["verification"].get("evidence_urls", [])})
     return sorted(out, key=lambda d: d["match"] != "모델 일치")
 
 

@@ -1,5 +1,249 @@
 {
- "devices": [],
+ "devices": [
+  {
+   "aliases": [
+    "애플워치 심전도",
+    "Apple Watch ECG",
+    "ECG app 2"
+   ],
+   "category": "휴대용 심전도",
+   "do_not_use": [
+    "22세 미만",
+    "심장박동기, 이식형 제세동기 등 이식 전자장치가 있는 사람",
+    "운동 중, 의료 시술 중"
+   ],
+   "doc": "wearable-heart-monitor",
+   "document": "ECG 2.X Instructions for Use (099-23781-T)",
+   "error_factors": [
+    "움직임",
+    "느슨한 착용",
+    "물기와 땀",
+    "콘센트에 꽂힌 전자기기의 간섭",
+    "손목 방향 설정이 반대면 파형이 뒤집혀 보임"
+   ],
+   "id": "apple-ecg-app-2",
+   "limits": [
+    "분석하는 심박수는 50~150회/분. 벗어나면 판정하지 않음",
+    "심근경색의 징후를 확인하지 못함",
+    "심방세동이 아닌 다른 부정맥은 분류하지 못하며, 다른 부정맥을 아는 사람에게는 권장하지 않음"
+   ],
+   "manufacturer": "Apple",
+   "manufacturer_reported": "약 546명 시험에서 분류 가능한 기록의 심방세동 민감도 98.5%, 동리듬 특이도 99.3%(제조사 발표, 판독 불가 기록 제외)",
+   "models": [
+    "Apple Watch Series 4 이상(SE 제외)"
+   ],
+   "name": "Apple Watch 심전도 앱 2.x",
+   "principle": "손목과 손가락 사이의 한 유도(유도 I과 비슷한) 심전도를 30초 기록",
+   "purpose": "심방세동과 동리듬을 구별하는 참고 정보. 진단을 대신하지 않음",
+   "uncertain": [
+    "국내 허가 범위와 지금 쓰는 앱의 판"
+   ],
+   "verification": {
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.apple.com/legal/ifu/ecg/ecg-ifu-2-en_US.pdf"
+    ],
+    "method": "official_page_opened",
+    "status": "verified"
+   }
+  },
+  {
+   "aliases": [
+    "갤럭시워치 심전도",
+    "삼성 ECG 앱",
+    "Galaxy Watch ECG"
+   ],
+   "category": "휴대용 심전도",
+   "do_not_use": [
+    "22세 미만",
+    "심장박동기, 제세동기 등 이식 전자장치가 있는 사람",
+    "심방세동 외의 부정맥이 있는 사람",
+    "임산부에게는 정확도 면에서 적합하지 않음"
+   ],
+   "doc": "wearable-heart-monitor",
+   "document": "ECG App v1.3 사용 설명서 2026-09 (v 5.1)",
+   "error_factors": [
+    "움직임과 말하기",
+    "건조하거나 찬 피부",
+    "손목의 진한 문신",
+    "털이 많은 손목",
+    "더러운 센서"
+   ],
+   "id": "samsung-ecg-app-1-3",
+   "limits": [
+    "심박수 50회 미만이나 150회 초과, 조기박동, 심방세동이 아닌 불규칙 리듬은 '판정불가'로 나옴",
+    "심근경색의 징후를 찾지 못함",
+    "알림이 없다고 심방세동이 없는 것은 아님"
+   ],
+   "manufacturer": "삼성전자",
+   "manufacturer_reported": "1,013명 시험에서 심방세동 기록 민감도 96.0%, 동리듬 기록 특이도 98.7%. 불규칙 리듬 알림은 1시간 이상 심방세동이 이어진 150명 중 102명(68.0%)에게 알림(제조사 발표)",
+   "models": [
+    "갤럭시 워치 4 이상"
+   ],
+   "name": "삼성 헬스 모니터 심전도 앱 1.3",
+   "principle": "한 유도 심전도를 30초 기록. 불규칙 리듬 알림은 광센서로 맥박 간격을 봄(다른 측정)",
+   "purpose": "심방세동과 동리듬을 구별하는 참고 정보. 기존 진단을 대신하지 않음",
+   "uncertain": [],
+   "verification": {
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://images.samsung.com/samsung-health/ifu/IFU_ECG_KR.pdf",
+     "https://images.samsung.com/kdp/apps/samsung-health-monitor/pdf/IFU_IHRN_KR_202306.pdf"
+    ],
+    "method": "official_page_opened",
+    "status": "verified"
+   },
+   "version_note": "2023년 6월 판(앱 1.2)은 심방세동 판정 범위가 50~120회/분이고 100회를 넘는 규칙적인 리듬을 판정불가로 보였다. 앱 판이 다르면 결과 이름도 다르다."
+  },
+  {
+   "aliases": [
+    "갤럭시워치 혈압",
+    "삼성 혈압 앱",
+    "Samsung BP app"
+   ],
+   "category": "커프 없는 혈압계",
+   "conditions": [
+    "28일마다 식약처 허가를 받은 위팔 커프 혈압계로 연속 3번 재서 다시 보정",
+    "측정 전 30분은 음주·카페인·흡연·운동·목욕을 피하고 5분 쉰 뒤, 움직이거나 말하지 않고 잰다"
+   ],
+   "do_not_use": [
+    "부정맥",
+    "심부전·심근경색 병력, 판막증, 심근증 등 심혈관 질환",
+    "말초혈관 질환",
+    "당뇨병",
+    "말기 신부전",
+    "손 떨림 같은 신경 장애",
+    "혈액응고 장애나 혈액 희석제 복용",
+    "손목의 어두운 문신",
+    "임산부",
+    "22세 미만"
+   ],
+   "doc": "blood-pressure-monitor",
+   "document": "혈압 앱 사용 설명서 2024-12 (v 4.2)",
+   "error_factors": [
+    "찬 손",
+    "땀이나 로션",
+    "느슨하거나 꽉 낀 착용",
+    "움직임"
+   ],
+   "id": "samsung-bp-app-1-1",
+   "limits": [
+    "측정 범위 수축기 70~180, 이완기 40~120 mmHg",
+    "보정한 사람과 보정한 손목에서만 유효"
+   ],
+   "manufacturer": "삼성전자",
+   "manufacturer_reported": "85명을 대상으로 ISO 81060-2:2018 절차에 따라 평균 차이 ±5 mmHg 이하, 표준편차 8 mmHg 기준으로 검증(제조사 발표)",
+   "models": [
+    "갤럭시 워치 액티브2",
+    "갤럭시 워치 3",
+    "갤럭시 워치 4 이상"
+   ],
+   "name": "삼성 헬스 모니터 혈압 앱",
+   "principle": "손목 광센서(PPG) 신호를 위팔 커프 혈압으로 보정해 간접 추정",
+   "purpose": "참고용 혈압 측정. 고혈압 진단과 치료 방법을 대신하지 않음",
+   "uncertain": [
+    "2024년 12월 판 이후의 개정 여부"
+   ],
+   "verification": {
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://images.samsung.com/kdp/apps/samsung-health-monitor/pdf/IFU_BP_KR_v1.1_2024-12%20%28v4.2%29.pdf"
+    ],
+    "method": "official_page_opened",
+    "status": "verified"
+   }
+  },
+  {
+   "aliases": [
+    "인바디",
+    "InBody",
+    "InBodyDial"
+   ],
+   "category": "체성분 분석기",
+   "do_not_use": [
+    "심장박동기 등 이식형 의료기기나 생명 유지 장치를 단 사람(검색 결과 발췌. 직접 확인 전이라도 쓰지 말 것)"
+   ],
+   "doc": "body-composition-analyzer",
+   "id": "inbody-h30",
+   "limits": [],
+   "manufacturer": "인바디",
+   "models": [
+    "H30"
+   ],
+   "name": "인바디 다이얼 H30",
+   "principle": "생체전기임피던스(검색 결과 발췌)",
+   "uncertain": [
+    "설명서를 직접 열지 못함(허용되지 않은 주소로 넘어감)",
+    "병원용 모델의 측정 조건"
+   ],
+   "verification": {
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://inbody.com/assets/download/InBody_H30_User_Manual_2023_Rev02_KR_230530.pdf"
+    ],
+    "method": "search_snippet",
+    "status": "needs_check"
+   }
+  },
+  {
+   "aliases": [
+    "에어센스 10",
+    "AirSense"
+   ],
+   "category": "양압기",
+   "doc": "cpap",
+   "id": "resmed-airsense-10",
+   "limits": [],
+   "manufacturer": "ResMed",
+   "models": [
+    "AirSense 10"
+   ],
+   "name": "ResMed AirSense 10",
+   "principle": null,
+   "uncertain": [
+    "설명서를 직접 열지 못함(사이트가 자동 접속을 거절)",
+    "금기와 기기 AHI 산출 방법"
+   ],
+   "verification": {
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://document.resmed.com/en-us/documents/products/machine/airsense-series/user-guide/airsense10_userguide_eur0_row.pdf"
+    ],
+    "method": "search_snippet",
+    "status": "needs_check"
+   }
+  },
+  {
+   "aliases": [
+    "오므론 혈압계",
+    "오므론"
+   ],
+   "category": "자동혈압계",
+   "doc": "blood-pressure-monitor",
+   "id": "omron-hem-7380",
+   "limits": [],
+   "manufacturer": "OMRON",
+   "models": [
+    "HEM-7380-E",
+    "HEM-7380T1-EBK"
+   ],
+   "name": "OMRON HEM-7380 계열 위팔 혈압계",
+   "principle": null,
+   "uncertain": [
+    "설명서를 직접 열지 못함(사이트가 자동 접속을 거절)",
+    "국내 판매 모델과의 대응",
+    "임상 검증 여부"
+   ],
+   "verification": {
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.omron-healthcare.com/storage/files/manuals/hem-7380-e/im1_2_web_im-hem-7380-e-en-02-09-2023.pdf"
+    ],
+    "method": "search_snippet",
+    "status": "needs_check"
+   }
+  }
+ ],
  "doctors": [
   {
    "affiliation": {
