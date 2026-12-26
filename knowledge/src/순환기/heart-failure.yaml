@@ -1,0 +1,39 @@
+id: heart-failure
+title: 심부전
+title_en: Heart failure
+kind: disease
+domain: 순환기
+terms: [심장 기능 저하, 박출률 감소, HFrEF, HFpEF, heart failure]
+symptoms: [호흡곤란, 다리 부기, 피로, 운동 못 견딤]
+test_keys: [nt_probnp, lvef, body_weight]
+specialties:
+  - {dept: 순환기내과, focus: 심부전}
+version: 1
+last_checked: 2026-12-26
+related: [hypertension, atrial-fibrillation, echocardiography]
+sections:
+  정의와 분류:
+    - t: "심장의 구조나 기능 이상으로 증상이나 징후가 있고, 나트륨이뇨펩타이드 상승이나 울혈의 객관적 증거로 뒷받침되는 임상 증후군이다."
+      p: "33605000"
+      q: "a clinical syndrome with symptoms and/or signs caused by a structural and/or functional cardiac abnormality and corroborated by elevated natriuretic peptide levels and/or objective evidence of pulmonary or systemic congestion"
+      l: consensus
+    - t: "박출률 40% 이하는 박출률 감소, 41~49%는 경도 감소, 50% 이상은 보존 심부전으로 나눈다."
+      p: "33605000"
+      q: "HF with reduced ejection fraction (HFrEF): symptomatic HF with LVEF ≤40%"
+      l: consensus
+  주요 증상:
+    - t: "숨참이나 활동 능력 저하가 특징이다."
+      p: "32749493"
+      q: "Heart failure is a clinical syndrome characterized by dyspnea or exertional limitation due to impairment of ventricular filling or ejection of blood or both"
+      l: review
+    - "발목 부기, 누우면 숨참, 며칠 사이 늘어난 체중도 단서다."
+  검사와 한계:
+    - t: "나트륨이뇨펩타이드는 나이, 신장 기능, 비만의 영향을 받는다."
+      p: "30860204"
+      q: "some limitations in using of these markers such as lack of specificity, aging, renal dysfunction or obesity"
+      l: review
+    - "박출률이 정상이어도 심부전일 수 있고, 박출률은 측정마다 몇 %포인트 달라질 수 있다."
+  치료 원칙:
+    - "원인과 박출률에 따라 약이 다르다. 약을 임의로 끊거나 소금·수분을 늘리지 않는다."
+  응급 위험 신호:
+    - "가만히 있어도 숨이 차거나, 분홍색 거품 가래, 가슴 통증, 실신이 있으면 119에 연락한다."

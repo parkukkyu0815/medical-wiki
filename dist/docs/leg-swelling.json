@@ -1,0 +1,159 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "양쪽인지 한쪽인지",
+   "status": "unverified",
+   "text": "갑자기 한쪽만 부으면 심부정맥혈전증을 먼저 확인한다. 양쪽이 서서히 부으면 심장, 신장, 간, 갑상선, 약, 정맥 문제를 함께 본다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Hypertens (Greenwich)",
+    "title": "Comparative peripheral edema for dihydropyridines calcium channel blockers treatment: A systematic review and network meta-analysis.",
+    "year": "2022"
+   },
+   "id": "c2",
+   "level": "systematic_review",
+   "pmid": "35234349",
+   "quote": "One common adverse effect of DHPCCBs is peripheral edema, particularly of the lower limbs",
+   "section": "약 때문일 수 있다",
+   "status": "verified",
+   "text": "암로디핀 같은 칼슘통로차단제의 흔한 부작용이 다리 부기다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Hypertens (Greenwich)",
+    "title": "Comparative peripheral edema for dihydropyridines calcium channel blockers treatment: A systematic review and network meta-analysis.",
+    "year": "2022"
+   },
+   "id": "c3",
+   "level": "systematic_review",
+   "pmid": "35234349",
+   "quote": "The combination of DHPCCBs and renin-angiotensin system blockers has shown to reduce the risk of DHPCCBs-associated peripheral edema compared with DHPCCBs monotherapy",
+   "section": "약 때문일 수 있다",
+   "status": "verified",
+   "text": "안지오텐신계 약을 함께 쓰면 줄어드는 경향이 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "약 때문일 수 있다",
+   "status": "unverified",
+   "text": "약을 스스로 끊지 말고 시작일과 부기가 생긴 날을 적어 처방한 의사에게 보인다."
+  },
+  {
+   "id": "c5",
+   "section": "진료 전에 적어 둘 것",
+   "status": "unverified",
+   "text": "부기가 심한 시간(아침·저녁), 눌렀을 때 자국, 체중 변화, 오래 서 있었는지를 적고 같은 시각에 종아리 둘레를 잰다."
+  },
+  {
+   "id": "c6",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "한쪽 다리 부기와 함께 숨참이나 가슴 통증이 있으면 폐색전증일 수 있어 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "혈관",
+ "hpo": [],
+ "id": "leg-swelling",
+ "kind": "symptom",
+ "links": [],
+ "related": [
+  "deep-vein-thrombosis",
+  "chronic-venous-disease",
+  "heart-failure",
+  "chronic-kidney-disease"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "약 때문일 수 있다": [
+   {
+    "id": "c2",
+    "level": "systematic_review",
+    "pmid": "35234349",
+    "status": "verified",
+    "text": "암로디핀 같은 칼슘통로차단제의 흔한 부작용이 다리 부기다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "systematic_review",
+    "pmid": "35234349",
+    "status": "verified",
+    "text": "안지오텐신계 약을 함께 쓰면 줄어드는 경향이 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "약을 스스로 끊지 말고 시작일과 부기가 생긴 날을 적어 처방한 의사에게 보인다."
+   }
+  ],
+  "양쪽인지 한쪽인지": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "갑자기 한쪽만 부으면 심부정맥혈전증을 먼저 확인한다. 양쪽이 서서히 부으면 심장, 신장, 간, 갑상선, 약, 정맥 문제를 함께 본다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "한쪽 다리 부기와 함께 숨참이나 가슴 통증이 있으면 폐색전증일 수 있어 119에 연락한다."
+   }
+  ],
+  "진료 전에 적어 둘 것": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "부기가 심한 시간(아침·저녁), 눌렀을 때 자국, 체중 변화, 오래 서 있었는지를 적고 같은 시각에 종아리 둘레를 잰다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "혈관외과",
+   "focus": "정맥질환"
+  },
+  {
+   "dept": "순환기내과",
+   "focus": "심부전"
+  },
+  {
+   "dept": "신장내과",
+   "focus": "부종"
+  }
+ ],
+ "symptoms": [
+  "다리 부기",
+  "다리 무거움"
+ ],
+ "terms": [
+  "다리 부종",
+  "발목 부종",
+  "하지부종",
+  "leg edema"
+ ],
+ "test_keys": [
+  "body_weight",
+  "albumin",
+  "creatinine",
+  "urine_acr",
+  "nt_probnp"
+ ],
+ "title": "다리 부기",
+ "title_en": "Leg swelling",
+ "version": "1"
+}

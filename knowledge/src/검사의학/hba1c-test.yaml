@@ -1,0 +1,30 @@
+id: hba1c-test
+title: 당화혈색소 검사의 한계
+title_en: HbA1c test and its limits
+kind: test
+domain: 검사의학
+terms: [당화혈색소, HbA1c, A1C, 당화알부민]
+test_keys: [hba1c, glucose_fasting, hemoglobin, ferritin]
+specialties:
+  - {dept: 내분비내과, focus: 당뇨병}
+version: 1
+last_checked: 2026-12-26
+related: [diabetes-mellitus, iron-deficiency]
+sections:
+  무엇을 보나:
+    - t: "약 석 달 동안의 평균 혈당을 반영하며 모든 사람에게 이상적인 지표는 아니다."
+      p: "32553575"
+      q: "A1C reflects three months of glycemic control and is not an ideal marker in all patient populations"
+      l: review
+  빈혈과 철 결핍:
+    - t: "철 결핍은 혈당이 오르지 않아도 당화혈색소를 높게 보이게 할 수 있다는 고찰이 있다."
+      p: "25994072"
+      q: "HbA1c is likely to be affected by iron deficiency and IDA with a spurious increase in HbA1c values"
+      l: systematic_review
+    - t: "더 최근 분석은 전체 차이를 결론짓지 못했지만 진단 경계 근처에서 잘못 분류될 수 있다고 했다."
+      p: "42798745"
+      q: "Evidence also suggested that IDA may contribute to HbA1c-based glycemic misclassification, particularly near diagnostic thresholds"
+      l: systematic_review
+    - "용혈, 수혈, 신부전, 임신, 이상혈색소도 값을 바꿀 수 있다."
+  경계값일 때:
+    - "빈혈 수치와 페리틴을 같이 보고, 공복혈당이나 포도당부하검사와 맞는지 확인한다. 철분 치료 뒤에는 수치가 내려갈 수 있어 혈당이 좋아진 것과 구별한다."

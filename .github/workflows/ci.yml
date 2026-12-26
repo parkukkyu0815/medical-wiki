@@ -1,0 +1,76 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: PDF·글자 인식 도구와 한글 글꼴
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-kor fonts-noto-cjk > /dev/null
+      - run: pip install -q -r requirements-dev.txt pillow
+      - name: 산출물이 원본과 같은지
+        run: python3 scripts/build_index.py --check && python3 scripts/gen_lean_criteria.py --check
+      - name: 시험과 커버리지
+        run: python3 -m pytest -q -n auto -rs --cov --cov-report=term
+      - name: 시나리오 1~8
+        run: python3 scripts/run_scenarios.py
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      LEAN_SHA256: af71a2569a9f68337de2434829b3008cd8e32c436e9cb6bd8c84a2c2ba3585c9
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lean 4 v4.15.0 설치
+        run: |
+          curl -sSfL -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.15.0/lean-4.15.0-linux.tar.zst
+          echo "$LEAN_SHA256  /tmp/lean.tar.zst" | sha256sum -c -
+          mkdir -p "$HOME/lean" && tar --zstd -xf /tmp/lean.tar.zst -C "$HOME/lean" --strip-components=1
+          echo "$HOME/lean/bin" >> "$GITHUB_PATH"
+      - name: 기준에서 만든 Lean 코드가 최신인지
+        run: python3 scripts/gen_lean_criteria.py --check
+      - name: 증명 빌드
+        working-directory: formal
+        run: lake build
+      - name: sorry나 임의의 공리를 쓰지 않았는지
+        working-directory: formal
+        run: |
+          lake env lean CheckAxioms.lean | tee /tmp/axioms.txt
+          test -s /tmp/axioms.txt
+          ! grep -qE "sorryAx|ofReduceBool" /tmp/axioms.txt
+      - name: 진리표가 저장소의 파일과 같은지
+        working-directory: formal
+        run: lake exe truthtable | diff - truth_table.txt
+  privacy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: 전체 이력의 민감정보 검사
+        run: PYTHONPATH=src python3 -m medwiki privacy . --history

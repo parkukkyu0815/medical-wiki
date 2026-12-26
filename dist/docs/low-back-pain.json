@@ -1,0 +1,158 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Ann Intern Med",
+    "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+    "year": "2017"
+   },
+   "id": "c1",
+   "level": "guideline",
+   "pmid": "28192789",
+   "quote": "most patients with acute or subacute low back pain improve over time regardless of treatment",
+   "section": "경과",
+   "status": "verified",
+   "text": "급성·아급성 허리통증은 치료와 관계없이 시간이 지나면 대부분 나아진다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Ann Intern Med",
+    "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+    "year": "2017"
+   },
+   "id": "c2",
+   "level": "guideline",
+   "pmid": "28192789",
+   "quote": "For patients with chronic low back pain, clinicians and patients should initially select nonpharmacologic treatment with exercise, multidisciplinary rehabilitation",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "만성 허리통증은 운동, 다학제 재활 같은 약이 아닌 방법을 먼저 고른다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "영상검사의 한계",
+   "status": "unverified",
+   "text": "증상이 없는 사람에게서도 디스크 퇴행이나 돌출이 흔히 보이므로, 영상 소견만으로 통증의 원인이라고 단정하지 않는다."
+  },
+  {
+   "id": "c4",
+   "section": "영상검사의 한계",
+   "status": "unverified",
+   "text": "MRI는 누워서 찍는 경우가 많아 서거나 앉을 때만 생기는 변화는 보이지 않을 수 있다."
+  },
+  {
+   "id": "c5",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "소변이 나오지 않거나 대변이 새고, 회음부 감각이 둔해지거나, 다리 힘이 빠르게 빠지면 바로 응급실로 간다."
+  },
+  {
+   "id": "c6",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "발열, 암 병력, 설명되지 않는 체중 감소, 큰 외상이 있으면 일찍 진료받는다."
+  }
+ ],
+ "criteria": [],
+ "domain": "근골격",
+ "hpo": [],
+ "id": "low-back-pain",
+ "kind": "symptom",
+ "links": [],
+ "related": [
+  "cauda-equina-syndrome"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "경과": [
+   {
+    "id": "c1",
+    "level": "guideline",
+    "pmid": "28192789",
+    "status": "verified",
+    "text": "급성·아급성 허리통증은 치료와 관계없이 시간이 지나면 대부분 나아진다.",
+    "where": "abstract"
+   }
+  ],
+  "영상검사의 한계": [
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "증상이 없는 사람에게서도 디스크 퇴행이나 돌출이 흔히 보이므로, 영상 소견만으로 통증의 원인이라고 단정하지 않는다."
+   },
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "MRI는 누워서 찍는 경우가 많아 서거나 앉을 때만 생기는 변화는 보이지 않을 수 있다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "소변이 나오지 않거나 대변이 새고, 회음부 감각이 둔해지거나, 다리 힘이 빠르게 빠지면 바로 응급실로 간다."
+   },
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "발열, 암 병력, 설명되지 않는 체중 감소, 큰 외상이 있으면 일찍 진료받는다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c2",
+    "level": "guideline",
+    "pmid": "28192789",
+    "status": "verified",
+    "text": "만성 허리통증은 운동, 다학제 재활 같은 약이 아닌 방법을 먼저 고른다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "재활의학과",
+   "focus": "척추"
+  },
+  {
+   "dept": "정형외과",
+   "focus": "척추"
+  },
+  {
+   "dept": "신경외과",
+   "focus": "척추"
+  }
+ ],
+ "symptoms": [
+  "허리 통증",
+  "저림·감각 저하",
+  "다리 통증"
+ ],
+ "terms": [
+  "요통",
+  "허리 통증",
+  "허리가 아픔",
+  "허리 아픔",
+  "좌골신경통",
+  "방사통",
+  "다리 저림",
+  "추간판탈출증",
+  "허리디스크",
+  "sciatica",
+  "back pain"
+ ],
+ "test_keys": [],
+ "title": "허리통증",
+ "title_en": "Low back pain",
+ "version": "1"
+}

@@ -1,0 +1,84 @@
+name: 문헌 수집
+# 서지 정보만 모은다. AI를 부르지 않고 결론을 쓰지 않는다. 설명: docs/AUTOMATION.md
+on:
+  schedule:
+    - cron: "17 19 * * 0"   # 한국 시간 월요일 04:17
+    - cron: "43 19 1 * *"   # 한국 시간 매월 2일 04:43
+  push:
+    paths: [literature/topics.json]   # 주제를 바꾸면 한 번 시험한다
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "research, guideline, 비우면 기한이 된 것 모두"
+        default: ""
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+concurrency:
+  group: literature
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: src
+      BRANCH: automation/literature
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q PyYAML
+      - name: 아직 합치지 않은 지난 수집분 위에서 이어 하기
+        if: github.ref_name == github.event.repository.default_branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin "$BRANCH" > /dev/null; then
+            git fetch -q origin "$BRANCH"
+            git merge --no-edit "origin/$BRANCH"
+          fi
+      - name: 수집
+        id: collect
+        continue-on-error: true
+        env:
+          KIND: ${{ inputs.kind }}
+        run: python3 -m medwiki literature collect ${KIND:+--kind "$KIND"} | tee /tmp/collect.json
+      - name: 철회·정정 확인
+        id: retractions
+        continue-on-error: true
+        run: python3 -m medwiki literature retractions | tee /tmp/retractions.json
+      - name: 인용문이 지금 초록에도 있는지
+        id: quotes
+        continue-on-error: true
+        run: python3 -m medwiki literature verify-quotes | tee /tmp/quotes.json
+      - name: 철회 표시를 문서에 반영
+        run: python3 scripts/build_index.py
+      - name: 민감정보 검사
+        run: python3 -m medwiki privacy .
+      - name: 요약
+        if: always()
+        run: |
+          for f in collect retractions quotes; do echo "### $f"; echo '```json'; head -c 6000 "/tmp/$f.json" || true; echo; echo '```'; done >> "$GITHUB_STEP_SUMMARY"
+      - name: 결과를 별도 브랜치에 올리기(자동 병합 안 함)
+        if: github.ref_name == github.event.repository.default_branch
+        run: |
+          git add literature dist knowledge
+          git diff --cached --quiet || git commit -q -m "문헌 수집 결과 갱신"
+          git push origin "HEAD:refs/heads/$BRANCH"
+      - name: 결과 보관
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: literature
+          path: |
+            literature
+            /tmp/*.json
+          retention-days: 14
+      - name: 실패한 단계 알리기
+        if: steps.collect.outcome == 'failure' || steps.retractions.outcome == 'failure' || steps.quotes.outcome == 'failure'
+        run: echo "일부 단계가 실패했습니다. 위 요약을 보세요." && exit 1

@@ -1,0 +1,30 @@
+id: bppv
+title: 양성돌발두위현훈(이석증)
+title_en: Benign paroxysmal positional vertigo
+kind: disease
+domain: 귀코목
+terms: [이석증, 양성 발작성 두위현훈, 체위성 현훈, BPPV, benign paroxysmal positional vertigo]
+symptoms: [회전성 어지럼, 어지럼]
+specialties:
+  - {dept: 이비인후과, focus: 어지럼}
+  - {dept: 신경과, focus: 어지럼}
+version: 1
+last_checked: 2026-12-26
+related: [dizziness, orthostatic-hypotension, migraine]
+sections:
+  개요:
+    - t: "귀 안 반고리관으로 들어간 이석 때문에 머리를 움직일 때 짧게 도는 어지럼이 생긴다."
+      p: "36319052"
+      q: "is the most common cause of brief symptoms of vertigo secondary to head and body movements"
+      l: review
+    - "돌아눕거나 고개를 젖힐 때 수 초에서 1분 안쪽으로 도는 것이 특징이다. 일어설 때만 아찔한 것은 혈압 쪽을 함께 본다."
+  검사와 치료:
+    - t: "진료실에서 머리 위치를 바꿔 눈떨림을 보고 진단하며 이석을 되돌리는 방법으로 치료한다."
+      p: "36319052"
+      q: "Diagnosing and treating it are simple to do in the medical office"
+      l: review
+    - "이석치환술은 어느 쪽, 어느 반고리관인지에 따라 다르므로 먼저 진찰을 받는다."
+  검사의 한계:
+    - "증상이 가라앉은 날에는 눈떨림이 보이지 않을 수 있다."
+  응급 위험 신호:
+    - "걷지 못할 정도의 어지럼, 말 어눌함, 겹쳐 보임, 한쪽 힘 빠짐, 새로운 심한 두통이 함께 있으면 119에 연락한다."

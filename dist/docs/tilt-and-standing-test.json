@@ -1,0 +1,222 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Clin Auton Res",
+    "title": "A practical guide to active stand testing and analysis using continuous beat-to-beat non-invasive blood pressure monitoring.",
+    "year": "2019"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "31076939",
+   "quote": "Cardiovascular responses evoked during the first 3 min of active standing provide a simple means to clinically assess short-term neural and cardiovascular function",
+   "section": "무엇을 보나",
+   "status": "verified",
+   "text": "일어선 뒤 처음 3분 동안의 혈압과 심박 반응을 보면 신경·심혈관 조절을 간단히 살필 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Herzschrittmacherther Elektrophysiol",
+    "title": "Tilt table testing for syncope and collapse.",
+    "year": "2018"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "29696345",
+   "quote": "has proven to be a useful and safe modality for identifying susceptibility to VVS",
+   "section": "무엇을 보나",
+   "status": "verified",
+   "text": "기립경검사는 혈관미주신경성 실신에 대한 취약성을 확인하는 데 쓴다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Herzschrittmacherther Elektrophysiol",
+    "title": "Tilt table testing for syncope and collapse.",
+    "year": "2018"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "29696345",
+   "quote": "the outcome must be consistent with the patient's clinical presentation",
+   "section": "결과 해석",
+   "status": "verified",
+   "text": "검사에서 나온 반응이 평소 증상과 맞아야 의미가 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Physiol Rep",
+    "title": "Mechanisms of tilt-induced vasovagal syncope in healthy volunteers and postural tachycardia syndrome patients without past history of syncope.",
+    "year": "2019"
+   },
+   "id": "c4",
+   "level": "cross_sectional",
+   "pmid": "31250563",
+   "quote": "can result in \"false positives\" in which tilt-induced fainting (tilt+) occurs in the absence of real-world fainting",
+   "section": "결과 해석",
+   "status": "verified",
+   "text": "실제로 실신한 적이 없는 건강한 사람도 검사 중 실신할 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Emerg Med",
+    "title": "WHEN AND HOW TO USE ORTHOSTATIC VITAL SIGNS.",
+    "year": "2022"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "36376006",
+   "quote": "many findings, even some considered \"positive,\" do not provide compelling evidence in favor of or against disease",
+   "section": "결과 해석",
+   "status": "verified",
+   "text": "기립 활력징후는 양성이라도 어떤 병이 있다거나 없다는 강한 증거가 되지 못할 때가 많다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "결과에 영향을 주는 것",
+   "status": "unverified",
+   "text": "누워 쉰 시간, 기울인 각도, 니트로글리세린 사용 여부, 금식과 수분, 복용 약, 검사 시각이 다르면 결과를 그대로 비교할 수 없다."
+  },
+  {
+   "id": "c7",
+   "section": "집에서 잴 때",
+   "status": "unverified",
+   "text": "의료진이 권한 경우에만 하고 붙잡을 곳을 두고 옆에 사람이 있을 때 잰다. 5분 누운 뒤, 선 직후·1분·3분·5분·10분의 혈압과 심박수를 적는다. 쓰러질 것 같으면 바로 눕는다."
+  },
+  {
+   "id": "c8",
+   "section": "검사실 준비",
+   "status": "unverified",
+   "text": "금식 시간과 약 중단 여부는 병원마다 다르므로 예약한 검사실 안내를 따른다. 약을 스스로 끊지 않는다."
+  }
+ ],
+ "criteria": [],
+ "domain": "신경",
+ "hpo": [],
+ "id": "tilt-and-standing-test",
+ "kind": "test",
+ "links": [],
+ "related": [
+  "postural-tachycardia-syndrome",
+  "orthostatic-hypotension",
+  "vasovagal-syncope",
+  "blood-pressure-on-standing"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사실 준비": [
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "금식 시간과 약 중단 여부는 병원마다 다르므로 예약한 검사실 안내를 따른다. 약을 스스로 끊지 않는다."
+   }
+  ],
+  "결과 해석": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "29696345",
+    "status": "verified",
+    "text": "검사에서 나온 반응이 평소 증상과 맞아야 의미가 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "cross_sectional",
+    "pmid": "31250563",
+    "status": "verified",
+    "text": "실제로 실신한 적이 없는 건강한 사람도 검사 중 실신할 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "36376006",
+    "status": "verified",
+    "text": "기립 활력징후는 양성이라도 어떤 병이 있다거나 없다는 강한 증거가 되지 못할 때가 많다.",
+    "where": "abstract"
+   }
+  ],
+  "결과에 영향을 주는 것": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "누워 쉰 시간, 기울인 각도, 니트로글리세린 사용 여부, 금식과 수분, 복용 약, 검사 시각이 다르면 결과를 그대로 비교할 수 없다."
+   }
+  ],
+  "무엇을 보나": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "31076939",
+    "status": "verified",
+    "text": "일어선 뒤 처음 3분 동안의 혈압과 심박 반응을 보면 신경·심혈관 조절을 간단히 살필 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "29696345",
+    "status": "verified",
+    "text": "기립경검사는 혈관미주신경성 실신에 대한 취약성을 확인하는 데 쓴다.",
+    "where": "abstract"
+   }
+  ],
+  "집에서 잴 때": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "의료진이 권한 경우에만 하고 붙잡을 곳을 두고 옆에 사람이 있을 때 잰다. 5분 누운 뒤, 선 직후·1분·3분·5분·10분의 혈압과 심박수를 적는다. 쓰러질 것 같으면 바로 눕는다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "부정맥"
+  },
+  {
+   "dept": "신경과",
+   "focus": "자율신경"
+  }
+ ],
+ "symptoms": [
+  "기립 시 증상",
+  "실신",
+  "어지럼"
+ ],
+ "terms": [
+  "기립경사검사",
+  "기립경검사",
+  "틸트검사",
+  "기립 혈압",
+  "head-up tilt",
+  "active stand test"
+ ],
+ "test_keys": [
+  "orthostatic_hr_increase",
+  "orthostatic_sbp_drop",
+  "orthostatic_dbp_drop"
+ ],
+ "title": "기립경검사와 기립 혈압 검사",
+ "title_en": "Head-up tilt and active standing test",
+ "version": "1"
+}

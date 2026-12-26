@@ -1,0 +1,63 @@
+id: postural-tachycardia-syndrome
+title: 체위기립빈맥증후군
+title_en: Postural tachycardia syndrome
+kind: disease
+domain: 순환기
+terms: [기립빈맥, 기립성 빈맥, 자세기립빈맥증후군, POTS, postural orthostatic tachycardia syndrome, 기립불내증, 기립성 어지럼]
+symptoms: [어지럼, 기립 시 증상, 두근거림, 피로, 운동 못 견딤, 집중 어려움]
+test_keys: [orthostatic_hr_increase, orthostatic_sbp_drop, heart_rate, tsh, hematocrit, hemoglobin]
+specialties:
+  - {dept: 순환기내과, focus: 부정맥}
+  - {dept: 신경과, focus: 자율신경}
+version: 2
+last_checked: 2026-12-26
+related: [orthostatic-hypotension, vasovagal-syncope, tilt-and-standing-test, inappropriate-sinus-tachycardia]
+sections:
+  정의와 진단 기준:
+    - t: 서 있을 때 증상이 자주 생기고, 누웠다가 30초 넘게 선 상태에서 심박수가 30회/분 이상(12~19세는 40회/분 이상) 늘며, 기립성 저혈압이 없는 상태로 설명한다.
+      p: "25980576"
+      q: "an increase in heart rate of ≥30 bpm when moving from a recumbent to a standing position held for more than 30 seconds (or ≥40 bpm in individuals 12 to 19 years of age); and (3) the absence of orthostatic hypotension (>20 mm Hg drop in systolic blood pressure)."
+      l: consensus
+    - t: 2026년 국제 합의문은 심박수 기준을 채우지 못해도 자율신경 이상과 기능 저하를 겪는 사람이 많아 진단과 치료에서 빠진다고 지적한다.
+      p: "42665152"
+      q: "Many patients with orthostatic intolerance experience autonomic dysfunction and functional impairment despite not meeting the required heart rate increase."
+      l: consensus
+  역학:
+    - t: 유병률은 약 0.2%로 보고된다.
+      p: "25980576"
+      q: "The prevalence of POTS is approximately 0.2%, with little variance among 4 published reports."
+      l: consensus
+    - t: 15~25세에 많이 진단되고 환자의 75% 이상이 여성이다.
+      p: "25980576"
+      q: "Most patients present with POTS between the ages of 15 and 25 years, 7 and more than 75% are female."
+      l: consensus
+  주요 증상:
+    - t: 서 있을 때 어지럼, 두근거림, 떨림, 전신 쇠약감, 시야 흐림, 운동 못 견딤, 피로가 나타난다.
+      p: "25980576"
+      q: "frequent symptoms that occur with standing such as lightheadedness, palpitations, tremulousness, generalized weakness, blurred vision, exercise intolerance, and fatigue"
+      l: consensus
+  검사와 평가:
+    - t: 자세한 병력과 진찰, 누운 자세와 선 자세의 활력징후, 12유도 심전도가 기본 평가다.
+      p: "25980576"
+      q: "The evaluation of a patient suspected of having POTS should include a complete history and physical examination, orthostatic vital signs, and a 12-lead electrocardiogram (ECG)."
+      l: consensus
+    - t: 일부 환자는 갑상선 기능검사, 적혈구용적률, 24시간 홀터, 심초음파, 운동부하검사가 도움이 될 수 있다.
+      p: "25980576"
+      q: "Selected patients might benefit from a thyroid function test and hematocrit, 24-hour Holter, transthoracic echocardiogram, and exercise stress testing."
+      l: consensus
+  검사의 한계:
+    - 측정 시각, 수분 섭취, 복용 약, 누워 있던 시간에 따라 심박수 증가 폭이 달라질 수 있어 한 번의 측정으로 단정하기 어렵다.
+  감별할 것:
+    - t: 부적절 동성빈맥은 쉴 때 심박수가 100회/분을 넘고 24시간 평균이 90회/분을 넘는 상태로 따로 구분한다.
+      p: "25980576"
+      q: "The syndrome of inappropriate sinus tachycardia is defined as a sinus heart rate >100 bpm at rest (with a mean 24-hour heart rate >90 bpm not due to primary causes)"
+      l: consensus
+    - 탈수, 빈혈, 갑상선기능항진, 약물, 오랜 침상 생활도 비슷한 모습을 만들 수 있다.
+  치료 원칙:
+    - t: 약이 아닌 방법(증상을 악화시키는 약 조정, 염분·수분, 압박복, 체력 저하 막기)을 먼저 시도한다.
+      p: "25980576"
+      q: "Nonpharmacologic treatments should be attempted first with all patients."
+      l: consensus
+    - 염분을 늘리는 것은 고혈압, 신장질환, 심부전이 있으면 해로울 수 있으므로 의료진과 정해야 한다.
+  응급 위험 신호:
+    - 운동 중 실신, 가슴 통증이나 호흡곤란과 함께 오는 실신은 다른 심장질환을 먼저 확인해야 한다.

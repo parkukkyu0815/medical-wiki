@@ -1,0 +1,218 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Treatment of Hypertension: A Review.",
+    "year": "2022"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "36346411",
+   "quote": "Hypertension, defined as persistent systolic blood pressure (SBP) at least 130 mm Hg or diastolic BP (DBP) at least 80 mm Hg",
+   "section": "정의와 진단 기준",
+   "status": "verified",
+   "text": "미국 종설은 지속해서 수축기 130 mmHg 이상 또는 이완기 80 mmHg 이상을 고혈압으로 정의한다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Cardiol Rev",
+    "title": "Diagnostic and Therapeutic Approach to the Major Secondary Causes of Arterial Hypertension in Young Adults: A Narrative Review.",
+    "year": "2024"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "39729595",
+   "quote": "The 2023 Guideline of the European Society of Hypertension recommends starting pharmacological therapy from grade 1 hypertension (BP ≥140/90 mm Hg)",
+   "section": "정의와 진단 기준",
+   "status": "verified",
+   "text": "유럽 지침은 140/90 mmHg 이상을 1단계 고혈압으로 본다. 나라와 학회마다 기준이 달라 어느 기준인지 밝혀야 한다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "정의와 진단 기준",
+   "status": "unverified",
+   "text": "대한고혈압학회 진료지침의 진단 기준은 원문을 직접 확인하지 못했다. 국내 진료에서는 그 기준을 우선 확인해야 한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Treatment of Hypertension: A Review.",
+    "year": "2022"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "36346411",
+   "quote": "Hypertension is associated with increased risk of cardiovascular disease (CVD) events (coronary heart disease, heart failure, and stroke) and death.",
+   "section": "합병증",
+   "status": "verified",
+   "text": "관상동맥질환, 심부전, 뇌졸중과 사망 위험 증가와 관련된다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "병원에서만 높은 백의고혈압, 병원에서는 정상인 가면고혈압이 있어 가정혈압이나 24시간 혈압을 함께 본다."
+  },
+  {
+   "id": "c6",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "커프 크기, 자세, 측정 직전의 활동·카페인·흡연에 따라 값이 달라진다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Treatment of Hypertension: A Review.",
+    "year": "2022"
+   },
+   "id": "c7",
+   "level": "review",
+   "pmid": "36346411",
+   "quote": "First-line therapy for hypertension is lifestyle modification, including weight loss, healthy dietary pattern that includes low sodium and high potassium intake, physical activity, and moderation or elimination of alcohol consumption.",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "체중 감량, 저염·고칼륨 식사, 운동, 절주 같은 생활습관 교정이 첫 단계다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "id": "c8",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "신장질환이 있거나 칼륨을 높이는 약을 먹으면 칼륨 섭취를 늘리기 전에 의료진과 상의해야 한다."
+  },
+  {
+   "id": "c9",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "매우 높은 혈압과 함께 가슴 통증, 호흡곤란, 심한 두통, 시야 이상, 마비가 있으면 바로 응급실로 간다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [],
+ "id": "hypertension",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "chronic-kidney-disease",
+  "atrial-fibrillation"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "병원에서만 높은 백의고혈압, 병원에서는 정상인 가면고혈압이 있어 가정혈압이나 24시간 혈압을 함께 본다."
+   },
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "커프 크기, 자세, 측정 직전의 활동·카페인·흡연에 따라 값이 달라진다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c9",
+    "status": "unverified",
+    "text": "매우 높은 혈압과 함께 가슴 통증, 호흡곤란, 심한 두통, 시야 이상, 마비가 있으면 바로 응급실로 간다."
+   }
+  ],
+  "정의와 진단 기준": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "36346411",
+    "status": "verified",
+    "text": "미국 종설은 지속해서 수축기 130 mmHg 이상 또는 이완기 80 mmHg 이상을 고혈압으로 정의한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "39729595",
+    "status": "verified",
+    "text": "유럽 지침은 140/90 mmHg 이상을 1단계 고혈압으로 본다. 나라와 학회마다 기준이 달라 어느 기준인지 밝혀야 한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "대한고혈압학회 진료지침의 진단 기준은 원문을 직접 확인하지 못했다. 국내 진료에서는 그 기준을 우선 확인해야 한다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c7",
+    "level": "review",
+    "pmid": "36346411",
+    "status": "verified",
+    "text": "체중 감량, 저염·고칼륨 식사, 운동, 절주 같은 생활습관 교정이 첫 단계다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "신장질환이 있거나 칼륨을 높이는 약을 먹으면 칼륨 섭취를 늘리기 전에 의료진과 상의해야 한다."
+   }
+  ],
+  "합병증": [
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "36346411",
+    "status": "verified",
+    "text": "관상동맥질환, 심부전, 뇌졸중과 사망 위험 증가와 관련된다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과"
+  },
+  {
+   "dept": "가정의학과"
+  },
+  {
+   "dept": "신장내과"
+  }
+ ],
+ "symptoms": [
+  "두통"
+ ],
+ "terms": [
+  "높은 혈압",
+  "혈압 상승",
+  "본태성 고혈압",
+  "high blood pressure",
+  "HTN"
+ ],
+ "test_keys": [
+  "sbp",
+  "dbp",
+  "creatinine",
+  "potassium",
+  "urine_acr",
+  "egfr"
+ ],
+ "title": "고혈압",
+ "title_en": "Hypertension",
+ "version": "1"
+}

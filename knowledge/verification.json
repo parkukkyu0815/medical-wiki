@@ -1,0 +1,2467 @@
+{
+  "note": "근거 문장이 원문에 글자 그대로 있는지만 확인한 기록이다. 주장이 의학적으로 옳은지 검토한 기록이 아니다.",
+  "quotes": {
+    "007efa483a1b2c645b52103d": {
+      "pmid": "31150188",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f93ab6eea98c48bca2e69a8a844281f5ac3464bad9a70eb9e8ad5523861a525f",
+      "title": "Varicose Veins: Diagnosis and Treatment.",
+      "year": "2019",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "017ed28c984cdc34f4e16d75": {
+      "pmid": "31162242",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6dd73544f4514cbe3d1350a4178815c6a3efd133509adc60ac0f6625d59fbde6",
+      "title": "Effect of Antiplatelet Drugs on D-Dimer Levels: A Systematic Review and Meta-analysis.",
+      "year": "2019",
+      "journal": "J Cardiovasc Pharmacol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "01f7d66414d84b76dab5af42": {
+      "pmid": "40951129",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "a69024183b4ea93c6d3cdd5dc9809f17d2c443071bd4723bc5a0effe8ad3c5da",
+      "title": "Pharmacological Interventions for Orthostatic Hypotension: A Systematic Review.",
+      "year": "2025",
+      "journal": "Cureus",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "0579b7ef35af9fc2ab3c201e": {
+      "pmid": "37847271",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "453a16231e479f2fb00f999495cefb4735bd79a9a31dcfa34767db3711eca55b",
+      "title": "Hyperthyroidism: A Review.",
+      "year": "2023",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "063e4dd8bb37ac5a189b4be3": {
+      "pmid": "39484805",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0d42c187979673a5f5cb608c1eb85ee861436765662cf9bdbb041c804fa10524",
+      "title": "Performance of consumer wrist-worn sleep tracking devices compared to polysomnography: a meta-analysis.",
+      "year": "2025",
+      "journal": "J Clin Sleep Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "06456654546606d4f2ec6421": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "067e415611bfc7ca8d9205d5": {
+      "pmid": "39941219",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "ca3f32ac85c2b5b779064979d8a4172c96e7526805c9abf36e405cbf91e139af",
+      "title": "Defining Global Thresholds for Serum Ferritin: A Challenging Mission in Establishing the Iron Deficiency Diagnosis in This Era of Striving for Health Equity.",
+      "year": "2025",
+      "journal": "Diagnostics (Basel)",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "075e307f9b1ea8fcb5f7e06c": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "07a159cf339c111ed6417b56": {
+      "pmid": "39484805",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0d42c187979673a5f5cb608c1eb85ee861436765662cf9bdbb041c804fa10524",
+      "title": "Performance of consumer wrist-worn sleep tracking devices compared to polysomnography: a meta-analysis.",
+      "year": "2025",
+      "journal": "J Clin Sleep Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "08131399c0be1b29941c8ce9": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "081439f0f2a3b3dd86f44102": {
+      "pmid": "38043959",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "193d19fa3eff78c7c0292ec13b7052c63a715b4a7adf22298c0a3c953d09a98b",
+      "title": "Migraine without aura.",
+      "year": "2023",
+      "journal": "Handb Clin Neurol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "086db0d40c4528b75d2ef156": {
+      "pmid": "28192789",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "d9b9e2d27992d85c264122bc3b0aae336d7d1b21cc7abbff98871f77a7cf3aca",
+      "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+      "year": "2017",
+      "journal": "Ann Intern Med",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "096a55c2a97ba61feb674c01": {
+      "pmid": "38212040",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0302cc4cc6d56a516d405e382de0f19ceb62ac92baed78ce5661a6ba028a86fa",
+      "title": "EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis: 2023 update.",
+      "year": "2024",
+      "journal": "Ann Rheum Dis",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "09ca160d27a41db2d3eedd33": {
+      "pmid": "32553575",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "35459d3a2a4387c64ebc47f3b93dd01c23cf106751af979272f6d357462a84f5",
+      "title": "Applications and pitfalls of hemoglobin A1C and alternative methods of glycemic monitoring.",
+      "year": "2020",
+      "journal": "J Diabetes Complications",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "09f2e6c7ca0d7753fa7157c7": {
+      "pmid": "30736887",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "ed50a772e9402fbcca4f757b63c08dec312d4a0cfb66997ea03d12e76ea1901a",
+      "title": "Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+      "year": "2019",
+      "journal": "J Clin Sleep Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "0a68b60483dd8fcc1cfb64de": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "0c9dcb1d3a1ea45b12238a7d": {
+      "pmid": "33605000",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "029195f3a57deb29016e6a4356fe75f4c5a32e2043f2e8f255883582b9f48f9d",
+      "title": "Universal definition and classification of heart failure: a report of the Heart Failure Society of America, Heart Failure Association of the European Society of Cardiology, Japanese Heart Failure Society and Writing Committee of the Universal Definition of Heart Failure: Endorsed by the Canadian Heart Failure Society, Heart Failure Association of India, Cardiac Society of Australia and New Zealand, and Chinese Heart Failure Association.",
+      "year": "2021",
+      "journal": "Eur J Heart Fail",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "0e5a1d6d4bbb7bbee2365e04": {
+      "pmid": "39885176",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "cc96491738b9180b548278de28cc312ee88cce83154c9d0912fe0be8691c0b8f",
+      "title": "Chronic kidney disease.",
+      "year": "2025",
+      "journal": "Nat Rev Dis Primers",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "10a4a538c196f20b9e3e0d57": {
+      "pmid": "38828931",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "249ca9e9f9c6797af715e3a453885847a16a1a1531c817976eaa3240eb292795",
+      "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+      "year": "2024",
+      "journal": "J Clin Endocrinol Metab",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "11400fa17af63edab9f39a79": {
+      "pmid": "36537071",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1b960e03fc4ddf76f1a58a861e51e143bff17e0dba4f834f152a1b52ef4c7258",
+      "title": "Biological variation: recent development and future challenges.",
+      "year": "2023",
+      "journal": "Clin Chem Lab Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "128181401928a557703c31ed": {
+      "pmid": "31150188",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f93ab6eea98c48bca2e69a8a844281f5ac3464bad9a70eb9e8ad5523861a525f",
+      "title": "Varicose Veins: Diagnosis and Treatment.",
+      "year": "2019",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1669017c4cc12941a2c26607": {
+      "pmid": "41376592",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2d637b9e4d8cd57ebb84ad1f212a01900db753e0adae1a7c3350d36533a3b05d",
+      "title": "Cuffless Devices for the Measurement of Blood Pressure: A Scientific Statement From the American Heart Association.",
+      "year": "2026",
+      "journal": "Hypertension",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1781e9c4ff12589552e9a0b1": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "1a5cae70b858c49dc1c1af79": {
+      "pmid": "37168389",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "fbb37bdce8928ebf9b10a25d76a15fe2ae2dd507d5ddf953d3eb476da8a2447f",
+      "title": "Estimated GFR Accuracy When Cystatin C- and Creatinine-Based Estimates Are Discrepant in Older Adults.",
+      "year": "2023",
+      "journal": "Kidney Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1b5d95eab8c000c3036745a7": {
+      "pmid": "40136306",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "e85b1d7495a0e804a18603363f8c03a0764e35c62a7cf545a28579d73e5eacf9",
+      "title": "Long-Term Risk of Stroke After Transient Ischemic Attack or Minor Stroke: A Systematic Review and Meta-Analysis.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1b671b3d42bc83e61982f40b": {
+      "pmid": "29272561",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "68ae1344d2856ef83e755e69f5eebf0e5683462848f0b5d3a7a68c09567c0a9f",
+      "title": "Variability of left ventricular volume and ejection fraction measurements using contrast echocardiography: The influence of the left ventricular length measurements in a large cohort of patients during monitoring cardiotoxic effects of chemotherapy.",
+      "year": "2018",
+      "journal": "Echocardiography",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1be3335c3aa060b175021d9c": {
+      "pmid": "34957774",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "208e186c83421b80e8419d89230935f543a373e4ab6c099794771578ec028118",
+      "title": "Inappropriate sinus tachycardia: a review.",
+      "year": "2021",
+      "journal": "Rev Cardiovasc Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1c2cdc844ee78ce3ba02ec72": {
+      "pmid": "36382763",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "092ca0e2319b1f13d34c26cdc9d3412ef4f150682dcc3109972c801dd2f4e0d9",
+      "title": "Male osteoporosis.",
+      "year": "2022",
+      "journal": "Arch Endocrinol Metab",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1dafe42120509a61b87a0681": {
+      "pmid": "40249369",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "3b15100bd1d62796b1bc796e3397811560d7ab26c256d76903a7a46eb4e9a0df",
+      "title": "Ambulatory blood pressure monitoring, European guideline targets, and cardiovascular outcomes: an individual patient data meta-analysis.",
+      "year": "2025",
+      "journal": "Eur Heart J",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1ed4370703ea78af79f984d4": {
+      "pmid": "30699470",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1ea98ee041e17384e8cfa41e6165a2165cf40a735b9a6456299983385bbf2196",
+      "title": "General health checks in adults for reducing morbidity and mortality from disease.",
+      "year": "2019",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "1ee3cf6af69f143f8810c588": {
+      "pmid": "25430861",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "c1d3cb6528f87fdb90772b5b11aa51a618a1cbb27fbf27969862433dbaabcf15",
+      "title": "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations.",
+      "year": "2015",
+      "journal": "AJNR Am J Neuroradiol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "2110d5e8d7067bda5535b807": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "23094295094b97ddbd8f2115": {
+      "pmid": "42665152",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "39ca70dbb44be989fae313fc2348ff4541514fd4fdaa8d3459e394da0c57ff1b",
+      "title": "Postural orthostatic tachycardia syndrome (POTS) and dysautonomia: International multidisciplinary expert consensus.",
+      "year": "2027",
+      "journal": "Am J Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "237d6680dbdfce9b6d930b7f": {
+      "pmid": "28153426",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1db3d1cdf146638234d269a5c0a1ff2f4b8d77d9f5a0c15d3b4f1a83636b8cd8",
+      "title": "Factors Affecting Gastrointestinal Absorption of Levothyroxine: A Review.",
+      "year": "2017",
+      "journal": "Clin Ther",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "239d91e348b976b0d4db69c7": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "23ed59b6795bfa857895f0f5": {
+      "pmid": "29696345",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1abba2024f8b695e217d4668aec965c7b9eac6c03455f3427c67234c7a13fd2a",
+      "title": "Tilt table testing for syncope and collapse.",
+      "year": "2018",
+      "journal": "Herzschrittmacherther Elektrophysiol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "24ba1a8aa032cc1a37084307": {
+      "pmid": "30699470",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1ea98ee041e17384e8cfa41e6165a2165cf40a735b9a6456299983385bbf2196",
+      "title": "General health checks in adults for reducing morbidity and mortality from disease.",
+      "year": "2019",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "25bd3f95decc4e243bed5a53": {
+      "pmid": "33724327",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9f77bc4f64a698c0a898245b12d9e5f164d1687dc032b5b6a2e39d23acc3d885",
+      "title": "Diagnosis and Management of Transient Ischemic Attack and Acute Ischemic Stroke: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "26f5ed2467b15078507a985b": {
+      "pmid": "34732752",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "e3b27bb19295d8fdf5705f79d21423b0d9e07bb519da02588991ab6add24d117",
+      "title": "Restless legs syndrome.",
+      "year": "2021",
+      "journal": "Nat Rev Dis Primers",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "271cb1569348cfba68bdceee": {
+      "pmid": "34100866",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "93f33fb41b59bfe103cac7336b5c1603f06b19238de31f4c913e9002778bb6f8",
+      "title": "General Health Checks in Adult Primary Care: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "285720092a8d3d0f37bf849a": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "296c1c3e5645288ab3ee4694": {
+      "pmid": "35752200",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "bf07d0042fb8eed56bf92239b1ebf68517de131435c754fe168e4164985edd6e",
+      "title": "Diagnosis of thyroid nodules.",
+      "year": "2022",
+      "journal": "Lancet Diabetes Endocrinol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "2afeb10e073f295e2ecd6cf1": {
+      "pmid": "40526155",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2a27dfbe8e365fb70ee27b92c26c225d2c04e01f47e14c228232871e8575f31e",
+      "title": "Diagnosis and treatment of vertigo and dizziness : Interdisciplinary guidance paper for clinical practice.",
+      "year": "2025",
+      "journal": "HNO",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "2b74959558b24c145fc397da": {
+      "pmid": "34028001",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "6c8cd383606aa3afbe085e884ad66dd6733a4e1d63bd0e5c3a50529492050313",
+      "title": "Serum or plasma ferritin concentration as an index of iron deficiency and overload.",
+      "year": "2021",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "2bb7287588f7f8dbf66ed33f": {
+      "pmid": "37358008",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "bf7ef1186944a386625dad3a91afa847edf73a771b3da59302e158e31436e534",
+      "title": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management.",
+      "year": "2023",
+      "journal": "Eur Thyroid J",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "2e2419c5140bc06a8d5a163a": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "2e6b16d962bf1a42bdc3bbb4": {
+      "pmid": "34061140",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "8540b778a275b607f8ae8b342846570a6aaa94e0c841d686e6214188032a5c70",
+      "title": "Lower Extremity Peripheral Artery Disease Without Chronic Limb-Threatening Ischemia: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3081bde18511624f77f33ac0": {
+      "pmid": "40118084",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7563f5f50d1d70611101e70d5089ff119c3ae60cc3eab40ed206e7e057c092bb",
+      "title": "Positive airway pressure therapy and all-cause and cardiovascular mortality in people with obstructive sleep apnoea: a systematic review and meta-analysis of randomised controlled trials and confounder-adjusted, non-randomised controlled studies.",
+      "year": "2025",
+      "journal": "Lancet Respir Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "31551394e6c8d81b9ca3173a": {
+      "pmid": "30736887",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "ed50a772e9402fbcca4f757b63c08dec312d4a0cfb66997ea03d12e76ea1901a",
+      "title": "Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+      "year": "2019",
+      "journal": "J Clin Sleep Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3163fd19fe6371516fba9797": {
+      "pmid": "33605000",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "029195f3a57deb29016e6a4356fe75f4c5a32e2043f2e8f255883582b9f48f9d",
+      "title": "Universal definition and classification of heart failure: a report of the Heart Failure Society of America, Heart Failure Association of the European Society of Cardiology, Japanese Heart Failure Society and Writing Committee of the Universal Definition of Heart Failure: Endorsed by the Canadian Heart Failure Society, Heart Failure Association of India, Cardiac Society of Australia and New Zealand, and Chinese Heart Failure Association.",
+      "year": "2021",
+      "journal": "Eur J Heart Fail",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "33e94847f9a0fdf969ada10e": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "347fc65294d0ead1f034e94f": {
+      "pmid": "20949888",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "4cbfa8d49713a81b07ed26e75c78bb4aa04a9aa4a514b2dc885d3e799b670578",
+      "title": "Common types of supraventricular tachycardia: diagnosis and management.",
+      "year": "2010",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "374b86903619656be8fe1c9b": {
+      "pmid": "34130605",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "127c00638f0879805127587135860fce7180a51f106a47d98e12aeebb71ef3c6",
+      "title": "Managing biological variation data: modern approaches for study design and clinical application.",
+      "year": "2021",
+      "journal": "Crit Rev Clin Lab Sci",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "37d681aa62bda09c91f0132f": {
+      "pmid": "40961307",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6d73db39c5989916c8d4ccfdc53d5687689d31ce8a751087e10ebe0a3676b4f0",
+      "title": "Vitamin B12 Deficiency: Common Questions and Answers.",
+      "year": "2025",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3a68ac5e5e37e78e2216fb94": {
+      "pmid": "35852524",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2eb76145a8bafbf461eed361ef225811349b168ba3156af19ea25bcff6adc33c",
+      "title": "Diagnosis and Management of Hyponatremia: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3a81058bc9b34fd0f67b6c98": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "3ab8eca205ee5ca8c03e3177": {
+      "pmid": "36376006",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2a55bcec2b8ce3d1c6cf9e379b943e11cbd2f4fad3b10f6fc90a97b5627df245",
+      "title": "WHEN AND HOW TO USE ORTHOSTATIC VITAL SIGNS.",
+      "year": "2022",
+      "journal": "J Emerg Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3d455e12693cfce2cb83f234": {
+      "pmid": "35882565",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6f2b7cbcbf892595d4ad323ac3d87bff76883d5a6cb00e24fcff4f7d59a202d3",
+      "title": "2022 Consensus statement on the management of familial hypercholesterolemia in Korea.",
+      "year": "2022",
+      "journal": "Korean J Intern Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3d95c72408d4e81dcf97691d": {
+      "pmid": "40961307",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6d73db39c5989916c8d4ccfdc53d5687689d31ce8a751087e10ebe0a3676b4f0",
+      "title": "Vitamin B12 Deficiency: Common Questions and Answers.",
+      "year": "2025",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3e0c21365527b11739184369": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "3f0b27f9f787cbf6f82561a3": {
+      "pmid": "32690622",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "e690c6058ee9e3f8dfaacfc403c8ba854340777edfad8a486e7c0e9e3644d04e",
+      "title": "Establishing reference ranges for ambulatory electrocardiography parameters: meta-analysis.",
+      "year": "2020",
+      "journal": "Heart",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "3ffbd8739f8b4045caaf6027": {
+      "pmid": "32339046",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6c7c18b6f56ec025751c2c736da5a408ee814efb3ac9e90bb4f4297a84d39c70",
+      "title": "Evaluation and Management of Premature Ventricular Complexes.",
+      "year": "2020",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "415fc28c53ff7207f8c6cbef": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "41906b839ea80a799d4b487d": {
+      "pmid": "40587168",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f1dc009ff853c0509ffd8e21a2c32cd050ca07e0e1f43fdac12ae3ed7c9b7824",
+      "title": "Osteoporosis: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "42327876abdca8784e306345": {
+      "pmid": "29931244",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "82a9d103a167db6be611037052ffe1f720378f30baafaca673394ba44e267f12",
+      "title": "Inappropriate sinus tachycardia.",
+      "year": "2019",
+      "journal": "Europace",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "4322a2428be68c1cc316fd72": {
+      "pmid": "34061140",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "8540b778a275b607f8ae8b342846570a6aaa94e0c841d686e6214188032a5c70",
+      "title": "Lower Extremity Peripheral Artery Disease Without Chronic Limb-Threatening Ischemia: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "43610430e6e55bbf69360f05": {
+      "pmid": "36180964",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "dd3592e739c00503fb9bd2547cf7730aeabf89b1c8d5d95bfbddb938d55645ad",
+      "title": "Home blood pressure monitoring: a position statement from the Korean Society of Hypertension Home Blood Pressure Forum.",
+      "year": "2022",
+      "journal": "Clin Hypertens",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "43de95ac7b86fc6b7e9b1881": {
+      "pmid": "39448132",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9eb767273b96688671e9b39d7908f7366f1689ef0cc9997b91b60dd88b26c6d0",
+      "title": "Postmenopausal Osteoporosis: A Review of Latest Guidelines.",
+      "year": "2024",
+      "journal": "Endocrinol Metab Clin North Am",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "441b49b12efbae918f5c3af4": {
+      "pmid": "38937026",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "b3b18a8944c881dc0204bbfa0b6728f83e6cbfbcf26ae88ea1c42982d916fbc3",
+      "title": "The origin of ferritin reference intervals: a systematic review.",
+      "year": "2024",
+      "journal": "Lancet Haematol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "44b1039f3e9f61c42a52ee7c": {
+      "pmid": "37847271",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "453a16231e479f2fb00f999495cefb4735bd79a9a31dcfa34767db3711eca55b",
+      "title": "Hyperthyroidism: A Review.",
+      "year": "2023",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "44c8554d23dbbd3749bcad5e": {
+      "pmid": "40961307",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6d73db39c5989916c8d4ccfdc53d5687689d31ce8a751087e10ebe0a3676b4f0",
+      "title": "Vitamin B12 Deficiency: Common Questions and Answers.",
+      "year": "2025",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "45a8d44c1b57748fae5680cc": {
+      "pmid": "38851997",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9665d0a8aaa2ed0c1453d427a955dd35e5002301fa1c088ac3051c9b406f0595",
+      "title": "EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD).",
+      "year": "2024",
+      "journal": "J Hepatol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "45c7bab1a6124cd7fbb1bb28": {
+      "pmid": "39283849",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0451bc7ac5bd629a3a804ec431140528759895b5c7920ad125469530f4809715",
+      "title": "Palpitations: Evaluation, Management, and Wearable Smart Devices.",
+      "year": "2024",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "47c2f4b6d6734571157d3db9": {
+      "pmid": "39152228",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1ac5c939ec73fe4ab245b8413b900d89b70bbbddef414dd1291a942cb72fdf1f",
+      "title": "Thyroid nodules: diagnosis and management.",
+      "year": "2024",
+      "journal": "Nat Rev Endocrinol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "489babdc8485c79f46423f71": {
+      "pmid": "33560326",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "fa60c0a09a9200ec976432e6cf7651db9ddfc4061a7cb2529d46bd047c1aabd0",
+      "title": "Diagnosis and Treatment of Hip and Knee Osteoarthritis: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "4a800b27237cb20d6664de3d": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "4b0aebd8f89352eb6c0f6fa9": {
+      "pmid": "27887750",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "117ea80aff4984fd5c4f205860726d0651b66f12dda800abe850727c6dd7122c",
+      "title": "Chronic Kidney Disease.",
+      "year": "2017",
+      "journal": "Lancet",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "4d6afc68eb29753707cb3cb6": {
+      "pmid": "40587168",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f1dc009ff853c0509ffd8e21a2c32cd050ca07e0e1f43fdac12ae3ed7c9b7824",
+      "title": "Osteoporosis: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "4d6cbe571ee30c4e85a19774": {
+      "pmid": "29384983",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f920847b7bf40ce7aa5e992d149121586b4a125fe55472d810435b5f70c3d251",
+      "title": "A universal standard for the validation of blood pressure measuring devices: Association for the Advancement of Medical Instrumentation/European Society of Hypertension/International Organization for Standardization (AAMI/ESH/ISO) Collaboration Statement.",
+      "year": "2018",
+      "journal": "J Hypertens",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "4d8415a068d0625f8d3ce0fc": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "501a2d30453bc249f2076981": {
+      "pmid": "25430861",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "c1d3cb6528f87fdb90772b5b11aa51a618a1cbb27fbf27969862433dbaabcf15",
+      "title": "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations.",
+      "year": "2015",
+      "journal": "AJNR Am J Neuroradiol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "529f3df4f4f5e258d14453a8": {
+      "pmid": "36049498",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "98d5d8a4623205fd663661446a8069c357f03764ffb1c0a84fdb4b02a2abfe7b",
+      "title": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials.",
+      "year": "2022",
+      "journal": "Lancet",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "5485e43d4973ee52c9b4df95": {
+      "pmid": "38828931",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "249ca9e9f9c6797af715e3a453885847a16a1a1531c817976eaa3240eb292795",
+      "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+      "year": "2024",
+      "journal": "J Clin Endocrinol Metab",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "5771c998107285908c8926cf": {
+      "pmid": "31307609",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "364d6aafcfbf5e9e362b1cf259cc7b856380e7e20aba284bc0721f16bcb76a8e",
+      "title": "Electrodiagnosis of radiculopathy.",
+      "year": "2019",
+      "journal": "Handb Clin Neurol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "57a56038b19a624078a06279": {
+      "pmid": "32749493",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "cca28c8f124f14c11c6d8dc66e062d2d601ce9f5d4b118cbebc30d181b3d5f22",
+      "title": "Heart Failure With Reduced Ejection Fraction: A Review.",
+      "year": "2020",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "58853ca382bffcac60fc9bee": {
+      "pmid": "34322188",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "385582665232a0652cd610058b9875a91bc4a50f128897b5c4b48d45a34cd285",
+      "title": "Imaging features of the aging spine.",
+      "year": "2021",
+      "journal": "Pol J Radiol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "58d65badb9b835dadea1c83c": {
+      "pmid": "38851997",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9665d0a8aaa2ed0c1453d427a955dd35e5002301fa1c088ac3051c9b406f0595",
+      "title": "EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD).",
+      "year": "2024",
+      "journal": "J Hepatol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "5b3fb271279c2a0fe23a9d40": {
+      "pmid": "42551497",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f2d8fc3c3863f45a58fe27cc7155aae1705ddbbc7f02999bb9deb32a43b14cfd",
+      "title": "Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications.",
+      "year": "2027",
+      "journal": "Trends Cardiovasc Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "5bb2c430d08323af117709ee": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "5c16d889532548ff2e198251": {
+      "pmid": "19805654",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "dbe39271d9bd4cecb76bbdceb43133419ef167cd09b7e37f716a8cd9d8b9baaa",
+      "title": "Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity.",
+      "year": "2009",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "5f3af2ca14e8369a0eed8372": {
+      "pmid": "30860204",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "8a81a7ca5e6096db092fad5f6c3a1c993e0497925d92449afe0f1727a7850bef",
+      "title": "Natriuretic Peptides in Clinical Practice.",
+      "year": "2019",
+      "journal": "Anatol J Cardiol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "60cfb821db4669f13aa58e7d": {
+      "pmid": "37847271",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "453a16231e479f2fb00f999495cefb4735bd79a9a31dcfa34767db3711eca55b",
+      "title": "Hyperthyroidism: A Review.",
+      "year": "2023",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6386eb4fa4127fcc62540ac0": {
+      "pmid": "20949888",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "4cbfa8d49713a81b07ed26e75c78bb4aa04a9aa4a514b2dc885d3e799b670578",
+      "title": "Common types of supraventricular tachycardia: diagnosis and management.",
+      "year": "2010",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "646630df67804d2fb16dd725": {
+      "pmid": "30297760",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "3c0cc905fb3aca4859681bafc89a247a5a2bb790ef611b8e6c535f7b240c29d6",
+      "title": "Bioelectrical impedance analysis for body composition assessment: reflections on accuracy, clinical utility, and standardisation.",
+      "year": "2019",
+      "journal": "Eur J Clin Nutr",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "64b2db5f7962caac2ec117e1": {
+      "pmid": "28081660",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f60707d61e887fca029a788889fe2b020f9418a11f94b5750ea5ee79cad2f070",
+      "title": "Valsalva maneuver in phlebologic practice.",
+      "year": "2018",
+      "journal": "Phlebology",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6715b5187bdb23ed243d32b6": {
+      "pmid": "19805654",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "dbe39271d9bd4cecb76bbdceb43133419ef167cd09b7e37f716a8cd9d8b9baaa",
+      "title": "Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity.",
+      "year": "2009",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6ac3f7d9e69d0dde29d29a52": {
+      "pmid": "32339046",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6c7c18b6f56ec025751c2c736da5a408ee814efb3ac9e90bb4f4297a84d39c70",
+      "title": "Evaluation and Management of Premature Ventricular Complexes.",
+      "year": "2020",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6d42636fb9757a81c8f00b97": {
+      "pmid": "32339046",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6c7c18b6f56ec025751c2c736da5a408ee814efb3ac9e90bb4f4297a84d39c70",
+      "title": "Evaluation and Management of Premature Ventricular Complexes.",
+      "year": "2020",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6da73ad2ba713908f52b9c2d": {
+      "pmid": "39729595",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "c159c85f4598733b26ab929daa0876aa4966d5af741793cb22f2c0b145ea6fae",
+      "title": "Diagnostic and Therapeutic Approach to the Major Secondary Causes of Arterial Hypertension in Young Adults: A Narrative Review.",
+      "year": "2024",
+      "journal": "Cardiol Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6e1a568267a48e41775cbd50": {
+      "pmid": "31378331",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "b32d28c736fd07f89427239afac7d26841fb1627c6cf3f20b6cc4741b406bdcb",
+      "title": "Supraventricular Tachycardia.",
+      "year": "2019",
+      "journal": "Med Clin North Am",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6f0acf905ea4edf42dea5c97": {
+      "pmid": "34732752",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "e3b27bb19295d8fdf5705f79d21423b0d9e07bb519da02588991ab6add24d117",
+      "title": "Restless legs syndrome.",
+      "year": "2021",
+      "journal": "Nat Rev Dis Primers",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "701972bd352605b2e0135c24": {
+      "pmid": "29696345",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1abba2024f8b695e217d4668aec965c7b9eac6c03455f3427c67234c7a13fd2a",
+      "title": "Tilt table testing for syncope and collapse.",
+      "year": "2018",
+      "journal": "Herzschrittmacherther Elektrophysiol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "70735a821f9d9e9bda2d355f": {
+      "pmid": "31287527",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "716e4cf9cae1fe75ad994496ad822d9a6b370a1ac067142ca411509bf69c0ca2",
+      "title": "Subclinical Hypothyroidism: A Review.",
+      "year": "2019",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "70c306a967dfc764f938c2f6": {
+      "pmid": "32921618",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "5d01636a5a7e7a7a45a7aafe50c2da4c758fdf86ae848c649d95daad711462d5",
+      "title": "Diagnostic accuracy of smart gadgets/wearable devices in detecting atrial fibrillation: A systematic review and meta-analysis.",
+      "year": "2021",
+      "journal": "Arch Cardiovasc Dis",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "715253875bbe17986e86a230": {
+      "pmid": "38016484",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7848660d17eed775bccccbb9209d1494c921da35028d3385812d90d5d8cfdc25",
+      "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+      "year": "2023",
+      "journal": "J Sleep Res",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "7392235fabeb8a06b43b5bc8": {
+      "pmid": "27494075",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6b9f2bdcfeccdc8e63fe509d1541038194e8d709e12ea92df0c27002818f92d8",
+      "title": "D-dimer test for excluding the diagnosis of pulmonary embolism.",
+      "year": "2016",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "73c4ffaac763abc76c610f81": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "7529113c92fd37bf3ed0e3ed": {
+      "pmid": "34732752",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "e3b27bb19295d8fdf5705f79d21423b0d9e07bb519da02588991ab6add24d117",
+      "title": "Restless legs syndrome.",
+      "year": "2021",
+      "journal": "Nat Rev Dis Primers",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "76ebeb86254f3a68bd28661e": {
+      "pmid": "31171260",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "80a8c15e0e2157da9c0c3cae2e19c48dfe6a03ef75c717f42a33f6301568e5c9",
+      "title": "Automated Quantification in Echocardiography.",
+      "year": "2019",
+      "journal": "JACC Cardiovasc Imaging",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "7772e485a2f993a2de282f07": {
+      "pmid": "37847271",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "453a16231e479f2fb00f999495cefb4735bd79a9a31dcfa34767db3711eca55b",
+      "title": "Hyperthyroidism: A Review.",
+      "year": "2023",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "7916edd6d190b19a4f2b0d99": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "79facab5f3f2055cbe29952a": {
+      "pmid": "27494075",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6b9f2bdcfeccdc8e63fe509d1541038194e8d709e12ea92df0c27002818f92d8",
+      "title": "D-dimer test for excluding the diagnosis of pulmonary embolism.",
+      "year": "2016",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "7c2a3ef94245bea885cd82ab": {
+      "pmid": "37998726",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2c430e88c6b76d8238845c9e679a958a716d1cf4d9a6a2187042504532940409",
+      "title": "An Analysis of the Biotin-(Strept)avidin System in Immunoassays: Interference and Mitigation Strategies.",
+      "year": "2023",
+      "journal": "Curr Issues Mol Biol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "7c4aba5a537c2ab608c9ee14": {
+      "pmid": "30047297",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "b12f4808076b9fcb3bb8cc834b94affc68b4cd826b5b0bcc4e9e4a8fac43f26b",
+      "title": "Distinguishing reference intervals and clinical decision limits - A review by the IFCC Committee on Reference Intervals and Decision Limits.",
+      "year": "2018",
+      "journal": "Crit Rev Clin Lab Sci",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "7ca02f1601391436d387ebd3": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "8076c20ff55288d9bc5f6e93": {
+      "pmid": "26615596",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "0927c7f4d9b48d82a1958b2026e5aa38d0d0a2a43c50e3c4f499ef2fda49b115",
+      "title": "Correlation Between Flexible Fiberoptic Laryngoscopic and Polysomnographic Findings in Patients with Mucopolysaccharidosis Type VI.",
+      "year": "2016",
+      "journal": "JIMD Rep",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "81286e4c99ddbfeda15afa41": {
+      "pmid": "29931244",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "82a9d103a167db6be611037052ffe1f720378f30baafaca673394ba44e267f12",
+      "title": "Inappropriate sinus tachycardia.",
+      "year": "2019",
+      "journal": "Europace",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "8143d4d7946f4258fefee1d8": {
+      "pmid": "26174784",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "a24e6c3003b0d4f4158b85bbd324dacb18c4fac609b70f89446637f514bdf033",
+      "title": "Orthostatic Hypotension: Mechanisms, Causes, Management.",
+      "year": "2015",
+      "journal": "J Clin Neurol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "824a76c807efff0f7b89819a": {
+      "pmid": "30047297",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "b12f4808076b9fcb3bb8cc834b94affc68b4cd826b5b0bcc4e9e4a8fac43f26b",
+      "title": "Distinguishing reference intervals and clinical decision limits - A review by the IFCC Committee on Reference Intervals and Decision Limits.",
+      "year": "2018",
+      "journal": "Crit Rev Clin Lab Sci",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "87d476dee7e797e2d00fdb38": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "8981730adbbcd0a2dc70a162": {
+      "pmid": "29384983",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f920847b7bf40ce7aa5e992d149121586b4a125fe55472d810435b5f70c3d251",
+      "title": "A universal standard for the validation of blood pressure measuring devices: Association for the Advancement of Medical Instrumentation/European Society of Hypertension/International Organization for Standardization (AAMI/ESH/ISO) Collaboration Statement.",
+      "year": "2018",
+      "journal": "J Hypertens",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "8b260272dcb13cae2f760fd9": {
+      "pmid": "28153426",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1db3d1cdf146638234d269a5c0a1ff2f4b8d77d9f5a0c15d3b4f1a83636b8cd8",
+      "title": "Factors Affecting Gastrointestinal Absorption of Levothyroxine: A Review.",
+      "year": "2017",
+      "journal": "Clin Ther",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "8b8403576fcf7cc7c1d980b9": {
+      "pmid": "33560326",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "fa60c0a09a9200ec976432e6cf7651db9ddfc4061a7cb2529d46bd047c1aabd0",
+      "title": "Diagnosis and Treatment of Hip and Knee Osteoarthritis: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "8c9c8ece427c1180d623cf9d": {
+      "pmid": "26136205",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "de21d38426b88e1931445cab4627fd0b049b964b1a3125b32e03239241a8f010",
+      "title": "Home blood pressure monitoring: Australian Expert Consensus Statement.",
+      "year": "2015",
+      "journal": "J Hypertens",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "8ee9fb4ef4fe445e7f1ed2b1": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "93093eef284a692360027af6": {
+      "pmid": "35234349",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "b1b860f3a08fd4112d4430aa57e7f3031c0e966c8f59b602b73c081c00e682df",
+      "title": "Comparative peripheral edema for dihydropyridines calcium channel blockers treatment: A systematic review and network meta-analysis.",
+      "year": "2022",
+      "journal": "J Clin Hypertens (Greenwich)",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "93d735202f9c8da62f9f9813": {
+      "pmid": "40900603",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2ccc8a86bcb44e12223098b86d5aeeee01e3b0e84f38d3345ca01c3caef1bbfb",
+      "title": "Hypothyroidism: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "95f403567ef2286a7de06e87": {
+      "pmid": "36346411",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "acb6c1e91ed30ab5401beb74a69b31168c6dd65727c59e494df2eb9c7b8e43cd",
+      "title": "Treatment of Hypertension: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "97e7cbe975b7e9af494a8d82": {
+      "pmid": "40526155",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2a27dfbe8e365fb70ee27b92c26c225d2c04e01f47e14c228232871e8575f31e",
+      "title": "Diagnosis and treatment of vertigo and dizziness : Interdisciplinary guidance paper for clinical practice.",
+      "year": "2025",
+      "journal": "HNO",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9874a31ae5401bdab0358291": {
+      "pmid": "40900603",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2ccc8a86bcb44e12223098b86d5aeeee01e3b0e84f38d3345ca01c3caef1bbfb",
+      "title": "Hypothyroidism: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "98770a5e89da4ba4738781f1": {
+      "pmid": "41033542",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "a6fa54b2b994058d2997b53199f0a513a04b2f70334fd623d55e996928ce9b68",
+      "title": "Re-evaluating ferritin thresholds to diagnose iron deficiency.",
+      "year": "2025",
+      "journal": "Clin Biochem",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "99433f95383ffe80c4ec5488": {
+      "pmid": "34061140",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "8540b778a275b607f8ae8b342846570a6aaa94e0c841d686e6214188032a5c70",
+      "title": "Lower Extremity Peripheral Artery Disease Without Chronic Limb-Threatening Ischemia: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9af3e0d2d2ae358259eb94a4": {
+      "pmid": "31006560",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "c9dc5809276eb3cd66ec6cee8c2546d99704f536e7e08179bceaa595935adbaa",
+      "title": "Normal polysomnography parameters in healthy adults: a systematic review and meta-analysis.",
+      "year": "2019",
+      "journal": "Lancet Respir Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9af864d65ce5de1145e143b7": {
+      "pmid": "37847271",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "453a16231e479f2fb00f999495cefb4735bd79a9a31dcfa34767db3711eca55b",
+      "title": "Hyperthyroidism: A Review.",
+      "year": "2023",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9b8f9b5674eef5f904d118d4": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "9c75330b4b80d4097772ab90": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "9cd382f3f9cc0072e1c846ea": {
+      "pmid": "38851997",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9665d0a8aaa2ed0c1453d427a955dd35e5002301fa1c088ac3051c9b406f0595",
+      "title": "EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD).",
+      "year": "2024",
+      "journal": "J Hepatol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9dbcaf62ffb90f87fa6a212d": {
+      "pmid": "42534659",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "c606fb56e3eeaa5e30f1323ab09734971a14d5ccb18441a2da8a2177cadeb822",
+      "title": "Obstructive Sleep Apnea: Epidemiology, Pathophysiology, Complications, Diagnosis, Management, and Emerging Fibrosis-Linked Remodeling.",
+      "year": "2026",
+      "journal": "MedComm (2020)",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9e27c73f016c170da4e1813f": {
+      "pmid": "36319052",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0ee6a69c0720aade8725c51fd48f070639e68788b8f6a4efbb0867f2e63918ba",
+      "title": "Benign paroxysmal positional vertigo: Effective diagnosis and treatment.",
+      "year": "2022",
+      "journal": "Cleve Clin J Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9ee897dda8f6303a5b200257": {
+      "pmid": "38873876",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "e690896c829aeb9071c5d4b30c0e8cf67f5957464303e4a621654c74055e51ed",
+      "title": "Publication guidelines for human heart rate and heart rate variability studies in psychophysiology-Part 1: Physiological underpinnings and foundations of measurement.",
+      "year": "2024",
+      "journal": "Psychophysiology",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a413d6818d4acf710326b5f1": {
+      "pmid": "27887750",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "117ea80aff4984fd5c4f205860726d0651b66f12dda800abe850727c6dd7122c",
+      "title": "Chronic Kidney Disease.",
+      "year": "2017",
+      "journal": "Lancet",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a458ab83190c165a2328c044": {
+      "pmid": "38016484",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7848660d17eed775bccccbb9209d1494c921da35028d3385812d90d5d8cfdc25",
+      "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+      "year": "2023",
+      "journal": "J Sleep Res",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a45de016d6939b2771fdb36e": {
+      "pmid": "34957774",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "208e186c83421b80e8419d89230935f543a373e4ab6c099794771578ec028118",
+      "title": "Inappropriate sinus tachycardia: a review.",
+      "year": "2021",
+      "journal": "Rev Cardiovasc Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a45eb054ca0dcc7a256381c1": {
+      "pmid": "42843399",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7224b4299dddfdbc6a3f061dd32d7d5b00c5089b2672eb6a22a44850dc020fce",
+      "title": "Migraine.",
+      "year": "2026",
+      "journal": "Lancet",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a50234f7c04254d259eb7213": {
+      "pmid": "42798745",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7a5bf44a540dc8d693170433b532452e1017cb82e0d8daa0c3e5072d736991e6",
+      "title": "Iron Deficiency, Iron Deficiency Anemia, and HbA1c Levels in Nondiabetic Adults: A Systematic Review and Meta-Analysis.",
+      "year": "2026",
+      "journal": "Cureus",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a6b7c9dfcd8e1581a839c77e": {
+      "pmid": "34145431",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "30e6aa8ca7866e1b14abf813f7d5da82a46a52c982cf572f2639c85e5c0cb0a5",
+      "title": "Diagnosis and management of migraine in ten steps.",
+      "year": "2021",
+      "journal": "Nat Rev Neurol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a82f8f72c42cc826b99bbcf4": {
+      "pmid": "36346411",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "acb6c1e91ed30ab5401beb74a69b31168c6dd65727c59e494df2eb9c7b8e43cd",
+      "title": "Treatment of Hypertension: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "ab258a8385b5ebd01c655da7": {
+      "pmid": "36036785",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "d48226b983742fc37261402a95b8773e2327f90a50705e755f783609c69363ea",
+      "title": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement.",
+      "year": "2022",
+      "journal": "Eur Heart J",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ac8a918b1fe1fe35848fc33c": {
+      "pmid": "28192789",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "d9b9e2d27992d85c264122bc3b0aae336d7d1b21cc7abbff98871f77a7cf3aca",
+      "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+      "year": "2017",
+      "journal": "Ann Intern Med",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "ad646c3c95673fb62292df9d": {
+      "pmid": "31911507",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "d12973278cacd180536b8e0eba63758c8b99e15e283e44efdcf794df9eca0f2c",
+      "title": "Accuracy of a smartwatch based single-lead electrocardiogram device in detection of atrial fibrillation.",
+      "year": "2020",
+      "journal": "Heart",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ad87e6b53e6e7ae411de8830": {
+      "pmid": "31150188",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f93ab6eea98c48bca2e69a8a844281f5ac3464bad9a70eb9e8ad5523861a525f",
+      "title": "Varicose Veins: Diagnosis and Treatment.",
+      "year": "2019",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "af71206655a66c4691e43e9a": {
+      "pmid": "40900603",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2ccc8a86bcb44e12223098b86d5aeeee01e3b0e84f38d3345ca01c3caef1bbfb",
+      "title": "Hypothyroidism: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "b1d85a0d9ddf420b28a48054": {
+      "pmid": "31076939",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0a385bb8c025453c874e0876dbcaff2f02b0a4d626eca67d08ecb1bcd2fa6e1b",
+      "title": "A practical guide to active stand testing and analysis using continuous beat-to-beat non-invasive blood pressure monitoring.",
+      "year": "2019",
+      "journal": "Clin Auton Res",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "b1e1b58e1b7fe7aec7a66c88": {
+      "pmid": "33687577",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "25371345b8afb5f644d574693fc61a3a08bab16b4dae23b9ac376f8eae8fdb9e",
+      "title": "Management Strategies for Comorbid Supine Hypertension in Patients with Neurogenic Orthostatic Hypotension.",
+      "year": "2021",
+      "journal": "Curr Neurol Neurosci Rep",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "b49e6ae9cecb14fd58a494ec": {
+      "pmid": "36589758",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "d7036f20bb2d5004d193a400257a36ce0eedf1065849f1fd2b9f933cb083fedc",
+      "title": "Accuracy and clinical relevance of the single-lead Apple Watch electrocardiogram to identify atrial fibrillation.",
+      "year": "2022",
+      "journal": "Cardiovasc Digit Health J",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "b5ce600f67a879d8938314d7": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "baf0fefeeb74dcb091e5c006": {
+      "pmid": "26174784",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "a24e6c3003b0d4f4158b85bbd324dacb18c4fac609b70f89446637f514bdf033",
+      "title": "Orthostatic Hypotension: Mechanisms, Causes, Management.",
+      "year": "2015",
+      "journal": "J Clin Neurol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "bbeeccab985d1c35f53f9e44": {
+      "pmid": "22178437",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "48e027c923e131d9e8a406b6e65ef10631f3f390cb733350ff243317637686d6",
+      "title": "Multicenter assessment of venous reflux by duplex ultrasound.",
+      "year": "2012",
+      "journal": "J Vasc Surg",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "bce4cd6691744edee33c892e": {
+      "pmid": "41376592",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2d637b9e4d8cd57ebb84ad1f212a01900db753e0adae1a7c3350d36533a3b05d",
+      "title": "Cuffless Devices for the Measurement of Blood Pressure: A Scientific Statement From the American Heart Association.",
+      "year": "2026",
+      "journal": "Hypertension",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "bcffc68a3e4e1b485ba9d38d": {
+      "pmid": "33560326",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "fa60c0a09a9200ec976432e6cf7651db9ddfc4061a7cb2529d46bd047c1aabd0",
+      "title": "Diagnosis and Treatment of Hip and Knee Osteoarthritis: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "c1c7658c4e83e01b7358668a": {
+      "pmid": "33724327",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9f77bc4f64a698c0a898245b12d9e5f164d1687dc032b5b6a2e39d23acc3d885",
+      "title": "Diagnosis and Management of Transient Ischemic Attack and Acute Ischemic Stroke: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "c311f05625ad817bec3148d4": {
+      "pmid": "35852524",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2eb76145a8bafbf461eed361ef225811349b168ba3156af19ea25bcff6adc33c",
+      "title": "Diagnosis and Management of Hyponatremia: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "c3943ba53dfd229806e29271": {
+      "pmid": "38828931",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "249ca9e9f9c6797af715e3a453885847a16a1a1531c817976eaa3240eb292795",
+      "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+      "year": "2024",
+      "journal": "J Clin Endocrinol Metab",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "c3b83c9215b5df55a7cbc414": {
+      "pmid": "29509871",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "1103f011a1f73940cff6d5000707ca38de6fb861bd2bd3875407c7d9881f834d",
+      "title": "The Diagnosis and Management of Thyroid Nodules: A Review.",
+      "year": "2018",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "c662c72daba9d5e5cb52f0cc": {
+      "pmid": "33246525",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9aae3679cb888a635a9c4a3098628ac3e2285cb37d3ba37f0def53c7fe8d11e3",
+      "title": "Evidence-Based Approach to Palpitations.",
+      "year": "2021",
+      "journal": "Med Clin North Am",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "c8dee9f8a75263c2b0b7068b": {
+      "pmid": "9933194",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "eaeaaabcf81735ff9965f9b283b4eb09fe3b8a4a1e89b9245fb21a83a71ff789",
+      "title": "What are the symptoms of varicose veins? Edinburgh vein study cross sectional population survey.",
+      "year": "1999",
+      "journal": "BMJ",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "cb65d723dabba440b2b218ed": {
+      "pmid": "31287527",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "716e4cf9cae1fe75ad994496ad822d9a6b370a1ac067142ca411509bf69c0ca2",
+      "title": "Subclinical Hypothyroidism: A Review.",
+      "year": "2019",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ccfbc8227774525cabb0685c": {
+      "pmid": "31006560",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "c9dc5809276eb3cd66ec6cee8c2546d99704f536e7e08179bceaa595935adbaa",
+      "title": "Normal polysomnography parameters in healthy adults: a systematic review and meta-analysis.",
+      "year": "2019",
+      "journal": "Lancet Respir Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "cd12bff691e25132ab67e115": {
+      "pmid": "31378331",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "b32d28c736fd07f89427239afac7d26841fb1627c6cf3f20b6cc4741b406bdcb",
+      "title": "Supraventricular Tachycardia.",
+      "year": "2019",
+      "journal": "Med Clin North Am",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "cdb52c9a95d5548cbd4cbcad": {
+      "pmid": "38873876",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "e690896c829aeb9071c5d4b30c0e8cf67f5957464303e4a621654c74055e51ed",
+      "title": "Publication guidelines for human heart rate and heart rate variability studies in psychophysiology-Part 1: Physiological underpinnings and foundations of measurement.",
+      "year": "2024",
+      "journal": "Psychophysiology",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ce285f05790b09440465bf43": {
+      "pmid": "25994072",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "85531fef1e7c140cee08f49a20753990497ec72a1b8e50497bda8ed0330e0da7",
+      "title": "The effect of anaemia and abnormalities of erythrocyte indices on HbA1c analysis: a systematic review.",
+      "year": "2015",
+      "journal": "Diabetologia",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "d0cfdc568f7bb20946b85a9c": {
+      "pmid": "32690622",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "e690c6058ee9e3f8dfaacfc403c8ba854340777edfad8a486e7c0e9e3644d04e",
+      "title": "Establishing reference ranges for ambulatory electrocardiography parameters: meta-analysis.",
+      "year": "2020",
+      "journal": "Heart",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "d0de866733036d0da032fa75": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d150a0f106c12d19e9dfafc8": {
+      "pmid": "32339046",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "6c7c18b6f56ec025751c2c736da5a408ee814efb3ac9e90bb4f4297a84d39c70",
+      "title": "Evaluation and Management of Premature Ventricular Complexes.",
+      "year": "2020",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "d4e71cb0ad4bde81b263b687": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d66d6be368c792211e8bb607": {
+      "pmid": "41824590",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7c6a574bb4bf90b9adfa9e6a3ef6d477ef0d260c9074ba31ee5415a250cb9817",
+      "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+      "year": "2026",
+      "journal": "J Am Coll Cardiol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "d6d9954970f3604b325397c5": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d727dac67d5c2c9d1628a662": {
+      "pmid": "35752200",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "bf07d0042fb8eed56bf92239b1ebf68517de131435c754fe168e4164985edd6e",
+      "title": "Diagnosis of thyroid nodules.",
+      "year": "2022",
+      "journal": "Lancet Diabetes Endocrinol",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "d762ff5c59583af627ff9c68": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d7aa74daa41ed103698b5b79": {
+      "pmid": "42551497",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f2d8fc3c3863f45a58fe27cc7155aae1705ddbbc7f02999bb9deb32a43b14cfd",
+      "title": "Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications.",
+      "year": "2027",
+      "journal": "Trends Cardiovasc Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "d83d5691dd43044bc07003e5": {
+      "pmid": "39938056",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f77c89c716abcf508a15a6e2a4fafff43a434bc3e91366a1d26b02a2fa23a08c",
+      "title": "Diagnostic Performance of Spurling's Test for the Assessment Subacute and Chronic Cervical Radiculopathy: A Systematic Review and Meta-analysis.",
+      "year": "2025",
+      "journal": "Am J Phys Med Rehabil",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "d85877b1430bd0c94345e634": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d86cb6b6bdc3aefab6cbc0d7": {
+      "pmid": "38016484",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7848660d17eed775bccccbb9209d1494c921da35028d3385812d90d5d8cfdc25",
+      "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+      "year": "2023",
+      "journal": "J Sleep Res",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "de4ee490bd657d54e86afa50": {
+      "pmid": "34028001",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "6c8cd383606aa3afbe085e884ad66dd6733a4e1d63bd0e5c3a50529492050313",
+      "title": "Serum or plasma ferritin concentration as an index of iron deficiency and overload.",
+      "year": "2021",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "debfacd7e748e92df7996fca": {
+      "pmid": "34351113",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "41538758a68b85b6b5610d783d9c91c68ecadb9608ddb47b90c5f79aa966e267",
+      "title": "Chronic Dizziness.",
+      "year": "2021",
+      "journal": "Continuum (Minneap Minn)",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "dedfc2c42f59bd7666bbe074": {
+      "pmid": "40951129",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "a69024183b4ea93c6d3cdd5dc9809f17d2c443071bd4723bc5a0effe8ad3c5da",
+      "title": "Pharmacological Interventions for Orthostatic Hypotension: A Systematic Review.",
+      "year": "2025",
+      "journal": "Cureus",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "df98f3c9dd6ad25c16978ee6": {
+      "pmid": "36599029",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2065b4d07b3b9163672c9cfb07a29f11ab3669436f766b1cde1c7621ad52af62",
+      "title": "Conservative Management of Cervical Radiculopathy: A Systematic Review.",
+      "year": "2023",
+      "journal": "Clin J Pain",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "e1ff988e5186bd6fc128478e": {
+      "pmid": "27122601",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f2252716e6d36aea21867fe4fcfa782031c93fa5a00eb5d0871e91960175a883",
+      "title": "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points-a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine.",
+      "year": "2016",
+      "journal": "Eur Heart J",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "e4d6ab67df89e77d704d973b": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "e76d8173e9dd32a9196ca820": {
+      "pmid": "41975142",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "4302bfca0a86efcb9c6df6f596a90326016d5d1df84ec1bdda85f9e3b3c9ea77",
+      "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline.",
+      "year": "2026",
+      "journal": "J Clin Sleep Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "e850effb4586ca70d0c3b4f4": {
+      "pmid": "39283849",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0451bc7ac5bd629a3a804ec431140528759895b5c7920ad125469530f4809715",
+      "title": "Palpitations: Evaluation, Management, and Wearable Smart Devices.",
+      "year": "2024",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "e99956226b85aad6388286c3": {
+      "pmid": "38016484",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "7848660d17eed775bccccbb9209d1494c921da35028d3385812d90d5d8cfdc25",
+      "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+      "year": "2023",
+      "journal": "J Sleep Res",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "e9e95fa861cf1507771af027": {
+      "pmid": "39028782",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "d957987b2c3df6a56f6c066b9e3ddac45cb1151e65375202dc47fe161b9be379",
+      "title": "Carpal Tunnel Syndrome: Rapid Evidence Review.",
+      "year": "2024",
+      "journal": "Am Fam Physician",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ead1f067cfb6f4893c579633": {
+      "pmid": "32690622",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "e690c6058ee9e3f8dfaacfc403c8ba854340777edfad8a486e7c0e9e3644d04e",
+      "title": "Establishing reference ranges for ambulatory electrocardiography parameters: meta-analysis.",
+      "year": "2020",
+      "journal": "Heart",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "eb32efb52d1fcb941dfa7dc5": {
+      "pmid": "33724327",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "9f77bc4f64a698c0a898245b12d9e5f164d1687dc032b5b6a2e39d23acc3d885",
+      "title": "Diagnosis and Management of Transient Ischemic Attack and Acute Ischemic Stroke: A Review.",
+      "year": "2021",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ee59db1c7a33861ada66209b": {
+      "pmid": "22178437",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "48e027c923e131d9e8a406b6e65ef10631f3f390cb733350ff243317637686d6",
+      "title": "Multicenter assessment of venous reflux by duplex ultrasound.",
+      "year": "2012",
+      "journal": "J Vasc Surg",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ee8326f29f4b3d143db8573a": {
+      "pmid": "19805654",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "dbe39271d9bd4cecb76bbdceb43133419ef167cd09b7e37f716a8cd9d8b9baaa",
+      "title": "Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity.",
+      "year": "2009",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "f11c189d458ff3ddb87dc808": {
+      "pmid": "35234349",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "b1b860f3a08fd4112d4430aa57e7f3031c0e966c8f59b602b73c081c00e682df",
+      "title": "Comparative peripheral edema for dihydropyridines calcium channel blockers treatment: A systematic review and network meta-analysis.",
+      "year": "2022",
+      "journal": "J Clin Hypertens (Greenwich)",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "f18cc74fb27db155a6182adc": {
+      "pmid": "36319052",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "0ee6a69c0720aade8725c51fd48f070639e68788b8f6a4efbb0867f2e63918ba",
+      "title": "Benign paroxysmal positional vertigo: Effective diagnosis and treatment.",
+      "year": "2022",
+      "journal": "Cleve Clin J Med",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "f30631b0d2c90fdaded33bcc": {
+      "pmid": "34223261",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "b78d5c0b17329954d817094ed5c51a69e63ee59b2b5e7a36c78ac414c6b8d374",
+      "title": "Comparison of metabolic syndrome elements in White and Asian women with polycystic ovary syndrome: results of a regional, American cross-sectional study.",
+      "year": "2020",
+      "journal": "F S Rep",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f33d9e3536402372cae129ae": {
+      "pmid": "38613937",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "cef818910ec20b39eff06eb36cf00c852d31f7a9de24b9e84f041cd98a1dc02d",
+      "title": "Use of herbal medication in the perioperative period: Potential adverse drug interactions.",
+      "year": "2024",
+      "journal": "J Clin Anesth",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "f3dade09ad30adfdc040af06": {
+      "pmid": "31250563",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "ac0b3159dd1acbfd21ab4fa126f090b18e020510c233bfcafe7b95b5e3ca3dd9",
+      "title": "Mechanisms of tilt-induced vasovagal syncope in healthy volunteers and postural tachycardia syndrome patients without past history of syncope.",
+      "year": "2019",
+      "journal": "Physiol Rep",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "f43cebf99cdf526f8ce84a4e": {
+      "pmid": "33687577",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "25371345b8afb5f644d574693fc61a3a08bab16b4dae23b9ac376f8eae8fdb9e",
+      "title": "Management Strategies for Comorbid Supine Hypertension in Patients with Neurogenic Orthostatic Hypotension.",
+      "year": "2021",
+      "journal": "Curr Neurol Neurosci Rep",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f6f99669c62d72115c1306a5": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f71ae4e19bbfa777a27db992": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f91b6b1fbe5327b5a01715bc": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f97054ce1fccd85078b723e6": {
+      "pmid": "39938056",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "f77c89c716abcf508a15a6e2a4fafff43a434bc3e91366a1d26b02a2fa23a08c",
+      "title": "Diagnostic Performance of Spurling's Test for the Assessment Subacute and Chronic Cervical Radiculopathy: A Systematic Review and Meta-analysis.",
+      "year": "2025",
+      "journal": "Am J Phys Med Rehabil",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "f9806ad1ec6c44607d3eebe8": {
+      "pmid": "35852524",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "2eb76145a8bafbf461eed361ef225811349b168ba3156af19ea25bcff6adc33c",
+      "title": "Diagnosis and Management of Hyponatremia: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "fc23fdbf5ed5feb9c2cfe0f6": {
+      "pmid": "31287527",
+      "where": "abstract",
+      "via": "pubmed@2026-12-26",
+      "source_sha256": "716e4cf9cae1fe75ad994496ad822d9a6b370a1ac067142ca411509bf69c0ca2",
+      "title": "Subclinical Hypothyroidism: A Review.",
+      "year": "2019",
+      "journal": "JAMA",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "ff5867af1cf055df0e4965ca": {
+      "pmid": "36346411",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "acb6c1e91ed30ab5401beb74a69b31168c6dd65727c59e494df2eb9c7b8e43cd",
+      "title": "Treatment of Hypertension: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    }
+  }
+}

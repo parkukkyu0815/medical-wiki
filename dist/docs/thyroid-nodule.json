@@ -1,0 +1,201 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Eur Thyroid J",
+    "title": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management.",
+    "year": "2023"
+   },
+   "id": "c1",
+   "level": "guideline",
+   "pmid": "37358008",
+   "quote": "Most lesions are benign, asymptomatic, and do not warrant treatment",
+   "section": "개요",
+   "status": "verified",
+   "text": "대부분 양성이고 증상이 없으며 치료가 필요하지 않다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Lancet Diabetes Endocrinol",
+    "title": "Diagnosis of thyroid nodules.",
+    "year": "2022"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "35752200",
+   "quote": "10-15% prove malignant and serve as the rationale for diagnostic assessment",
+   "section": "개요",
+   "status": "verified",
+   "text": "약 10~15%는 악성으로 보고되어 평가가 필요하다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Lancet Diabetes Endocrinol",
+    "title": "Diagnosis of thyroid nodules.",
+    "year": "2022"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "35752200",
+   "quote": "Ultrasound is the principal means of initial nodule assessment and should be performed when any thyroid nodule is suspected",
+   "section": "검사",
+   "status": "verified",
+   "text": "결절이 의심되면 초음파가 첫 평가 방법이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "The Diagnosis and Management of Thyroid Nodules: A Review.",
+    "year": "2018"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "29509871",
+   "quote": "Certain ultrasound features, such as a cystic or spongiform appearance, suggest a benign process that does not require additional testing",
+   "section": "검사",
+   "status": "verified",
+   "text": "낭성이나 해면 모양은 양성을 시사하는 초음파 소견이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Nat Rev Endocrinol",
+    "title": "Thyroid nodules: diagnosis and management.",
+    "year": "2024"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "39152228",
+   "quote": "might help to predict the malignancy risk of nodules, potentially eliminating the need for biopsy in many instances",
+   "section": "검사",
+   "status": "verified",
+   "text": "TIRADS 같은 초음파 분류로 악성 위험을 추정해 조직검사 필요성을 정한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "비교할 때",
+   "status": "unverified",
+   "text": "다른 병원 결과를 비교할 때는 결절 위치, 세 방향 크기, 쓰인 분류 체계의 이름(K-TIRADS, ACR 등)이 같은지 먼저 본다. 1~2 mm 차이는 측정 오차일 수 있다."
+  },
+  {
+   "id": "c7",
+   "section": "진료가 필요한 신호",
+   "status": "unverified",
+   "text": "목소리가 계속 쉬거나, 빠르게 커지거나, 삼키기·숨쉬기가 어려우면 진료를 앞당긴다."
+  }
+ ],
+ "criteria": [],
+ "domain": "내분비대사",
+ "hpo": [],
+ "id": "thyroid-nodule",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "hyperthyroidism",
+  "hypothyroidism"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "개요": [
+   {
+    "id": "c1",
+    "level": "guideline",
+    "pmid": "37358008",
+    "status": "verified",
+    "text": "대부분 양성이고 증상이 없으며 치료가 필요하지 않다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "35752200",
+    "status": "verified",
+    "text": "약 10~15%는 악성으로 보고되어 평가가 필요하다.",
+    "where": "abstract"
+   }
+  ],
+  "검사": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "35752200",
+    "status": "verified",
+    "text": "결절이 의심되면 초음파가 첫 평가 방법이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "29509871",
+    "status": "verified",
+    "text": "낭성이나 해면 모양은 양성을 시사하는 초음파 소견이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "39152228",
+    "status": "verified",
+    "text": "TIRADS 같은 초음파 분류로 악성 위험을 추정해 조직검사 필요성을 정한다.",
+    "where": "abstract"
+   }
+  ],
+  "비교할 때": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "다른 병원 결과를 비교할 때는 결절 위치, 세 방향 크기, 쓰인 분류 체계의 이름(K-TIRADS, ACR 등)이 같은지 먼저 본다. 1~2 mm 차이는 측정 오차일 수 있다."
+   }
+  ],
+  "진료가 필요한 신호": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "목소리가 계속 쉬거나, 빠르게 커지거나, 삼키기·숨쉬기가 어려우면 진료를 앞당긴다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "내분비내과",
+   "focus": "갑상선"
+  },
+  {
+   "dept": "외과",
+   "focus": "갑상선"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "갑상선 결절",
+  "갑상선 혹",
+  "TIRADS",
+  "세침흡인검사",
+  "thyroid nodule"
+ ],
+ "test_keys": [
+  "tsh",
+  "free_t4"
+ ],
+ "title": "갑상선결절",
+ "title_en": "Thyroid nodule",
+ "version": "1"
+}

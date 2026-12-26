@@ -1,0 +1,31 @@
+id: supplement-interactions
+title: 영양제가 약과 검사에 주는 영향
+title_en: Supplement effects on drugs and tests
+kind: basic
+domain: 약리학
+terms: [영양제 상호작용, 건강기능식품, 비오틴, 오메가3, 약물 상호작용, supplement interaction]
+specialties:
+  - {dept: 가정의학과}
+version: 1
+last_checked: 2026-12-26
+related: [hypothyroidism, vitamin-d-test]
+sections:
+  검사값을 바꾸는 것:
+    - t: "비오틴을 많이 먹으면 일부 면역검사가 실제보다 높거나 낮게 나온다."
+      p: "37998726"
+      q: "vulnerable to interference with high levels of supplemental biotin that may cause elevated or suppressed test results"
+      l: review
+    - "크레아틴 보충제와 큰 근육량은 크레아티닌을, 철분제는 페리틴과 철 수치를 바꾼다."
+  약의 흡수를 줄이는 것:
+    - t: "칼슘과 철분은 레보티록신의 흡수를 줄인다."
+      p: "28153426"
+      q: "calcium carbonate, calcium citrate, calcium acetate, iron sulfate, ciprofloxacin, aluminum hydroxide, sevelamer, or proton pump inhibitors"
+      l: review
+  출혈·심장에 영향:
+    - t: "생약 제품은 출혈 위험, 부정맥, 혈압 변화, 진정 같은 영향을 줄 수 있어 수술 전에 알린다."
+      p: "38613937"
+      q: "the coagulation system (e.g., increasing the risk of perioperative bleeding), the cardiovascular system (e.g., arrhythmias, hypotension, hypertension)"
+      l: review
+    - "세인트존스워트는 와파린, 피임약, 일부 심장약과 항우울제의 효과를 바꿀 수 있다."
+  기록하는 법:
+    - "제품 이름, 성분과 함량, 하루 양, 시작일을 약과 따로 적고 검사 며칠 전까지 먹었는지 남긴다."

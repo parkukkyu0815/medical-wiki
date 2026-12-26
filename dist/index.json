@@ -1,0 +1,2926 @@
+{
+ "format": "medwiki-index/1",
+ "notice": "일반 의학 정보. 의료진 검토를 받지 않은 문서가 있으므로 review_status를 확인할 것.",
+ "docs": [
+  {
+   "id": "body-composition-analyzer",
+   "title": "체성분 분석기(생체전기임피던스)",
+   "title_en": "Bioelectrical impedance body composition analyzer",
+   "kind": "device",
+   "domain": "건강검진·예방",
+   "terms": [
+    "인바디",
+    "체성분 검사",
+    "체지방률",
+    "골격근량",
+    "BIA",
+    "bioelectrical impedance"
+   ],
+   "test_keys": [
+    "body_weight",
+    "bmi"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "가정의학과"
+    },
+    {
+     "dept": "재활의학과"
+    }
+   ],
+   "related": [
+    "metabolic-syndrome"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/body-composition-analyzer.json",
+   "markdown": "knowledge/wiki/body-composition-analyzer.md",
+   "sha256": "0482efb3f4cb319816bba22f3615f2f5b50e4aeeb5c11b9eb5c9f5e1af1aac78",
+   "review_status": "draft",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 1,
+   "pmids": [
+    "30297760"
+   ]
+  },
+  {
+   "id": "health-checkup",
+   "title": "건강검진의 이득과 한계",
+   "title_en": "Benefits and limits of general health checks",
+   "kind": "concept",
+   "domain": "건강검진·예방",
+   "terms": [
+    "건강검진",
+    "국가검진",
+    "종합검진",
+    "검진 결과",
+    "과잉진단",
+    "health checkup"
+   ],
+   "test_keys": [
+    "sbp",
+    "glucose_fasting",
+    "ldl_cholesterol",
+    "creatinine"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "가정의학과",
+     "focus": "건강검진"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "diabetes-mellitus",
+    "dyslipidemia",
+    "reference-range"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/health-checkup.json",
+   "markdown": "knowledge/wiki/health-checkup.md",
+   "sha256": "e74db878cd18f18e93c3b428c039cd1b57393c2d03c3a3c2510492e8e86c054a",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "30699470",
+    "34100866"
+   ]
+  },
+  {
+   "id": "d-dimer-test",
+   "title": "D-dimer 검사",
+   "title_en": "D-dimer test",
+   "kind": "test",
+   "domain": "검사의학",
+   "terms": [
+    "디다이머",
+    "D-dimer",
+    "디 다이머"
+   ],
+   "test_keys": [
+    "d_dimer"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "혈액내과"
+    },
+    {
+     "dept": "응급의학과"
+    }
+   ],
+   "related": [
+    "deep-vein-thrombosis"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/d-dimer-test.json",
+   "markdown": "knowledge/wiki/d-dimer-test.md",
+   "sha256": "bf6378700e45535597d8c3deacb6194d511b135199fd93af21fff25544251664",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 2,
+   "pmids": [
+    "27494075",
+    "31162242"
+   ]
+  },
+  {
+   "id": "hba1c-test",
+   "title": "당화혈색소 검사의 한계",
+   "title_en": "HbA1c test and its limits",
+   "kind": "test",
+   "domain": "검사의학",
+   "terms": [
+    "당화혈색소",
+    "HbA1c",
+    "A1C",
+    "당화알부민"
+   ],
+   "test_keys": [
+    "hba1c",
+    "glucose_fasting",
+    "hemoglobin",
+    "ferritin"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "당뇨병"
+    }
+   ],
+   "related": [
+    "diabetes-mellitus",
+    "iron-deficiency"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/hba1c-test.json",
+   "markdown": "knowledge/wiki/hba1c-test.md",
+   "sha256": "8f7bd2f9196f3f4ce4e96e2261c20c68101c52468a38d4918bbc5198e5b4acea",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 3,
+   "pmids": [
+    "25994072",
+    "32553575",
+    "42798745"
+   ]
+  },
+  {
+   "id": "reference-range",
+   "title": "정상 범위와 검사값의 흔들림",
+   "title_en": "Reference intervals and variation",
+   "kind": "concept",
+   "domain": "검사의학",
+   "terms": [
+    "정상 범위",
+    "참고치",
+    "참고범위",
+    "정상 수치",
+    "생물학적 변이",
+    "reference interval"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "진단검사의학과"
+    },
+    {
+     "dept": "가정의학과"
+    }
+   ],
+   "related": [
+    "hba1c-test",
+    "iron-deficiency",
+    "diagnostic-accuracy"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/reference-range.json",
+   "markdown": "knowledge/wiki/reference-range.md",
+   "sha256": "f0d3d59a4cbc9370bc79937dc3fe837fdbf7144f82f8e2f29346ef2465b4281e",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 5,
+   "pmids": [
+    "30047297",
+    "34130605",
+    "36537071",
+    "38937026"
+   ]
+  },
+  {
+   "id": "bppv",
+   "title": "양성돌발두위현훈(이석증)",
+   "title_en": "Benign paroxysmal positional vertigo",
+   "kind": "disease",
+   "domain": "귀코목",
+   "terms": [
+    "이석증",
+    "양성 발작성 두위현훈",
+    "체위성 현훈",
+    "BPPV",
+    "benign paroxysmal positional vertigo"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "회전성 어지럼",
+    "어지럼"
+   ],
+   "specialties": [
+    {
+     "dept": "이비인후과",
+     "focus": "어지럼"
+    },
+    {
+     "dept": "신경과",
+     "focus": "어지럼"
+    }
+   ],
+   "related": [
+    "dizziness",
+    "orthostatic-hypotension",
+    "migraine"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/bppv.json",
+   "markdown": "knowledge/wiki/bppv.md",
+   "sha256": "0b0ecaf5d30b55c17fb67eb96f3e4752afb6790c2814581be42ced470a552c62",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "36319052"
+   ]
+  },
+  {
+   "id": "cauda-equina-syndrome",
+   "title": "마미증후군",
+   "title_en": "Cauda equina syndrome",
+   "kind": "disease",
+   "domain": "근골격",
+   "terms": [
+    "말총증후군",
+    "안장 감각 저하",
+    "회음부 감각 저하",
+    "소변 장애",
+    "대소변 장애",
+    "CES"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "허리 통증",
+    "소변 보기 어려움",
+    "저림·감각 저하",
+    "근력 저하"
+   ],
+   "specialties": [
+    {
+     "dept": "신경외과",
+     "focus": "척추"
+    },
+    {
+     "dept": "정형외과",
+     "focus": "척추"
+    }
+   ],
+   "related": [
+    "low-back-pain"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/cauda-equina-syndrome.json",
+   "markdown": "knowledge/wiki/cauda-equina-syndrome.md",
+   "sha256": "ff8cb1a852748668c2cc99341ff6f00098367d86d738d981b820fa923eb389e2",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 4,
+   "pmids": [
+    "34862914"
+   ]
+  },
+  {
+   "id": "cervical-radiculopathy",
+   "title": "목 신경뿌리병증",
+   "title_en": "Cervical radiculopathy",
+   "kind": "disease",
+   "domain": "근골격",
+   "terms": [
+    "목디스크",
+    "경추 추간판탈출증",
+    "경추 신경근병증",
+    "팔 저림",
+    "cervical radiculopathy"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "목 통증",
+    "저림·감각 저하",
+    "근력 저하",
+    "어깨 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "신경외과",
+     "focus": "경추"
+    },
+    {
+     "dept": "재활의학과",
+     "focus": "척추"
+    },
+    {
+     "dept": "정형외과",
+     "focus": "경추"
+    }
+   ],
+   "related": [
+    "nerve-conduction-emg",
+    "spine-imaging"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/cervical-radiculopathy.json",
+   "markdown": "knowledge/wiki/cervical-radiculopathy.md",
+   "sha256": "56e73be878bfdd2529bc7b23e256bd4f2b11db2ee3ddd8f3a63af798bcc1f6ac",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 2,
+   "pmids": [
+    "36599029",
+    "39938056"
+   ]
+  },
+  {
+   "id": "knee-osteoarthritis",
+   "title": "무릎 골관절염",
+   "title_en": "Knee osteoarthritis",
+   "kind": "disease",
+   "domain": "근골격",
+   "terms": [
+    "퇴행성 관절염",
+    "무릎 관절염",
+    "골관절염",
+    "knee osteoarthritis"
+   ],
+   "test_keys": [
+    "bmi",
+    "body_weight"
+   ],
+   "symptoms": [
+    "무릎 통증",
+    "관절 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "정형외과",
+     "focus": "무릎"
+    },
+    {
+     "dept": "재활의학과",
+     "focus": "근골격"
+    }
+   ],
+   "related": [],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/knee-osteoarthritis.json",
+   "markdown": "knowledge/wiki/knee-osteoarthritis.md",
+   "sha256": "87ad8bda7718134cf383c086b4caf03b6996c9d8a23397d7606fceadf21c70fc",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "33560326",
+    "38212040"
+   ]
+  },
+  {
+   "id": "low-back-pain",
+   "title": "허리통증",
+   "title_en": "Low back pain",
+   "kind": "symptom",
+   "domain": "근골격",
+   "terms": [
+    "요통",
+    "허리 통증",
+    "허리가 아픔",
+    "허리 아픔",
+    "좌골신경통",
+    "방사통",
+    "다리 저림",
+    "추간판탈출증",
+    "허리디스크",
+    "sciatica",
+    "back pain"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "허리 통증",
+    "저림·감각 저하",
+    "다리 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "재활의학과",
+     "focus": "척추"
+    },
+    {
+     "dept": "정형외과",
+     "focus": "척추"
+    },
+    {
+     "dept": "신경외과",
+     "focus": "척추"
+    }
+   ],
+   "related": [
+    "cauda-equina-syndrome"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/low-back-pain.json",
+   "markdown": "knowledge/wiki/low-back-pain.md",
+   "sha256": "1d4102575629ddaabcd841a3205dd393033f77f3d1c04408e37b93e0c19b4935",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "28192789"
+   ]
+  },
+  {
+   "id": "diabetes-mellitus",
+   "title": "당뇨병",
+   "title_en": "Diabetes mellitus",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "당뇨",
+    "제2형 당뇨병",
+    "혈당 상승",
+    "고혈당",
+    "당뇨병 전단계",
+    "prediabetes",
+    "type 2 diabetes"
+   ],
+   "test_keys": [
+    "glucose_fasting",
+    "glucose_random",
+    "hba1c",
+    "urine_acr",
+    "egfr"
+   ],
+   "symptoms": [
+    "갈증",
+    "소변 잦음",
+    "체중 감소",
+    "피로"
+   ],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "당뇨병"
+    },
+    {
+     "dept": "가정의학과"
+    }
+   ],
+   "related": [
+    "chronic-kidney-disease",
+    "metabolic-syndrome"
+   ],
+   "version": "1",
+   "criteria": [
+    "diabetes-ada-2025"
+   ],
+   "path": "dist/docs/diabetes-mellitus.json",
+   "markdown": "knowledge/wiki/diabetes-mellitus.md",
+   "sha256": "7388c04b918d023c3f162744fa44b2023f88eee4f1b2c6432111ac8f5e026fae",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 5,
+   "pmids": [
+    "39651986"
+   ]
+  },
+  {
+   "id": "dyslipidemia",
+   "title": "이상지질혈증",
+   "title_en": "Dyslipidemia",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "고지혈증",
+    "고콜레스테롤혈증",
+    "LDL 콜레스테롤",
+    "중성지방",
+    "지질검사",
+    "스타틴",
+    "dyslipidemia",
+    "Lp(a)"
+   ],
+   "test_keys": [
+    "total_cholesterol",
+    "ldl_cholesterol",
+    "hdl_cholesterol",
+    "triglyceride"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "고지혈증"
+    },
+    {
+     "dept": "내분비내과",
+     "focus": "이상지질혈증"
+    }
+   ],
+   "related": [
+    "metabolic-syndrome",
+    "hypothyroidism",
+    "diabetes-mellitus"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/dyslipidemia.json",
+   "markdown": "knowledge/wiki/dyslipidemia.md",
+   "sha256": "71e690a1ddd8fb0b8a726124b4398928139971ef59efda75a715568114f06b2e",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 9,
+   "claims_verified": 5,
+   "pmids": [
+    "27122601",
+    "35882565",
+    "36036785",
+    "36049498",
+    "41824590"
+   ]
+  },
+  {
+   "id": "hyperthyroidism",
+   "title": "갑상선기능항진증",
+   "title_en": "Hyperthyroidism",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "갑상선 기능 항진",
+    "갑상선항진증",
+    "그레이브스병",
+    "갑상선중독증",
+    "TSH 억제",
+    "hyperthyroidism"
+   ],
+   "test_keys": [
+    "tsh",
+    "free_t4",
+    "heart_rate"
+   ],
+   "symptoms": [
+    "두근거림",
+    "체중 감소",
+    "더위를 탐",
+    "손 떨림",
+    "불안",
+    "불면"
+   ],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "갑상선"
+    }
+   ],
+   "related": [
+    "hypothyroidism",
+    "atrial-fibrillation",
+    "osteoporosis"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/hyperthyroidism.json",
+   "markdown": "knowledge/wiki/hyperthyroidism.md",
+   "sha256": "b8e942fcfab54bf1e76d2b0fad6e64245f8f826beae7db4f5a34c0c5e77590b8",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 7,
+   "claims_verified": 5,
+   "pmids": [
+    "37847271"
+   ]
+  },
+  {
+   "id": "hypothyroidism",
+   "title": "갑상선기능저하증",
+   "title_en": "Hypothyroidism",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "갑상선 기능 저하",
+    "갑상선저하증",
+    "하시모토",
+    "무증상 갑상선기능저하증",
+    "TSH 상승",
+    "hypothyroidism"
+   ],
+   "test_keys": [
+    "tsh",
+    "free_t4"
+   ],
+   "symptoms": [
+    "피로",
+    "체중 증가",
+    "추위를 탐",
+    "변비",
+    "집중 어려움"
+   ],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "갑상선"
+    }
+   ],
+   "related": [
+    "hyperthyroidism",
+    "thyroid-nodule",
+    "dyslipidemia"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/hypothyroidism.json",
+   "markdown": "knowledge/wiki/hypothyroidism.md",
+   "sha256": "7776ea95a0d4bdc5db447cd63848b60898a09aa3e543cb3b107063df9fc3f26e",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 10,
+   "claims_verified": 8,
+   "pmids": [
+    "28153426",
+    "31287527",
+    "37998726",
+    "40900603"
+   ]
+  },
+  {
+   "id": "metabolic-syndrome",
+   "title": "대사증후군",
+   "title_en": "Metabolic syndrome",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "복부비만",
+    "인슐린저항성",
+    "metabolic syndrome"
+   ],
+   "test_keys": [
+    "waist",
+    "triglyceride",
+    "hdl_cholesterol",
+    "sbp",
+    "dbp",
+    "glucose_fasting"
+   ],
+   "symptoms": [
+    "체중 증가"
+   ],
+   "specialties": [
+    {
+     "dept": "가정의학과"
+    },
+    {
+     "dept": "내분비내과"
+    }
+   ],
+   "related": [
+    "diabetes-mellitus",
+    "hypertension"
+   ],
+   "version": "1",
+   "criteria": [
+    "metabolic-syndrome"
+   ],
+   "path": "dist/docs/metabolic-syndrome.json",
+   "markdown": "knowledge/wiki/metabolic-syndrome.md",
+   "sha256": "74a3f0c89e1f91687f67a1b5f45777562a843c1dcb0320feb18eff21dea7efc9",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 3,
+   "pmids": [
+    "19805654"
+   ]
+  },
+  {
+   "id": "osteoporosis",
+   "title": "골다공증",
+   "title_en": "Osteoporosis",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "골밀도",
+    "골감소증",
+    "취약골절",
+    "DXA",
+    "T-score",
+    "osteoporosis"
+   ],
+   "test_keys": [
+    "vitamin_d",
+    "calcium"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "골다공증"
+    },
+    {
+     "dept": "정형외과",
+     "focus": "골다공증"
+    }
+   ],
+   "related": [
+    "hyperthyroidism"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/osteoporosis.json",
+   "markdown": "knowledge/wiki/osteoporosis.md",
+   "sha256": "944d90908f824e066a45112995808f83e259a640759ecaa9988043c3c7e6e243",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 7,
+   "claims_verified": 4,
+   "pmids": [
+    "36382763",
+    "39448132",
+    "40587168"
+   ]
+  },
+  {
+   "id": "thyroid-nodule",
+   "title": "갑상선결절",
+   "title_en": "Thyroid nodule",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "갑상선 결절",
+    "갑상선 혹",
+    "TIRADS",
+    "세침흡인검사",
+    "thyroid nodule"
+   ],
+   "test_keys": [
+    "tsh",
+    "free_t4"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "갑상선"
+    },
+    {
+     "dept": "외과",
+     "focus": "갑상선"
+    }
+   ],
+   "related": [
+    "hyperthyroidism",
+    "hypothyroidism"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/thyroid-nodule.json",
+   "markdown": "knowledge/wiki/thyroid-nodule.md",
+   "sha256": "68a61a43b54b183750c92ab22d8f3e547c7d270dbb653c876aa17391b9ce6c1b",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 7,
+   "claims_verified": 5,
+   "pmids": [
+    "29509871",
+    "35752200",
+    "37358008",
+    "39152228"
+   ]
+  },
+  {
+   "id": "vitamin-d-test",
+   "title": "비타민 D 검사와 보충",
+   "title_en": "Vitamin D testing",
+   "kind": "test",
+   "domain": "내분비대사",
+   "terms": [
+    "비타민D",
+    "비타민 D",
+    "25(OH)D",
+    "비타민D 결핍"
+   ],
+   "test_keys": [
+    "vitamin_d",
+    "calcium"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "골다공증"
+    },
+    {
+     "dept": "가정의학과"
+    }
+   ],
+   "related": [
+    "osteoporosis"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/vitamin-d-test.json",
+   "markdown": "knowledge/wiki/vitamin-d-test.md",
+   "sha256": "8d30bc92b4e85eee2040985d5eb473e46ae2bf0390eff56350521399baa99517",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 3,
+   "pmids": [
+    "38828931"
+   ]
+  },
+  {
+   "id": "blood-pressure-on-standing",
+   "title": "일어설 때 혈압이 유지되는 원리",
+   "title_en": "Blood pressure regulation on standing",
+   "kind": "basic",
+   "domain": "생리학",
+   "terms": [
+    "압력반사",
+    "기립 생리",
+    "혈압 조절",
+    "baroreflex"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "자율신경"
+    },
+    {
+     "dept": "순환기내과"
+    }
+   ],
+   "related": [
+    "orthostatic-hypotension",
+    "postural-tachycardia-syndrome",
+    "tilt-and-standing-test"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/blood-pressure-on-standing.json",
+   "markdown": "knowledge/wiki/blood-pressure-on-standing.md",
+   "sha256": "a86aa83be713544399a5f8ad0d212229df81040f25f601a4e265e782cb428b5c",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 2,
+   "pmids": [
+    "26174784"
+   ]
+  },
+  {
+   "id": "fatty-liver-disease",
+   "title": "대사이상 지방간질환",
+   "title_en": "Metabolic dysfunction-associated steatotic liver disease",
+   "kind": "disease",
+   "domain": "소화기",
+   "terms": [
+    "지방간",
+    "비알코올성 지방간",
+    "간수치 상승",
+    "MASLD",
+    "NAFLD"
+   ],
+   "test_keys": [
+    "ast",
+    "alt",
+    "ggt",
+    "platelet",
+    "bmi",
+    "waist"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "소화기내과",
+     "focus": "간"
+    },
+    {
+     "dept": "내분비내과",
+     "focus": "대사"
+    }
+   ],
+   "related": [
+    "metabolic-syndrome",
+    "diabetes-mellitus",
+    "dyslipidemia"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/fatty-liver-disease.json",
+   "markdown": "knowledge/wiki/fatty-liver-disease.md",
+   "sha256": "6a774712852a0bd720ffa656cd3d348849230d237cd5933fdf93fe2a587f9b95",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 3,
+   "pmids": [
+    "38851997"
+   ]
+  },
+  {
+   "id": "consumer-sleep-tracker",
+   "title": "손목형 수면 측정기",
+   "title_en": "Consumer sleep trackers",
+   "kind": "device",
+   "domain": "수면",
+   "terms": [
+    "수면 점수",
+    "수면 추적기",
+    "스마트워치 수면",
+    "sleep tracker"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "불면",
+    "낮 졸림"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "polysomnography",
+    "insomnia"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/consumer-sleep-tracker.json",
+   "markdown": "knowledge/wiki/consumer-sleep-tracker.md",
+   "sha256": "df9f5d5fbed7eb3461b83bd73831919900771c26382cd0f0bf8c18a7d3a61480",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 2,
+   "pmids": [
+    "39484805"
+   ]
+  },
+  {
+   "id": "cpap",
+   "title": "양압기(CPAP)",
+   "title_en": "Positive airway pressure device",
+   "kind": "device",
+   "domain": "수면",
+   "terms": [
+    "양압기",
+    "지속적 양압기",
+    "CPAP",
+    "APAP",
+    "PAP"
+   ],
+   "test_keys": [
+    "ahi",
+    "spo2"
+   ],
+   "symptoms": [
+    "수면 중 무호흡",
+    "코골이",
+    "낮 졸림"
+   ],
+   "specialties": [
+    {
+     "dept": "이비인후과",
+     "focus": "수면"
+    },
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    },
+    {
+     "dept": "호흡기내과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "obstructive-sleep-apnea",
+    "polysomnography"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/cpap.json",
+   "markdown": "knowledge/wiki/cpap.md",
+   "sha256": "121c6370bd16b058081913c942888721e764426bba0f4fee4716c1f347d7a340",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 7,
+   "claims_verified": 3,
+   "pmids": [
+    "30736887",
+    "40118084"
+   ]
+  },
+  {
+   "id": "insomnia",
+   "title": "불면장애",
+   "title_en": "Insomnia disorder",
+   "kind": "disease",
+   "domain": "수면",
+   "terms": [
+    "불면증",
+    "만성 불면",
+    "수면제",
+    "인지행동치료",
+    "CBT-I",
+    "insomnia"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "불면",
+    "낮 졸림",
+    "피로",
+    "불안"
+   ],
+   "specialties": [
+    {
+     "dept": "정신건강의학과",
+     "focus": "수면"
+    },
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "obstructive-sleep-apnea",
+    "restless-legs-syndrome",
+    "hyperthyroidism",
+    "polysomnography"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/insomnia.json",
+   "markdown": "knowledge/wiki/insomnia.md",
+   "sha256": "d04f2bce2fd008e7b8caff28b00194003231718938b8612d1ca23ef23e337c1f",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 5,
+   "pmids": [
+    "38016484",
+    "41975142"
+   ]
+  },
+  {
+   "id": "obstructive-sleep-apnea",
+   "title": "폐쇄성 수면무호흡",
+   "title_en": "Obstructive sleep apnea",
+   "kind": "disease",
+   "domain": "수면",
+   "terms": [
+    "수면무호흡",
+    "수면무호흡증",
+    "코골이",
+    "주간 졸림",
+    "낮에 졸림",
+    "OSA"
+   ],
+   "test_keys": [
+    "ahi",
+    "spo2",
+    "bmi"
+   ],
+   "symptoms": [
+    "코골이",
+    "수면 중 무호흡",
+    "낮 졸림",
+    "불면"
+   ],
+   "specialties": [
+    {
+     "dept": "이비인후과",
+     "focus": "수면"
+    },
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    },
+    {
+     "dept": "호흡기내과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "atrial-fibrillation"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/obstructive-sleep-apnea.json",
+   "markdown": "knowledge/wiki/obstructive-sleep-apnea.md",
+   "sha256": "e06a0b7975bf4ae80d82835082bde51a3bc933eb83a21f75d01493a28571ef1b",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 2,
+   "pmids": [
+    "26615596",
+    "42534659"
+   ]
+  },
+  {
+   "id": "polysomnography",
+   "title": "수면다원검사와 간이 수면검사",
+   "title_en": "Polysomnography",
+   "kind": "test",
+   "domain": "수면",
+   "terms": [
+    "수면다원검사",
+    "수면검사",
+    "간이 수면검사",
+    "무호흡저호흡지수",
+    "AHI",
+    "polysomnography"
+   ],
+   "test_keys": [
+    "ahi",
+    "spo2"
+   ],
+   "symptoms": [
+    "코골이",
+    "수면 중 무호흡",
+    "낮 졸림"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    },
+    {
+     "dept": "이비인후과",
+     "focus": "수면"
+    },
+    {
+     "dept": "정신건강의학과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "obstructive-sleep-apnea",
+    "restless-legs-syndrome",
+    "insomnia",
+    "cpap",
+    "consumer-sleep-tracker"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/polysomnography.json",
+   "markdown": "knowledge/wiki/polysomnography.md",
+   "sha256": "e8cec5c4d6a1ec0f2cb910e1ad7a3958b282a63c06b14610a49a6eafb976b662",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "31006560",
+    "38016484"
+   ]
+  },
+  {
+   "id": "restless-legs-syndrome",
+   "title": "하지불안증후군",
+   "title_en": "Restless legs syndrome",
+   "kind": "disease",
+   "domain": "수면",
+   "terms": [
+    "다리 불편감",
+    "밤에 다리",
+    "다리를 움직이고 싶은",
+    "RLS",
+    "Willis-Ekbom disease"
+   ],
+   "test_keys": [
+    "ferritin",
+    "creatinine",
+    "egfr"
+   ],
+   "symptoms": [
+    "다리 불편감",
+    "불면"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    },
+    {
+     "dept": "정신건강의학과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "iron-deficiency",
+    "chronic-venous-disease"
+   ],
+   "version": "1",
+   "criteria": [
+    "restless-legs-core"
+   ],
+   "path": "dist/docs/restless-legs-syndrome.json",
+   "markdown": "knowledge/wiki/restless-legs-syndrome.md",
+   "sha256": "5eb2e78474c55d9b94875e7ea6a9e4fa82ad7a69932ec1fc93fff8c289b5eb27",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 3,
+   "pmids": [
+    "34732752"
+   ]
+  },
+  {
+   "id": "ambulatory-ecg",
+   "title": "활동 중 심전도(홀터·패치)",
+   "title_en": "Ambulatory electrocardiography",
+   "kind": "test",
+   "domain": "순환기",
+   "terms": [
+    "홀터",
+    "홀터 검사",
+    "24시간 심전도",
+    "심전도 패치",
+    "Holter",
+    "ambulatory ECG"
+   ],
+   "test_keys": [
+    "heart_rate"
+   ],
+   "symptoms": [
+    "두근거림",
+    "불규칙한 맥박",
+    "실신"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    }
+   ],
+   "related": [
+    "palpitations",
+    "premature-beats",
+    "atrial-fibrillation",
+    "wearable-heart-monitor"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/ambulatory-ecg.json",
+   "markdown": "knowledge/wiki/ambulatory-ecg.md",
+   "sha256": "33394ded53e6a15d8931a94b493e993b696cee5b6a0730ac5d6d7b470fd2d02d",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "32690622"
+   ]
+  },
+  {
+   "id": "atrial-fibrillation",
+   "title": "심방세동",
+   "title_en": "Atrial fibrillation",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "심방 세동",
+    "AF",
+    "AFib",
+    "부정맥",
+    "불규칙한 맥박",
+    "두근거림",
+    "심계항진",
+    "palpitation",
+    "palpitations"
+   ],
+   "test_keys": [
+    "heart_rate",
+    "tsh",
+    "lvef",
+    "potassium"
+   ],
+   "symptoms": [
+    "두근거림",
+    "불규칙한 맥박",
+    "피로",
+    "호흡곤란",
+    "어지럼"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "vasovagal-syncope",
+    "obstructive-sleep-apnea"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/atrial-fibrillation.json",
+   "markdown": "knowledge/wiki/atrial-fibrillation.md",
+   "sha256": "012c45abc71d26d795cbc1d238d95dadb1b8f0f93dea3e031e1bb5f0790600fb",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 10,
+   "claims_verified": 7,
+   "pmids": [
+    "39680399"
+   ]
+  },
+  {
+   "id": "blood-pressure-monitor",
+   "title": "자동혈압계와 커프 없는 혈압계",
+   "title_en": "Automated and cuffless blood pressure devices",
+   "kind": "device",
+   "domain": "순환기",
+   "terms": [
+    "혈압계",
+    "자동혈압계",
+    "커프리스 혈압",
+    "시계 혈압",
+    "오실로메트릭",
+    "cuffless blood pressure"
+   ],
+   "test_keys": [
+    "sbp",
+    "dbp"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "고혈압"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "home-and-ambulatory-bp"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/blood-pressure-monitor.json",
+   "markdown": "knowledge/wiki/blood-pressure-monitor.md",
+   "sha256": "54b1e3cd6c7fbe8458894def871bcfaa48c8ecad340037ce88c41f17feb28104",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 3,
+   "pmids": [
+    "29384983",
+    "41376592"
+   ]
+  },
+  {
+   "id": "echocardiography",
+   "title": "심장초음파",
+   "title_en": "Echocardiography",
+   "kind": "test",
+   "domain": "순환기",
+   "terms": [
+    "심초음파",
+    "좌심실 박출률",
+    "LVEF",
+    "박출률",
+    "echocardiogram"
+   ],
+   "test_keys": [
+    "lvef",
+    "nt_probnp"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "심장초음파"
+    }
+   ],
+   "related": [
+    "heart-failure",
+    "premature-beats"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/echocardiography.json",
+   "markdown": "knowledge/wiki/echocardiography.md",
+   "sha256": "7ec2994124b66ecc4823ca822f8a378b06c9168190b45330873abb80d20da06e",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "29272561",
+    "31171260"
+   ]
+  },
+  {
+   "id": "heart-failure",
+   "title": "심부전",
+   "title_en": "Heart failure",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "심장 기능 저하",
+    "박출률 감소",
+    "HFrEF",
+    "HFpEF",
+    "heart failure"
+   ],
+   "test_keys": [
+    "nt_probnp",
+    "lvef",
+    "body_weight"
+   ],
+   "symptoms": [
+    "호흡곤란",
+    "다리 부기",
+    "피로",
+    "운동 못 견딤"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "심부전"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "atrial-fibrillation",
+    "echocardiography"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/heart-failure.json",
+   "markdown": "knowledge/wiki/heart-failure.md",
+   "sha256": "9e3442c30ad68a32c2b8bef753b3288a93f1e198d1eb9393e59e05b2d5be06d9",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 4,
+   "pmids": [
+    "30860204",
+    "32749493",
+    "33605000"
+   ]
+  },
+  {
+   "id": "home-and-ambulatory-bp",
+   "title": "가정혈압과 24시간 활동혈압",
+   "title_en": "Home and ambulatory blood pressure",
+   "kind": "test",
+   "domain": "순환기",
+   "terms": [
+    "가정혈압",
+    "24시간 혈압",
+    "활동혈압",
+    "백의고혈압",
+    "가면고혈압",
+    "혈압 재는 법",
+    "ambulatory blood pressure"
+   ],
+   "test_keys": [
+    "sbp",
+    "dbp",
+    "heart_rate"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "고혈압"
+    },
+    {
+     "dept": "가정의학과"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "blood-pressure-monitor"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/home-and-ambulatory-bp.json",
+   "markdown": "knowledge/wiki/home-and-ambulatory-bp.md",
+   "sha256": "1dba60a198de9eb063072ebb77e90f12a9050b699626ec3803ef10620e26fea1",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 4,
+   "pmids": [
+    "26136205",
+    "29384983",
+    "36180964",
+    "40249369"
+   ]
+  },
+  {
+   "id": "hypertension",
+   "title": "고혈압",
+   "title_en": "Hypertension",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "높은 혈압",
+    "혈압 상승",
+    "본태성 고혈압",
+    "high blood pressure",
+    "HTN"
+   ],
+   "test_keys": [
+    "sbp",
+    "dbp",
+    "creatinine",
+    "potassium",
+    "urine_acr",
+    "egfr"
+   ],
+   "symptoms": [
+    "두통"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과"
+    },
+    {
+     "dept": "가정의학과"
+    },
+    {
+     "dept": "신장내과"
+    }
+   ],
+   "related": [
+    "chronic-kidney-disease",
+    "atrial-fibrillation"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/hypertension.json",
+   "markdown": "knowledge/wiki/hypertension.md",
+   "sha256": "c3b8b491b034086bff0eb20aa442dba0fefdc93da678494c1b14e6a3abf6ab2c",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 9,
+   "claims_verified": 4,
+   "pmids": [
+    "36346411",
+    "39729595"
+   ]
+  },
+  {
+   "id": "inappropriate-sinus-tachycardia",
+   "title": "부적절 동성빈맥",
+   "title_en": "Inappropriate sinus tachycardia",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "동성빈맥",
+    "부적절한 동성빈맥",
+    "안정 시 빈맥",
+    "IST",
+    "inappropriate sinus tachycardia"
+   ],
+   "test_keys": [
+    "heart_rate",
+    "tsh",
+    "hemoglobin"
+   ],
+   "symptoms": [
+    "두근거림",
+    "피로",
+    "운동 못 견딤"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    }
+   ],
+   "related": [
+    "postural-tachycardia-syndrome",
+    "hyperthyroidism",
+    "iron-deficiency"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/inappropriate-sinus-tachycardia.json",
+   "markdown": "knowledge/wiki/inappropriate-sinus-tachycardia.md",
+   "sha256": "bd0586e046c228d063c854c6fb740d6f432bd47f0183b2d893122ab4949b0cb5",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "29931244",
+    "34957774"
+   ]
+  },
+  {
+   "id": "palpitations",
+   "title": "두근거림",
+   "title_en": "Palpitations",
+   "kind": "symptom",
+   "domain": "순환기",
+   "terms": [
+    "심계항진",
+    "가슴 두근거림",
+    "심장이 빨리 뜀",
+    "palpitations"
+   ],
+   "test_keys": [
+    "heart_rate",
+    "tsh",
+    "hemoglobin",
+    "potassium"
+   ],
+   "symptoms": [
+    "두근거림",
+    "불규칙한 맥박"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    },
+    {
+     "dept": "가정의학과"
+    }
+   ],
+   "related": [
+    "atrial-fibrillation",
+    "premature-beats",
+    "supraventricular-tachycardia",
+    "inappropriate-sinus-tachycardia",
+    "ambulatory-ecg",
+    "hyperthyroidism"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/palpitations.json",
+   "markdown": "knowledge/wiki/palpitations.md",
+   "sha256": "3d4e83e76dff1eaaf558847d14db7c935448c0156afba500976d169322fbcd14",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "33246525",
+    "39283849"
+   ]
+  },
+  {
+   "id": "postural-tachycardia-syndrome",
+   "title": "체위기립빈맥증후군",
+   "title_en": "Postural tachycardia syndrome",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "기립빈맥",
+    "기립성 빈맥",
+    "자세기립빈맥증후군",
+    "POTS",
+    "postural orthostatic tachycardia syndrome",
+    "기립불내증",
+    "기립성 어지럼"
+   ],
+   "test_keys": [
+    "orthostatic_hr_increase",
+    "orthostatic_sbp_drop",
+    "heart_rate",
+    "tsh",
+    "hematocrit",
+    "hemoglobin"
+   ],
+   "symptoms": [
+    "어지럼",
+    "기립 시 증상",
+    "두근거림",
+    "피로",
+    "운동 못 견딤",
+    "집중 어려움"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    },
+    {
+     "dept": "신경과",
+     "focus": "자율신경"
+    }
+   ],
+   "related": [
+    "orthostatic-hypotension",
+    "vasovagal-syncope",
+    "tilt-and-standing-test",
+    "inappropriate-sinus-tachycardia"
+   ],
+   "version": "2",
+   "criteria": [
+    "pots-hrs-2015"
+   ],
+   "path": "dist/docs/postural-tachycardia-syndrome.json",
+   "markdown": "knowledge/wiki/postural-tachycardia-syndrome.md",
+   "sha256": "4d78ecec90caf9110e39fa156e76fba7ed7ea0cb4c678755d2e424503e21b8e6",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 13,
+   "claims_verified": 9,
+   "pmids": [
+    "25980576",
+    "42665152"
+   ]
+  },
+  {
+   "id": "premature-beats",
+   "title": "조기박동(심실·심방 기외수축)",
+   "title_en": "Premature complexes",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "기외수축",
+    "심실조기수축",
+    "심실기외수축",
+    "심방조기수축",
+    "PVC",
+    "PAC",
+    "premature ventricular complexes"
+   ],
+   "test_keys": [
+    "heart_rate",
+    "lvef"
+   ],
+   "symptoms": [
+    "두근거림",
+    "불규칙한 맥박"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    }
+   ],
+   "related": [
+    "palpitations",
+    "ambulatory-ecg",
+    "atrial-fibrillation"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/premature-beats.json",
+   "markdown": "knowledge/wiki/premature-beats.md",
+   "sha256": "066e9ae969aaf66008fc8941cbba6fc659a498395da8f35abf4bafe13c9330d8",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 5,
+   "pmids": [
+    "32339046",
+    "32690622"
+   ]
+  },
+  {
+   "id": "supraventricular-tachycardia",
+   "title": "발작성 상심실성 빈맥",
+   "title_en": "Paroxysmal supraventricular tachycardia",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "상심실성 빈맥",
+    "상심실빈맥",
+    "발작성 빈맥",
+    "WPW증후군",
+    "PSVT",
+    "SVT"
+   ],
+   "test_keys": [
+    "heart_rate"
+   ],
+   "symptoms": [
+    "두근거림",
+    "어지럼",
+    "가슴 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    }
+   ],
+   "related": [
+    "palpitations",
+    "ambulatory-ecg",
+    "inappropriate-sinus-tachycardia"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/supraventricular-tachycardia.json",
+   "markdown": "knowledge/wiki/supraventricular-tachycardia.md",
+   "sha256": "163fe5053c6574cb39c47e8ae2090cb3fd383c01f9f82d299d9938c255320da3",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 4,
+   "pmids": [
+    "20949888",
+    "31378331"
+   ]
+  },
+  {
+   "id": "vasovagal-syncope",
+   "title": "실신과 미주신경성 실신",
+   "title_en": "Syncope and vasovagal syncope",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "실신",
+    "기절",
+    "미주신경성 실신",
+    "혈관미주신경성 실신",
+    "syncope",
+    "vasovagal syncope",
+    "의식 소실"
+   ],
+   "test_keys": [
+    "heart_rate",
+    "sbp"
+   ],
+   "symptoms": [
+    "실신",
+    "어지럼"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    },
+    {
+     "dept": "신경과"
+    }
+   ],
+   "related": [
+    "postural-tachycardia-syndrome",
+    "orthostatic-hypotension",
+    "atrial-fibrillation"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/vasovagal-syncope.json",
+   "markdown": "knowledge/wiki/vasovagal-syncope.md",
+   "sha256": "61395686f7c028fac9762cea058b3bf5cd3c7a96d7484b81fe14e84208b44ac3",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "25980576"
+   ]
+  },
+  {
+   "id": "wearable-heart-monitor",
+   "title": "손목시계·휴대용 심전도",
+   "title_en": "Wearable heart rhythm monitors",
+   "kind": "device",
+   "domain": "순환기",
+   "terms": [
+    "스마트워치 심전도",
+    "애플워치",
+    "갤럭시워치",
+    "휴대용 심전도",
+    "손목시계 심박수",
+    "smartwatch ECG",
+    "PPG"
+   ],
+   "test_keys": [
+    "heart_rate"
+   ],
+   "symptoms": [
+    "두근거림",
+    "불규칙한 맥박"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    }
+   ],
+   "related": [
+    "atrial-fibrillation",
+    "palpitations",
+    "ambulatory-ecg"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/wearable-heart-monitor.json",
+   "markdown": "knowledge/wiki/wearable-heart-monitor.md",
+   "sha256": "a303b7c64e94a34d0625822b6a1b1288b32c8ce0790479dbab36d94f88eb713f",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 10,
+   "claims_verified": 4,
+   "pmids": [
+    "32921618",
+    "36589758",
+    "42551497"
+   ]
+  },
+  {
+   "id": "dizziness",
+   "title": "어지럼의 종류와 평가",
+   "title_en": "Dizziness and vertigo",
+   "kind": "symptom",
+   "domain": "신경",
+   "terms": [
+    "어지러움",
+    "어지럼증",
+    "현훈",
+    "빙빙 도는 느낌",
+    "dizziness",
+    "vertigo"
+   ],
+   "test_keys": [
+    "orthostatic_sbp_drop",
+    "orthostatic_hr_increase",
+    "hemoglobin"
+   ],
+   "symptoms": [
+    "어지럼",
+    "회전성 어지럼",
+    "기립 시 증상"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "어지럼"
+    },
+    {
+     "dept": "이비인후과",
+     "focus": "어지럼"
+    }
+   ],
+   "related": [
+    "bppv",
+    "orthostatic-hypotension",
+    "postural-tachycardia-syndrome",
+    "vasovagal-syncope",
+    "migraine",
+    "transient-ischemic-attack"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/dizziness.json",
+   "markdown": "knowledge/wiki/dizziness.md",
+   "sha256": "ee34dbd24187953fab06e6cfedccad41ed86b872090971eaa7c50ed4077a16c9",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "34351113",
+    "40526155"
+   ]
+  },
+  {
+   "id": "heart-rate-variability",
+   "title": "심박변이도",
+   "title_en": "Heart rate variability",
+   "kind": "test",
+   "domain": "신경",
+   "terms": [
+    "심박변이도 검사",
+    "자율신경 검사",
+    "스트레스 검사",
+    "HRV",
+    "heart rate variability"
+   ],
+   "test_keys": [
+    "heart_rate"
+   ],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "자율신경"
+    }
+   ],
+   "related": [
+    "tilt-and-standing-test",
+    "wearable-heart-monitor"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/heart-rate-variability.json",
+   "markdown": "knowledge/wiki/heart-rate-variability.md",
+   "sha256": "c677baae2a719e6540d282e69db4dc5e9f2df12a89128249d0255909a2554261",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 2,
+   "pmids": [
+    "38873876"
+   ]
+  },
+  {
+   "id": "migraine",
+   "title": "편두통",
+   "title_en": "Migraine",
+   "kind": "disease",
+   "domain": "신경",
+   "terms": [
+    "편두통 조짐",
+    "조짐 편두통",
+    "전정편두통",
+    "migraine"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "두통",
+    "편두통 양상"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "두통"
+    }
+   ],
+   "related": [
+    "dizziness",
+    "transient-ischemic-attack"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/migraine.json",
+   "markdown": "knowledge/wiki/migraine.md",
+   "sha256": "f4c3c869068ff9540cfc3ead0b0c7eb650a6d4d079b15efca0cb688efd273f45",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 7,
+   "claims_verified": 3,
+   "pmids": [
+    "34145431",
+    "38043959",
+    "42843399"
+   ]
+  },
+  {
+   "id": "nerve-conduction-emg",
+   "title": "신경전도검사와 근전도",
+   "title_en": "Nerve conduction study and electromyography",
+   "kind": "test",
+   "domain": "신경",
+   "terms": [
+    "신경전도검사",
+    "근전도",
+    "신경전도",
+    "NCS",
+    "EMG",
+    "electrodiagnosis"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "저림·감각 저하",
+    "근력 저하"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "말초신경"
+    },
+    {
+     "dept": "재활의학과",
+     "focus": "근전도"
+    }
+   ],
+   "related": [
+    "cervical-radiculopathy",
+    "low-back-pain",
+    "vitamin-b12-deficiency",
+    "diabetes-mellitus"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/nerve-conduction-emg.json",
+   "markdown": "knowledge/wiki/nerve-conduction-emg.md",
+   "sha256": "a837ed5c4e498a8b2735e00ae967fb1e469170f009d9956079507e7cd44bdbb9",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "31307609",
+    "39028782"
+   ]
+  },
+  {
+   "id": "orthostatic-hypotension",
+   "title": "기립성 저혈압",
+   "title_en": "Orthostatic hypotension",
+   "kind": "disease",
+   "domain": "신경",
+   "terms": [
+    "기립저혈압",
+    "체위성 저혈압",
+    "신경인성 기립성 저혈압",
+    "기립성 어지럼",
+    "일어날 때 어지럼",
+    "일어설 때 어지럼"
+   ],
+   "test_keys": [
+    "orthostatic_sbp_drop",
+    "orthostatic_dbp_drop",
+    "sbp",
+    "dbp"
+   ],
+   "symptoms": [
+    "어지럼",
+    "기립 시 증상",
+    "실신"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "자율신경"
+    },
+    {
+     "dept": "순환기내과"
+    }
+   ],
+   "related": [
+    "postural-tachycardia-syndrome",
+    "vasovagal-syncope",
+    "hypertension"
+   ],
+   "version": "1",
+   "criteria": [
+    "orthostatic-hypotension"
+   ],
+   "path": "dist/docs/orthostatic-hypotension.json",
+   "markdown": "knowledge/wiki/orthostatic-hypotension.md",
+   "sha256": "714d31165c6c9865322018409aeb91cd4f87aa69c87e424c7f5ce66a09d30d61",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 9,
+   "claims_verified": 4,
+   "pmids": [
+    "33687577",
+    "40951129"
+   ]
+  },
+  {
+   "id": "tilt-and-standing-test",
+   "title": "기립경검사와 기립 혈압 검사",
+   "title_en": "Head-up tilt and active standing test",
+   "kind": "test",
+   "domain": "신경",
+   "terms": [
+    "기립경사검사",
+    "기립경검사",
+    "틸트검사",
+    "기립 혈압",
+    "head-up tilt",
+    "active stand test"
+   ],
+   "test_keys": [
+    "orthostatic_hr_increase",
+    "orthostatic_sbp_drop",
+    "orthostatic_dbp_drop"
+   ],
+   "symptoms": [
+    "기립 시 증상",
+    "실신",
+    "어지럼"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    },
+    {
+     "dept": "신경과",
+     "focus": "자율신경"
+    }
+   ],
+   "related": [
+    "postural-tachycardia-syndrome",
+    "orthostatic-hypotension",
+    "vasovagal-syncope",
+    "blood-pressure-on-standing"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/tilt-and-standing-test.json",
+   "markdown": "knowledge/wiki/tilt-and-standing-test.md",
+   "sha256": "c249e0f4256029e88a32be1ee9e208c047b07e5fe31616700019a4799e6e019b",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 5,
+   "pmids": [
+    "29696345",
+    "31076939",
+    "31250563",
+    "36376006"
+   ]
+  },
+  {
+   "id": "transient-ischemic-attack",
+   "title": "일과성 허혈발작과 뇌졸중 경고",
+   "title_en": "Transient ischemic attack and stroke warning",
+   "kind": "disease",
+   "domain": "신경",
+   "terms": [
+    "일과성 뇌허혈",
+    "미니 뇌졸중",
+    "뇌졸중",
+    "뇌경색",
+    "TIA",
+    "stroke"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "근력 저하",
+    "저림·감각 저하",
+    "어지럼"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "뇌졸중"
+    }
+   ],
+   "related": [
+    "atrial-fibrillation",
+    "hypertension"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/transient-ischemic-attack.json",
+   "markdown": "knowledge/wiki/transient-ischemic-attack.md",
+   "sha256": "a4d9f8fadec61aea8f9ca8a6003033e04687af7f0cbc1914e9477ae3e937b159",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "33724327",
+    "40136306"
+   ]
+  },
+  {
+   "id": "chronic-kidney-disease",
+   "title": "만성콩팥병",
+   "title_en": "Chronic kidney disease",
+   "kind": "disease",
+   "domain": "신장",
+   "terms": [
+    "만성 신장질환",
+    "만성신부전",
+    "신기능 저하",
+    "단백뇨",
+    "알부민뇨",
+    "CKD"
+   ],
+   "test_keys": [
+    "creatinine",
+    "egfr",
+    "urine_acr",
+    "bun",
+    "potassium"
+   ],
+   "symptoms": [
+    "거품뇨",
+    "다리 부기",
+    "피로"
+   ],
+   "specialties": [
+    {
+     "dept": "신장내과"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "diabetes-mellitus"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/chronic-kidney-disease.json",
+   "markdown": "knowledge/wiki/chronic-kidney-disease.md",
+   "sha256": "b81d597f941e231fe748fa8ac46cfb0099516ec71b7eadf86827bf7c80935709",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 10,
+   "claims_verified": 5,
+   "pmids": [
+    "27887750",
+    "37168389",
+    "39885176"
+   ]
+  },
+  {
+   "id": "hyponatremia",
+   "title": "저나트륨혈증",
+   "title_en": "Hyponatremia",
+   "kind": "disease",
+   "domain": "신장",
+   "terms": [
+    "나트륨 부족",
+    "나트륨 수치 저하",
+    "hyponatremia"
+   ],
+   "test_keys": [
+    "sodium",
+    "potassium"
+   ],
+   "symptoms": [
+    "피로",
+    "어지럼"
+   ],
+   "specialties": [
+    {
+     "dept": "신장내과"
+    }
+   ],
+   "related": [
+    "heart-failure"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/hyponatremia.json",
+   "markdown": "knowledge/wiki/hyponatremia.md",
+   "sha256": "ebda47693ca915636501bc9a2e7e55c744751e73b53be31ea9bbb38e945c2b30",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "35852524"
+   ]
+  },
+  {
+   "id": "supplement-interactions",
+   "title": "영양제가 약과 검사에 주는 영향",
+   "title_en": "Supplement effects on drugs and tests",
+   "kind": "basic",
+   "domain": "약리학",
+   "terms": [
+    "영양제 상호작용",
+    "건강기능식품",
+    "비오틴",
+    "오메가3",
+    "약물 상호작용",
+    "supplement interaction"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "가정의학과"
+    }
+   ],
+   "related": [
+    "hypothyroidism",
+    "vitamin-d-test"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/supplement-interactions.json",
+   "markdown": "knowledge/wiki/supplement-interactions.md",
+   "sha256": "630f13f5193ed6356ef2b5e492368ef42ef4b926404e96d58fa422db37f04d8a",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "28153426",
+    "37998726",
+    "38613937"
+   ]
+  },
+  {
+   "id": "diagnostic-accuracy",
+   "title": "민감도·특이도와 예측도",
+   "title_en": "Sensitivity, specificity and predictive value",
+   "kind": "basic",
+   "domain": "역학·의학통계",
+   "terms": [
+    "민감도",
+    "특이도",
+    "양성예측도",
+    "음성예측도",
+    "우도비",
+    "사전 확률"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "진단검사의학과"
+    }
+   ],
+   "related": [
+    "reference-range",
+    "d-dimer-test"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/diagnostic-accuracy.json",
+   "markdown": "knowledge/wiki/diagnostic-accuracy.md",
+   "sha256": "5907bcf9f62459c0aa20f54ee8fe97315dc16c9b2fd505fbd9ff29370f45aef2",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "27494075",
+    "31911507",
+    "39938056"
+   ]
+  },
+  {
+   "id": "spine-imaging",
+   "title": "척추 영상검사를 읽을 때",
+   "title_en": "Reading spine imaging",
+   "kind": "test",
+   "domain": "영상",
+   "terms": [
+    "척추 MRI",
+    "허리 MRI",
+    "요추 MRI",
+    "목 MRI",
+    "추간판 팽윤",
+    "디스크 돌출",
+    "disc bulge"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "허리 통증",
+    "목 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "영상의학과",
+     "focus": "척추"
+    },
+    {
+     "dept": "재활의학과",
+     "focus": "척추"
+    },
+    {
+     "dept": "신경외과",
+     "focus": "척추"
+    }
+   ],
+   "related": [
+    "low-back-pain",
+    "cervical-radiculopathy",
+    "cauda-equina-syndrome"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/spine-imaging.json",
+   "markdown": "knowledge/wiki/spine-imaging.md",
+   "sha256": "fb254a0a2d83079ffbb77b350ca6b9aa5effb6ffce2976160bfac588d4402727",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "25430861",
+    "34322188"
+   ]
+  },
+  {
+   "id": "chronic-venous-disease",
+   "title": "만성 정맥질환과 하지정맥류",
+   "title_en": "Chronic venous disease",
+   "kind": "disease",
+   "domain": "혈관",
+   "terms": [
+    "하지정맥류",
+    "정맥류",
+    "정맥부전",
+    "정맥 역류",
+    "다리 부종",
+    "다리 무거움",
+    "varicose veins",
+    "chronic venous insufficiency",
+    "CVI"
+   ],
+   "test_keys": [
+    "reflux_time"
+   ],
+   "symptoms": [
+    "다리 부기",
+    "다리 무거움",
+    "다리 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과",
+     "focus": "정맥질환"
+    },
+    {
+     "dept": "흉부외과",
+     "focus": "정맥질환"
+    }
+   ],
+   "related": [
+    "deep-vein-thrombosis",
+    "venous-duplex-ultrasound",
+    "leg-swelling",
+    "peripheral-artery-disease"
+   ],
+   "version": "2",
+   "criteria": [],
+   "path": "dist/docs/chronic-venous-disease.json",
+   "markdown": "knowledge/wiki/chronic-venous-disease.md",
+   "sha256": "3cfb3f2d823c99e60b969183b6ff9e991e25c2dfb0bd43d42f03a1412f6b1bc0",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 10,
+   "claims_verified": 5,
+   "pmids": [
+    "9933194",
+    "22178437",
+    "31150188"
+   ]
+  },
+  {
+   "id": "deep-vein-thrombosis",
+   "title": "심부정맥혈전증과 폐색전증",
+   "title_en": "Deep vein thrombosis",
+   "kind": "disease",
+   "domain": "혈관",
+   "terms": [
+    "심부정맥 혈전",
+    "다리 혈전",
+    "폐색전증",
+    "정맥혈전색전증",
+    "DVT",
+    "VTE",
+    "pulmonary embolism",
+    "한쪽 다리 부종"
+   ],
+   "test_keys": [
+    "d_dimer",
+    "spo2"
+   ],
+   "symptoms": [
+    "다리 부기",
+    "다리 통증",
+    "호흡곤란"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과"
+    },
+    {
+     "dept": "순환기내과"
+    },
+    {
+     "dept": "호흡기내과",
+     "focus": "폐색전증"
+    }
+   ],
+   "related": [
+    "chronic-venous-disease"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/deep-vein-thrombosis.json",
+   "markdown": "knowledge/wiki/deep-vein-thrombosis.md",
+   "sha256": "f194391552a7e759bfc6a9f0cee1dcfa3e5b85edc827a0a78f7ade19878e41d8",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "29399531"
+   ]
+  },
+  {
+   "id": "leg-swelling",
+   "title": "다리 부기",
+   "title_en": "Leg swelling",
+   "kind": "symptom",
+   "domain": "혈관",
+   "terms": [
+    "다리 부종",
+    "발목 부종",
+    "하지부종",
+    "leg edema"
+   ],
+   "test_keys": [
+    "body_weight",
+    "albumin",
+    "creatinine",
+    "urine_acr",
+    "nt_probnp"
+   ],
+   "symptoms": [
+    "다리 부기",
+    "다리 무거움"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과",
+     "focus": "정맥질환"
+    },
+    {
+     "dept": "순환기내과",
+     "focus": "심부전"
+    },
+    {
+     "dept": "신장내과",
+     "focus": "부종"
+    }
+   ],
+   "related": [
+    "deep-vein-thrombosis",
+    "chronic-venous-disease",
+    "heart-failure",
+    "chronic-kidney-disease"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/leg-swelling.json",
+   "markdown": "knowledge/wiki/leg-swelling.md",
+   "sha256": "d5627fdd551c074066555ab123a86bccab91b897f57909ed142fffdce1d7696d",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "35234349"
+   ]
+  },
+  {
+   "id": "peripheral-artery-disease",
+   "title": "말초동맥질환",
+   "title_en": "Peripheral artery disease",
+   "kind": "disease",
+   "domain": "혈관",
+   "terms": [
+    "하지동맥폐색",
+    "하지동맥경화",
+    "간헐적 파행",
+    "발목상완지수",
+    "ABI",
+    "peripheral artery disease"
+   ],
+   "test_keys": [
+    "abi"
+   ],
+   "symptoms": [
+    "걸을 때 다리 통증",
+    "다리 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과",
+     "focus": "말초동맥"
+    },
+    {
+     "dept": "순환기내과",
+     "focus": "말초혈관"
+    }
+   ],
+   "related": [
+    "chronic-venous-disease",
+    "dyslipidemia"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/peripheral-artery-disease.json",
+   "markdown": "knowledge/wiki/peripheral-artery-disease.md",
+   "sha256": "fc2f5e394acf93285670819d4e4fb2f32a1481e922bf56926653195e85cc07b0",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 3,
+   "pmids": [
+    "34061140"
+   ]
+  },
+  {
+   "id": "venous-duplex-ultrasound",
+   "title": "정맥 역류 초음파",
+   "title_en": "Venous duplex ultrasound",
+   "kind": "test",
+   "domain": "혈관",
+   "terms": [
+    "혈관초음파",
+    "정맥 초음파",
+    "도플러 초음파",
+    "역류 시간",
+    "venous duplex"
+   ],
+   "test_keys": [
+    "reflux_time"
+   ],
+   "symptoms": [
+    "다리 무거움",
+    "다리 부기",
+    "다리 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과",
+     "focus": "정맥질환"
+    },
+    {
+     "dept": "영상의학과"
+    }
+   ],
+   "related": [
+    "chronic-venous-disease",
+    "deep-vein-thrombosis"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/venous-duplex-ultrasound.json",
+   "markdown": "knowledge/wiki/venous-duplex-ultrasound.md",
+   "sha256": "8537c7f08e6d7534d1ffc5a433f58b9b86c7ddacf38621aafc73251e07d87026",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "9933194",
+    "22178437",
+    "28081660"
+   ]
+  },
+  {
+   "id": "iron-deficiency",
+   "title": "철 결핍과 철결핍빈혈",
+   "title_en": "Iron deficiency",
+   "kind": "disease",
+   "domain": "혈액",
+   "terms": [
+    "철분 부족",
+    "철결핍성 빈혈",
+    "저장철 부족",
+    "빈혈",
+    "iron deficiency anemia",
+    "IDA"
+   ],
+   "test_keys": [
+    "ferritin",
+    "hemoglobin",
+    "hematocrit",
+    "crp"
+   ],
+   "symptoms": [
+    "피로",
+    "어지럼",
+    "호흡곤란",
+    "창백",
+    "두근거림"
+   ],
+   "specialties": [
+    {
+     "dept": "혈액내과"
+    },
+    {
+     "dept": "가정의학과"
+    },
+    {
+     "dept": "소화기내과",
+     "focus": "위장관 출혈"
+    }
+   ],
+   "related": [
+    "restless-legs-syndrome"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/iron-deficiency.json",
+   "markdown": "knowledge/wiki/iron-deficiency.md",
+   "sha256": "f719d59df889759386afc0c684880a593fac8d87a1687e7b5d07ed1077c4ca1e",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "34028001",
+    "39941219",
+    "41033542"
+   ]
+  },
+  {
+   "id": "vitamin-b12-deficiency",
+   "title": "비타민 B12 결핍",
+   "title_en": "Vitamin B12 deficiency",
+   "kind": "disease",
+   "domain": "혈액",
+   "terms": [
+    "비타민B12 부족",
+    "코발라민 결핍",
+    "vitamin B12 deficiency"
+   ],
+   "test_keys": [
+    "hemoglobin"
+   ],
+   "symptoms": [
+    "저림·감각 저하",
+    "피로",
+    "집중 어려움"
+   ],
+   "specialties": [
+    {
+     "dept": "혈액내과"
+    },
+    {
+     "dept": "신경과",
+     "focus": "말초신경"
+    }
+   ],
+   "related": [
+    "iron-deficiency",
+    "nerve-conduction-emg"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/vitamin-b12-deficiency.json",
+   "markdown": "knowledge/wiki/vitamin-b12-deficiency.md",
+   "sha256": "04c59087a5f3a07faeac87e9474c832f5f339d0991ade2e0f70e9c280d1b73c4",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 3,
+   "pmids": [
+    "40961307"
+   ]
+  }
+ ],
+ "files": {
+  "registry": {
+   "path": "dist/registry.json",
+   "sha256": "8714ab879cef3325ec4f1bff213bcca8990347b4a4aa2c84b97130fcb8f718e5"
+  }
+ },
+ "retracted_pmids": [],
+ "corrected_pmids": [
+  "29509871",
+  "32749493",
+  "36049498",
+  "38828931",
+  "39885176",
+  "40526155",
+  "40900603",
+  "41824590"
+ ],
+ "counts": {
+  "docs": 59,
+  "claims": 390,
+  "claims_verified": 211,
+  "hospitals": 17,
+  "doctors": 1031,
+  "devices": 6,
+  "hospitals_verified": 15,
+  "doctors_verified": 1020,
+  "devices_verified": 3
+ },
+ "content_sha256": "4c0bc5feff47ec06ea6f348b1a40ad04dfca2115efcc01453acb0db596e25b95"
+}

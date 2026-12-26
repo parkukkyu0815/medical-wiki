@@ -1,0 +1,159 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Management of Hyponatremia: A Review.",
+    "year": "2022"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "35852524",
+   "quote": "Hyponatremia is defined by a serum sodium level of less than 135 mEq/L and most commonly results from water retention",
+   "section": "정의",
+   "status": "verified",
+   "text": "혈청 나트륨이 135 mEq/L 미만인 상태이며 대개 물이 몸에 남아서 생긴다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Management of Hyponatremia: A Review.",
+    "year": "2022"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "35852524",
+   "quote": "range from mild and nonspecific (such as weakness or nausea) to severe and life-threatening (such as seizures or coma)",
+   "section": "증상",
+   "status": "verified",
+   "text": "가벼우면 기운 없음이나 메스꺼움, 심하면 경련이나 혼수까지 올 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Management of Hyponatremia: A Review.",
+    "year": "2022"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "35852524",
+   "quote": "Mild chronic hyponatremia is associated with cognitive impairment, gait disturbances, and increased rates of falls and fractures",
+   "section": "증상",
+   "status": "verified",
+   "text": "가벼운 만성 저나트륨혈증도 보행 장애, 낙상, 골절 증가와 관련된다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "확인할 원인",
+   "status": "unverified",
+   "text": "이뇨제(특히 티아지드), 일부 항우울제, 구토·설사, 지나친 물 섭취, 심부전·간·신장질환을 살핀다."
+  },
+  {
+   "id": "c5",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "너무 빨리 올려도 위험하므로 스스로 소금을 많이 먹어 고치지 않는다."
+  },
+  {
+   "id": "c6",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "경련, 의식 저하, 심한 구토와 두통이 있으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "신장",
+ "hpo": [],
+ "id": "hyponatremia",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "heart-failure"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "응급 위험 신호": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "경련, 의식 저하, 심한 구토와 두통이 있으면 119에 연락한다."
+   }
+  ],
+  "정의": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "35852524",
+    "status": "verified",
+    "text": "혈청 나트륨이 135 mEq/L 미만인 상태이며 대개 물이 몸에 남아서 생긴다.",
+    "where": "abstract"
+   }
+  ],
+  "증상": [
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "35852524",
+    "status": "verified",
+    "text": "가벼우면 기운 없음이나 메스꺼움, 심하면 경련이나 혼수까지 올 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "35852524",
+    "status": "verified",
+    "text": "가벼운 만성 저나트륨혈증도 보행 장애, 낙상, 골절 증가와 관련된다.",
+    "where": "abstract"
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "너무 빨리 올려도 위험하므로 스스로 소금을 많이 먹어 고치지 않는다."
+   }
+  ],
+  "확인할 원인": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "이뇨제(특히 티아지드), 일부 항우울제, 구토·설사, 지나친 물 섭취, 심부전·간·신장질환을 살핀다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "신장내과"
+  }
+ ],
+ "symptoms": [
+  "피로",
+  "어지럼"
+ ],
+ "terms": [
+  "나트륨 부족",
+  "나트륨 수치 저하",
+  "hyponatremia"
+ ],
+ "test_keys": [
+  "sodium",
+  "potassium"
+ ],
+ "title": "저나트륨혈증",
+ "title_en": "Hyponatremia",
+ "version": "1"
+}

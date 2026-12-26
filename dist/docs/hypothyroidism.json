@@ -1,0 +1,282 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Hypothyroidism: A Review.",
+    "year": "2025"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "40900603",
+   "quote": "a high thyrotropin (TSH) level and a low free thyroxine (T4) level indicate overt primary hypothyroidism",
+   "section": "정의와 진단",
+   "status": "verified",
+   "text": "갑상선자극호르몬(TSH)이 높고 유리 T4가 낮으면 현성 일차성 갑상선기능저하증으로 본다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Subclinical Hypothyroidism: A Review.",
+    "year": "2019"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "31287527",
+   "quote": "with normal levels of free thyroxine (FT4) affects up to 10% of the adult population",
+   "section": "정의와 진단",
+   "status": "verified",
+   "text": "TSH만 높고 유리 T4가 정상이면 무증상(불현성) 갑상선기능저하증이라고 하며 성인의 최대 10%에서 보인다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Hypothyroidism: A Review.",
+    "year": "2025"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "40900603",
+   "quote": "Patients with hypothyroidism may have nonspecific symptoms due to metabolic slowing, including fatigue (68%-83%), weight gain (24%-59%)",
+   "section": "주요 증상",
+   "status": "verified",
+   "text": "피로, 체중 증가, 기억력·집중력 저하, 생리 불순처럼 특징이 뚜렷하지 않은 증상이 흔하다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Subclinical Hypothyroidism: A Review.",
+    "year": "2019"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "31287527",
+   "quote": "serum thyrotropin levels rise as people without thyroid disease age",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "나이가 들면 갑상선 질환이 없어도 TSH가 올라 젊은 사람 기준의 상한을 넘을 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Curr Issues Mol Biol",
+    "title": "An Analysis of the Biotin-(Strept)avidin System in Immunoassays: Interference and Mitigation Strategies.",
+    "year": "2023"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "37998726",
+   "quote": "vulnerable to interference with high levels of supplemental biotin that may cause elevated or suppressed test results",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "비오틴을 많이 먹으면 비오틴을 쓰는 면역검사에서 결과가 실제보다 높거나 낮게 나올 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "TSH는 급성 질환, 임신, 일부 약의 영향을 받으므로 한 번의 가벼운 이상은 시간을 두고 다시 확인하는 경우가 많다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Hypothyroidism: A Review.",
+    "year": "2025"
+   },
+   "id": "c7",
+   "level": "review",
+   "pmid": "40900603",
+   "quote": "Thyrotropin monitoring should be performed 6 to 8 weeks after initiating levothyroxine treatment, or when changing the dose",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "현성 저하증의 첫 치료는 레보티록신이며, 시작하거나 용량을 바꾼 뒤 6~8주에 TSH를 다시 확인한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Subclinical Hypothyroidism: A Review.",
+    "year": "2019"
+   },
+   "id": "c8",
+   "level": "review",
+   "pmid": "31287527",
+   "quote": "Subclinical hypothyroidism is common and most individuals can be observed without treatment",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "무증상 저하증은 대부분 치료 없이 지켜볼 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Clin Ther",
+    "title": "Factors Affecting Gastrointestinal Absorption of Levothyroxine: A Review.",
+    "year": "2017"
+   },
+   "id": "c9",
+   "level": "review",
+   "pmid": "28153426",
+   "quote": "A decrease in the absorption of LT4 is established and clinically significant when administered concomitantly with",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "칼슘, 철분, 일부 제산제 성분은 레보티록신 흡수를 줄이므로 복용 간격을 약사나 의사와 정한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c10",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "의식이 흐려지고 체온이 떨어지며 숨이 느려지면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "내분비대사",
+ "hpo": [],
+ "id": "hypothyroidism",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "hyperthyroidism",
+  "thyroid-nodule",
+  "dyslipidemia"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "31287527",
+    "status": "verified",
+    "text": "나이가 들면 갑상선 질환이 없어도 TSH가 올라 젊은 사람 기준의 상한을 넘을 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "37998726",
+    "status": "verified",
+    "text": "비오틴을 많이 먹으면 비오틴을 쓰는 면역검사에서 결과가 실제보다 높거나 낮게 나올 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "TSH는 급성 질환, 임신, 일부 약의 영향을 받으므로 한 번의 가벼운 이상은 시간을 두고 다시 확인하는 경우가 많다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c10",
+    "status": "unverified",
+    "text": "의식이 흐려지고 체온이 떨어지며 숨이 느려지면 119에 연락한다."
+   }
+  ],
+  "정의와 진단": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "40900603",
+    "status": "verified",
+    "text": "갑상선자극호르몬(TSH)이 높고 유리 T4가 낮으면 현성 일차성 갑상선기능저하증으로 본다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "31287527",
+    "status": "verified",
+    "text": "TSH만 높고 유리 T4가 정상이면 무증상(불현성) 갑상선기능저하증이라고 하며 성인의 최대 10%에서 보인다.",
+    "where": "abstract"
+   }
+  ],
+  "주요 증상": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "40900603",
+    "status": "verified",
+    "text": "피로, 체중 증가, 기억력·집중력 저하, 생리 불순처럼 특징이 뚜렷하지 않은 증상이 흔하다.",
+    "where": "abstract"
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c7",
+    "level": "review",
+    "pmid": "40900603",
+    "status": "verified",
+    "text": "현성 저하증의 첫 치료는 레보티록신이며, 시작하거나 용량을 바꾼 뒤 6~8주에 TSH를 다시 확인한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c8",
+    "level": "review",
+    "pmid": "31287527",
+    "status": "verified",
+    "text": "무증상 저하증은 대부분 치료 없이 지켜볼 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c9",
+    "level": "review",
+    "pmid": "28153426",
+    "status": "verified",
+    "text": "칼슘, 철분, 일부 제산제 성분은 레보티록신 흡수를 줄이므로 복용 간격을 약사나 의사와 정한다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "내분비내과",
+   "focus": "갑상선"
+  }
+ ],
+ "symptoms": [
+  "피로",
+  "체중 증가",
+  "추위를 탐",
+  "변비",
+  "집중 어려움"
+ ],
+ "terms": [
+  "갑상선 기능 저하",
+  "갑상선저하증",
+  "하시모토",
+  "무증상 갑상선기능저하증",
+  "TSH 상승",
+  "hypothyroidism"
+ ],
+ "test_keys": [
+  "tsh",
+  "free_t4"
+ ],
+ "title": "갑상선기능저하증",
+ "title_en": "Hypothyroidism",
+ "version": "1"
+}

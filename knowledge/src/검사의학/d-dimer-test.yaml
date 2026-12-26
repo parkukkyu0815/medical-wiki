@@ -1,0 +1,27 @@
+id: d-dimer-test
+title: D-dimer 검사
+title_en: D-dimer test
+kind: test
+domain: 검사의학
+terms: [디다이머, D-dimer, 디 다이머]
+test_keys: [d_dimer]
+specialties:
+  - {dept: 혈액내과}
+  - {dept: 응급의학과}
+version: 1
+last_checked: 2026-12-26
+related: [deep-vein-thrombosis]
+sections:
+  쓰임:
+    - t: "정맥혈전색전증을 배제하는 데 쓴다."
+      p: "31162242"
+      q: "In clinical practice, D-dimer levels are commonly used to rule out venous thromboembolism"
+      l: systematic_review
+  한계:
+    - t: "민감도는 높지만 가짜 양성이 많고 65세가 넘으면 더 그렇다."
+      p: "27494075"
+      q: "D-dimer assays demonstrated high sensitivity in all four studies, but with high levels of false-positive results, especially among those over the age of 65 years"
+      l: systematic_review
+    - "염증, 임신, 수술, 암, 외상에서도 오른다. 증상이 없는 사람의 수치만으로 혈전이 있다고 하지 않는다."
+  비교할 때:
+    - "단위가 FEU인지 DDU인지에 따라 숫자가 약 두 배 차이 난다. 결과지의 단위 표기를 그대로 옮긴다."

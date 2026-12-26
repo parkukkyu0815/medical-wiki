@@ -1,0 +1,202 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Clin Hypertens",
+    "title": "Home blood pressure monitoring: a position statement from the Korean Society of Hypertension Home Blood Pressure Forum.",
+    "year": "2022"
+   },
+   "id": "c1",
+   "level": "guideline",
+   "pmid": "36180964",
+   "quote": "HBPM effectively diagnoses stress-induced transient BP elevations (i.e., white coat hypertension), insufficient BP control throughout the day (i.e., masked hypertension)",
+   "section": "왜 재나",
+   "status": "verified",
+   "text": "진료실에서만 높은 백의고혈압과 진료실에서는 정상인 가면고혈압을 찾을 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Eur Heart J",
+    "title": "Ambulatory blood pressure monitoring, European guideline targets, and cardiovascular outcomes: an individual patient data meta-analysis.",
+    "year": "2025"
+   },
+   "id": "c2",
+   "level": "systematic_review",
+   "pmid": "40249369",
+   "quote": "Longer time that ABP is within the 2024 ESC target range is associated with reduced adverse outcomes",
+   "section": "왜 재나",
+   "status": "verified",
+   "text": "활동혈압이 목표 범위에 있는 시간이 길수록 사망과 심혈관 사건이 적었다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Hypertens",
+    "title": "Home blood pressure monitoring: Australian Expert Consensus Statement.",
+    "year": "2015"
+   },
+   "id": "c3",
+   "level": "consensus",
+   "pmid": "26136205",
+   "quote": "An average home BP of at least 135/85 mmHg is an appropriate threshold for the diagnosis of hypertension",
+   "section": "기준",
+   "status": "verified",
+   "text": "가정혈압 평균 135/85 mmHg 이상을 고혈압 진단의 기준으로 쓴다. 진료실 기준과 다르다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "재는 법",
+   "status": "unverified",
+   "text": "화장실을 다녀온 뒤 5분 앉아 쉬고, 등을 기대고 팔을 심장 높이에 두고, 말하지 않고, 아침과 저녁에 두 번씩 잰다."
+  },
+  {
+   "id": "c5",
+   "section": "재는 법",
+   "status": "unverified",
+   "text": "팔 둘레에 맞는 커프를 쓴다. 작은 커프는 혈압을 높게 보이게 한다."
+  },
+  {
+   "id": "c6",
+   "section": "재는 법",
+   "status": "unverified",
+   "text": "모든 값을 그대로 적고 평균을 본다. 높은 값만 골라 적지 않는다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Hypertens",
+    "title": "A universal standard for the validation of blood pressure measuring devices: Association for the Advancement of Medical Instrumentation/European Society of Hypertension/International Organization for Standardization (AAMI/ESH/ISO) Collaboration Statement.",
+    "year": "2018"
+   },
+   "id": "c7",
+   "level": "guideline",
+   "pmid": "29384983",
+   "quote": "This statement presents the key aspects of a validation procedure, which were agreed by the AAMI, ESH and ISO representatives as the basis for a single universal validation protocol",
+   "section": "검증된 기기",
+   "status": "verified",
+   "text": "국제 표준은 하나의 공통 검증 절차로 정리되었다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c8",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "혈압이 아주 높으면서 가슴 통증, 숨참, 마비, 말 어눌함, 심한 두통이 있으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [],
+ "id": "home-and-ambulatory-bp",
+ "kind": "test",
+ "links": [],
+ "related": [
+  "hypertension",
+  "blood-pressure-monitor"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검증된 기기": [
+   {
+    "id": "c7",
+    "level": "guideline",
+    "pmid": "29384983",
+    "status": "verified",
+    "text": "국제 표준은 하나의 공통 검증 절차로 정리되었다.",
+    "where": "abstract"
+   }
+  ],
+  "기준": [
+   {
+    "id": "c3",
+    "level": "consensus",
+    "pmid": "26136205",
+    "status": "verified",
+    "text": "가정혈압 평균 135/85 mmHg 이상을 고혈압 진단의 기준으로 쓴다. 진료실 기준과 다르다.",
+    "where": "abstract"
+   }
+  ],
+  "왜 재나": [
+   {
+    "id": "c1",
+    "level": "guideline",
+    "pmid": "36180964",
+    "status": "verified",
+    "text": "진료실에서만 높은 백의고혈압과 진료실에서는 정상인 가면고혈압을 찾을 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "systematic_review",
+    "pmid": "40249369",
+    "status": "verified",
+    "text": "활동혈압이 목표 범위에 있는 시간이 길수록 사망과 심혈관 사건이 적었다.",
+    "where": "abstract"
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "혈압이 아주 높으면서 가슴 통증, 숨참, 마비, 말 어눌함, 심한 두통이 있으면 119에 연락한다."
+   }
+  ],
+  "재는 법": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "화장실을 다녀온 뒤 5분 앉아 쉬고, 등을 기대고 팔을 심장 높이에 두고, 말하지 않고, 아침과 저녁에 두 번씩 잰다."
+   },
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "팔 둘레에 맞는 커프를 쓴다. 작은 커프는 혈압을 높게 보이게 한다."
+   },
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "모든 값을 그대로 적고 평균을 본다. 높은 값만 골라 적지 않는다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "고혈압"
+  },
+  {
+   "dept": "가정의학과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "가정혈압",
+  "24시간 혈압",
+  "활동혈압",
+  "백의고혈압",
+  "가면고혈압",
+  "혈압 재는 법",
+  "ambulatory blood pressure"
+ ],
+ "test_keys": [
+  "sbp",
+  "dbp",
+  "heart_rate"
+ ],
+ "title": "가정혈압과 24시간 활동혈압",
+ "title_en": "Home and ambulatory blood pressure",
+ "version": "1"
+}

@@ -1,0 +1,38 @@
+id: reference-range
+title: 정상 범위와 검사값의 흔들림
+title_en: Reference intervals and variation
+kind: concept
+domain: 검사의학
+terms: [정상 범위, 참고치, 참고범위, 정상 수치, 생물학적 변이, reference interval]
+specialties:
+  - {dept: 진단검사의학과}
+  - {dept: 가정의학과}
+version: 1
+last_checked: 2026-12-26
+related: [hba1c-test, iron-deficiency, diagnostic-accuracy]
+sections:
+  정상 범위의 뜻:
+    - t: "정상 범위는 건강한 사람들의 값이 퍼져 있는 구간이고, 진단 기준값은 질병이나 위험과 연결된 값이다."
+      p: "30047297"
+      q: "RIs describe the typical distribution of results seen in a healthy reference population while CDLs are associated with a significantly higher risk of adverse clinical outcomes or are diagnostic for the presence of a specific disease"
+      l: review
+    - t: "범위를 벗어났다고 반드시 병은 아니다."
+      p: "30047297"
+      q: "laboratory results that fall outside a RI do not necessarily indicate a disease"
+      l: review
+  정상인데도 부족할 수 있다:
+    - t: "페리틴의 '정상 하한'은 흔히 30 μg/L보다 낮게 적혀 있어 철 결핍을 놓칠 수 있다."
+      p: "38937026"
+      q: "A serum ferritin concentration of less than 30 μg/L has a high specificity and sensitivity for diagnosing iron deficiency in adults, but the laboratory reported lower limit of normal (LLN) is typically lower"
+      l: systematic_review
+  값이 달라지는 세 가지 이유:
+    - t: "채혈 과정, 검사법의 오차, 몸 안의 자연스러운 변화가 합쳐진 것이다."
+      p: "34130605"
+      q: "(i) pre-analytical variation, occurring at sample collection and processing steps; (ii) analytical variation of the test method for which measurements are taken, and; (iii) biological variation (BV)"
+      l: review
+    - t: "그래서 두 값의 차이가 실제 변화인지 보려면 기준 변화값을 계산한다."
+      p: "36537071"
+      q: "to calculate reference change values, to define the index of individuality and to establish personalized reference intervals"
+      l: review
+  병원끼리 비교할 때:
+    - "단위, 검사법, 검체, 공복 여부, 시각, 참고범위가 같은지 먼저 확인한다. 이 도구는 같은 조건이 아니면 '비교에 주의'로 표시한다."

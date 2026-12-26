@@ -1,0 +1,178 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "무엇을 보나",
+   "status": "unverified",
+   "text": "정맥이 막혔는지, 피가 거꾸로 흐르는 시간이 얼마인지 본다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Vasc Surg",
+    "title": "Multicenter assessment of venous reflux by duplex ultrasound.",
+    "year": "2012"
+   },
+   "id": "c2",
+   "level": "cohort",
+   "pmid": "22178437",
+   "quote": "Reflux measurements in the superficial veins were more repeatable (P < .05) when performed in the morning with the patient standing",
+   "section": "결과를 바꾸는 조건",
+   "status": "verified",
+   "text": "표재정맥의 역류 측정은 아침에 선 자세로 할 때 더 잘 재현되었다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Vasc Surg",
+    "title": "Multicenter assessment of venous reflux by duplex ultrasound.",
+    "year": "2012"
+   },
+   "id": "c3",
+   "level": "cohort",
+   "pmid": "22178437",
+   "quote": "Reports should include information on the time of the test, the patient's position, and the provoking maneuver used",
+   "section": "결과를 바꾸는 조건",
+   "status": "verified",
+   "text": "보고서에는 검사 시각, 자세, 역류를 일으킨 방법을 적어야 한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Phlebology",
+    "title": "Valsalva maneuver in phlebologic practice.",
+    "year": "2018"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "28081660",
+   "quote": "Reflux is easily visualized by duplex ultrasound when properly elicited, in standing position",
+   "section": "결과를 바꾸는 조건",
+   "status": "verified",
+   "text": "역류는 선 자세에서 제대로 유발할 때 잘 보인다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "병원마다 결과가 다를 때",
+   "status": "unverified",
+   "text": "먼저 자세(선 자세·누운 자세), 유발 방법(손 압박·자동 커프·발살바), 시각, 정맥 구간, 기준 시간(예: 0.5초)이 같은지 본다. 같지 않으면 나빠졌다거나 좋아졌다고 말할 수 없다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "BMJ",
+    "title": "What are the symptoms of varicose veins? Edinburgh vein study cross sectional population survey.",
+    "year": "1999"
+   },
+   "id": "c6",
+   "level": "cross_sectional",
+   "pmid": "9933194",
+   "quote": "the level of agreement between the presence of symptoms and trunk varices was too low to be of clinical value",
+   "section": "증상과의 관계",
+   "status": "verified",
+   "text": "증상과 정맥류의 일치 정도는 임상적으로 쓰기에는 너무 낮았다는 인구 연구가 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  }
+ ],
+ "criteria": [],
+ "domain": "혈관",
+ "hpo": [],
+ "id": "venous-duplex-ultrasound",
+ "kind": "test",
+ "links": [],
+ "related": [
+  "chronic-venous-disease",
+  "deep-vein-thrombosis"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "결과를 바꾸는 조건": [
+   {
+    "id": "c2",
+    "level": "cohort",
+    "pmid": "22178437",
+    "status": "verified",
+    "text": "표재정맥의 역류 측정은 아침에 선 자세로 할 때 더 잘 재현되었다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "cohort",
+    "pmid": "22178437",
+    "status": "verified",
+    "text": "보고서에는 검사 시각, 자세, 역류를 일으킨 방법을 적어야 한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "28081660",
+    "status": "verified",
+    "text": "역류는 선 자세에서 제대로 유발할 때 잘 보인다.",
+    "where": "abstract"
+   }
+  ],
+  "무엇을 보나": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "정맥이 막혔는지, 피가 거꾸로 흐르는 시간이 얼마인지 본다."
+   }
+  ],
+  "병원마다 결과가 다를 때": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "먼저 자세(선 자세·누운 자세), 유발 방법(손 압박·자동 커프·발살바), 시각, 정맥 구간, 기준 시간(예: 0.5초)이 같은지 본다. 같지 않으면 나빠졌다거나 좋아졌다고 말할 수 없다."
+   }
+  ],
+  "증상과의 관계": [
+   {
+    "id": "c6",
+    "level": "cross_sectional",
+    "pmid": "9933194",
+    "status": "verified",
+    "text": "증상과 정맥류의 일치 정도는 임상적으로 쓰기에는 너무 낮았다는 인구 연구가 있다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "혈관외과",
+   "focus": "정맥질환"
+  },
+  {
+   "dept": "영상의학과"
+  }
+ ],
+ "symptoms": [
+  "다리 무거움",
+  "다리 부기",
+  "다리 통증"
+ ],
+ "terms": [
+  "혈관초음파",
+  "정맥 초음파",
+  "도플러 초음파",
+  "역류 시간",
+  "venous duplex"
+ ],
+ "test_keys": [
+  "reflux_time"
+ ],
+ "title": "정맥 역류 초음파",
+ "title_en": "Venous duplex ultrasound",
+ "version": "1"
+}

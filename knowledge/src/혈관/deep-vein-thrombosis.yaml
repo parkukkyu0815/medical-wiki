@@ -1,0 +1,39 @@
+id: deep-vein-thrombosis
+title: 심부정맥혈전증과 폐색전증
+title_en: Deep vein thrombosis
+kind: disease
+domain: 혈관
+terms: [심부정맥 혈전, 다리 혈전, 폐색전증, 정맥혈전색전증, DVT, VTE, pulmonary embolism, 한쪽 다리 부종]
+symptoms: [다리 부기, 다리 통증, 호흡곤란]
+test_keys: [d_dimer, spo2]
+specialties:
+  - {dept: 혈관외과}
+  - {dept: 순환기내과}
+  - {dept: 호흡기내과, focus: 폐색전증}
+version: 1
+last_checked: 2026-12-26
+related: [chronic-venous-disease]
+sections:
+  역학:
+    - t: 정맥혈전색전증은 한 해에 약 1,000명 가운데 1명꼴로 생긴다고 추정된다.
+      p: "29399531"
+      q: "Venous thromboembolism (VTE), which includes DVT and pulmonary embolism (PE), affects an estimated 1 per 1,000 people"
+      l: review
+  위험 요인과 병태생리:
+    - t: 정맥 정체, 혈관 손상, 응고 항진의 세 가지가 혈전을 만들기 쉬운 조건이다.
+      p: "29399531"
+      q: "Virchow's Triad distills the multitude of risk factors for DVT into three basic elements favoring thrombus formation: venous stasis, vascular injury, and hypercoagulability."
+      l: review
+  검사와 한계:
+    - t: 임상 소견, 혈액검사, 영상검사를 함께 써서 진단의 정확도를 높인다.
+      p: "29399531"
+      q: "Clinical, biochemical, and radiological tests are used to increase the sensitivity and specificity for diagnosing DVT."
+      l: review
+    - D-이합체는 염증, 수술, 임신, 나이로도 올라가므로 높다고 혈전이라는 뜻은 아니다.
+  치료 원칙:
+    - t: 항응고 치료가 핵심이다.
+      p: "29399531"
+      q: "Anticoagulation therapy is essential for the treatment of DVT."
+      l: review
+  응급 위험 신호:
+    - 한쪽 다리가 갑자기 붓고 아프면 그날 진료받고, 숨참·가슴 통증·객혈·실신이 겹치면 119에 연락한다.

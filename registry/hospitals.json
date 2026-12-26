@@ -1,0 +1,2106 @@
+{
+ "hospitals": [
+  {
+   "id": "asan",
+   "name": "서울아산병원",
+   "aliases": [
+    "아산병원",
+    "아산"
+   ],
+   "region": "서울",
+   "address": "서울특별시 송파구 올림픽로 43길 88 (05505)",
+   "phone": "1688-7575",
+   "url": "https://www.amc.seoul.kr/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "심장병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "뇌졸중센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "당뇨병센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "스포츠건강의학센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "폐고혈압·정맥혈전센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "갑상선암센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "선천성심장병센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "척추측만증센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "말초혈관질환센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "심장병예방·재활센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    },
+    {
+     "name": "심장영상센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do"
+    }
+   ],
+   "tests": [
+    {
+     "name": "기립경사검사",
+     "status": "verified",
+     "url": "https://www.amc.seoul.kr/asan/depts/heart/K/content.do?menuId=5034",
+     "note": "공식 안내: 침대를 70도로 세워 관찰, 물을 포함해 4시간 금식, 약 1시간"
+    }
+   ],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "초진과 의뢰서 안내 문구"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.amc.seoul.kr/",
+     "https://www.amc.seoul.kr/asan/departments/deptListTypeC.do",
+     "https://www.amc.seoul.kr/asan/depts/heart/K/content.do?menuId=5034"
+    ]
+   }
+  },
+  {
+   "id": "bucheon-sejong",
+   "name": "부천세종병원",
+   "aliases": [
+    "세종병원 부천"
+   ],
+   "region": "부천",
+   "address": "경기도 부천시 소사구 호현로 489번길 28 (14754)",
+   "phone": "1599-6677",
+   "url": "https://bucheon.sejongh.co.kr/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "뇌혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://bucheon.sejongh.co.kr/center/special"
+    },
+    {
+     "name": "심장혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://bucheon.sejongh.co.kr/center/special"
+    },
+    {
+     "name": "국가검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://bucheon.sejongh.co.kr/center/center"
+    },
+    {
+     "name": "종합검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://bucheon.sejongh.co.kr/center/center"
+    },
+    {
+     "name": "재활치료센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://bucheon.sejongh.co.kr/center/center"
+    }
+   ],
+   "tests": [],
+   "first_visit": null,
+   "referral": "의료급여 환자는 1차 의료기관이나 보건소가 발급한 진료의뢰서를 내야 한다.",
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://bucheon.sejongh.co.kr/",
+     "https://bucheon.sejongh.co.kr/user_content.php?cate1=22&cate2=28&html_mode=html&Depth=2",
+     "https://bucheon.sejongh.co.kr/center/special",
+     "https://bucheon.sejongh.co.kr/center/center"
+    ]
+   }
+  },
+  {
+   "id": "bucheon-st-mary",
+   "name": "가톨릭대학교 부천성모병원",
+   "aliases": [
+    "부천성모병원",
+    "부천성모"
+   ],
+   "region": "부천",
+   "address": "경기도 부천시 원미구 소사로327 (14647)",
+   "phone": null,
+   "url": "https://www.cmcbucheon.or.kr/page/main",
+   "branches": null,
+   "centers": [
+    {
+     "name": "갑상선협진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/C"
+    },
+    {
+     "name": "관절협진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/C"
+    },
+    {
+     "name": "뇌졸중센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/C"
+    },
+    {
+     "name": "당뇨병센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/C"
+    },
+    {
+     "name": "종합검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/C"
+    },
+    {
+     "name": "혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/C"
+    },
+    {
+     "name": "고혈압교실",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/B"
+    },
+    {
+     "name": "뇌졸중 특수치료 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/B"
+    },
+    {
+     "name": "조기 갑상선암 내시경수술 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcbucheon.or.kr/page/department/B"
+    }
+   ],
+   "tests": [],
+   "first_visit": "1층 접수창구에 신분증을 내고 접수",
+   "referral": "의료급여 환자는 1차 의료기관이나 보건소가 발급한 진료의뢰서를 내야 한다.",
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.cmcbucheon.or.kr/page/main",
+     "https://www.cmcbucheon.or.kr/hospitalguide.ambulatory_care.sp",
+     "https://www.cmcbucheon.or.kr/page/department/C",
+     "https://www.cmcbucheon.or.kr/page/department/B"
+    ]
+   }
+  },
+  {
+   "id": "chungang",
+   "name": "중앙대학교병원",
+   "aliases": [
+    "중앙대병원",
+    "중대병원"
+   ],
+   "region": "서울",
+   "address": "서울특별시 동작구 흑석로 102 (흑석동 224-1) (06973)",
+   "phone": "1800-1114",
+   "url": "https://ch.cauhs.or.kr/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "갑상선센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/centerAllIntro.do"
+    },
+    {
+     "name": "뇌혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/centerAllIntro.do"
+    },
+    {
+     "name": "심장혈관·부정맥센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/centerAllIntro.do"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/centerAllIntro.do"
+    },
+    {
+     "name": "건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/centerAllIntro.do"
+    },
+    {
+     "name": "일반검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/centerAllIntro.do"
+    },
+    {
+     "name": "당뇨센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/center2AllIntro.do"
+    },
+    {
+     "name": "인공신장센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://ch.cauhs.or.kr/home/medical/center2AllIntro.do"
+    }
+   ],
+   "tests": [],
+   "first_visit": null,
+   "referral": "진료의뢰서는 진료 소견이 적힌 진료과에만 유효하고, 다른 과를 원하면 새로 내야 한다. 예방접종·건강검진 등 비급여는 필요 없다.",
+   "booking": "https://ch.cauhs.or.kr/home/conts/106001002000000.do",
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://ch.cauhs.or.kr/",
+     "https://ch.cauhs.or.kr/home/conts/102004000000000.do",
+     "https://ch.cauhs.or.kr/home/conts/102001000000000.do",
+     "https://ch.cauhs.or.kr/home/medical/centerAllIntro.do",
+     "https://ch.cauhs.or.kr/home/medical/center2AllIntro.do"
+    ]
+   }
+  },
+  {
+   "id": "ewha-seoul",
+   "name": "이대서울병원",
+   "aliases": [
+    "이화여자대학교 서울병원",
+    "이화여대서울병원"
+   ],
+   "region": "서울",
+   "address": "서울특별시 강서구 공항대로 260 (07804)",
+   "phone": null,
+   "url": "https://seoul.eumc.ac.kr/",
+   "branches": "이대목동병원(미등록)",
+   "centers": [
+    {
+     "name": "이대뇌혈관병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "이대대동맥혈관병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "갑상선암센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "관절·척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "국가검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "뇌신경센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "뇌졸중센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "뇌졸중재활센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "대동맥혈관재활센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "말초혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "무릎스포츠의학센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "수면센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "심혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "웰니스 건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "인공관절센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "투석혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    },
+    {
+     "name": "혈관건강센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    }
+   ],
+   "tests": [],
+   "first_visit": "건강보험증과 요양급여의뢰서를 지참해 방문 예약, 또는 카카오 알림톡·챗봇 예약(초진 가능)",
+   "referral": "요양급여의뢰서를 받은 새 환자와 초진 환자는 진료협력센터에서도 예약할 수 있다.",
+   "booking": "https://seoul.eumc.ac.kr/guide/reservationInfo.do",
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://seoul.eumc.ac.kr/",
+     "https://seoul.eumc.ac.kr/guide/reservationInfo.do",
+     "https://seoul.eumc.ac.kr/medical/dept/centerList.do"
+    ]
+   }
+  },
+  {
+   "id": "gangnam-severance",
+   "name": "강남세브란스병원",
+   "aliases": [
+    "강남세브란스"
+   ],
+   "region": "서울",
+   "address": "서울특별시 강남구 언주로 211 (06273)",
+   "phone": null,
+   "url": "https://gs.severance.healthcare/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "심뇌혈관병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://gs.severance.healthcare/"
+    }
+   ],
+   "tests": [],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "의료진 전체 명단: 목록 주소가 robots.txt로 막혀 일부 개인 프로필만 확인",
+    "초진과 의뢰서 안내 문구"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://gs.severance.healthcare/"
+    ]
+   }
+  },
+  {
+   "id": "gil",
+   "name": "가천대 길병원",
+   "aliases": [
+    "길병원",
+    "가천대학교 길병원",
+    "가천길병원"
+   ],
+   "region": "인천",
+   "address": "인천광역시 남동구 남동대로 774번길 21(구월동) (21565)",
+   "phone": "1577-2299",
+   "url": "https://www.gilhospital.com/web/www/main",
+   "branches": null,
+   "centers": [
+    {
+     "name": "VIP건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "국민검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "갑상선암센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "통증센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "가천수면의학센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "뇌혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "당뇨내분비센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "심부전/폐고혈압 센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    },
+    {
+     "name": "심장혈관병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.gilhospital.com/web/www/-11"
+    }
+   ],
+   "tests": [],
+   "first_visit": "처음이면 진료의뢰서 또는 건강검진결과서와 신분증 지참",
+   "referral": "1·2차 의료기관의 진료의뢰서나 진료 소견이 적힌 건강검진결과서가 필요하다. 진료의뢰서는 발행일부터 7일 안에 내라고 안내한다.",
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.gilhospital.com/web/www/main",
+     "https://www.gilhospital.com/web/www/-25",
+     "https://www.gilhospital.com/web/www/-11"
+    ]
+   }
+  },
+  {
+   "id": "incheon-sejong",
+   "name": "인천세종병원",
+   "aliases": [
+    "세종병원 인천"
+   ],
+   "region": "인천",
+   "address": "인천광역시 계양구 계양문화로 20 (21080)",
+   "phone": "032-240-8000",
+   "url": "https://incheon.sejongh.co.kr/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "뇌혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/center/special"
+    },
+    {
+     "name": "심장혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/center/special"
+    },
+    {
+     "name": "척추관절센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/center/special"
+    },
+    {
+     "name": "국가검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/center/center"
+    },
+    {
+     "name": "뇌졸중센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/center/center"
+    },
+    {
+     "name": "유방갑상선센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/center/center"
+    },
+    {
+     "name": "종합검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/center/center"
+    }
+   ],
+   "tests": [
+    {
+     "name": "수면다원검사",
+     "status": "verified",
+     "url": "https://incheon.sejongh.co.kr/notice/809",
+     "note": "신경과 공지에서 설명"
+    }
+   ],
+   "first_visit": null,
+   "referral": "의료급여 환자는 1차 의료기관이나 보건소가 발급한 진료의뢰서를 내야 한다.",
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://incheon.sejongh.co.kr/",
+     "https://incheon.sejongh.co.kr/user_content.php?cate1=291&cate2=297&html_mode=html&Depth=2",
+     "https://incheon.sejongh.co.kr/center/special",
+     "https://incheon.sejongh.co.kr/center/center",
+     "https://incheon.sejongh.co.kr/notice/809"
+    ]
+   }
+  },
+  {
+   "id": "inha",
+   "name": "인하대병원",
+   "aliases": [
+    "인하대학교병원",
+    "인하대의대부속병원"
+   ],
+   "region": "인천",
+   "address": "인천광역시 제물포구 인항로 27 (22332)",
+   "phone": "1600-8114",
+   "url": "https://www.inha.com/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "인천권역 심뇌혈관질환센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "뇌신경센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "뇌혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "당뇨내분비센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "부정맥센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "심뇌재활센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "심혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "유방·갑상선외과센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    },
+    {
+     "name": "통증센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.inha.com/page/department/center/dept"
+    }
+   ],
+   "tests": [
+    {
+     "name": "기립경사 검사",
+     "status": "verified",
+     "url": "https://www.inha.com/site/iccvc/center/cardi/diseases",
+     "note": "심혈관센터 질환·검사 안내에 있는 검사"
+    },
+    {
+     "name": "24시간 심전도 검사",
+     "status": "verified",
+     "url": "https://www.inha.com/site/iccvc/center/cardi/diseases",
+     "note": "심혈관센터 질환·검사 안내에 있는 검사"
+    },
+    {
+     "name": "24시간 혈압측정 검사",
+     "status": "verified",
+     "url": "https://www.inha.com/site/iccvc/center/cardi/diseases",
+     "note": "심혈관센터 질환·검사 안내에 있는 검사"
+    },
+    {
+     "name": "운동부하 심전도 검사",
+     "status": "verified",
+     "url": "https://www.inha.com/site/iccvc/center/cardi/diseases",
+     "note": "심혈관센터 질환·검사 안내에 있는 검사"
+    },
+    {
+     "name": "일반 심초음파 검사",
+     "status": "verified",
+     "url": "https://www.inha.com/site/iccvc/center/cardi/diseases",
+     "note": "심혈관센터 질환·검사 안내에 있는 검사"
+    },
+    {
+     "name": "전기생리학 검사",
+     "status": "verified",
+     "url": "https://www.inha.com/site/iccvc/center/cardi/diseases",
+     "note": "심혈관센터 질환·검사 안내에 있는 검사"
+    }
+   ],
+   "first_visit": "외래창구에 건강보험증, 주민등록증, 요양급여의뢰서를 내고 접수",
+   "referral": "요양급여의뢰서가 없으면 당일 진료비를 전액 본인이 부담한다. 응급, 분만, 치과, 재활의학과, 가정의학과, 혈우병은 없어도 된다.",
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.inha.com/",
+     "https://www.inha.com/page/guide/outpatient",
+     "https://www.inha.com/page/department/center/dept",
+     "https://www.inha.com/site/iccvc/center/cardi/diseases"
+    ]
+   }
+  },
+  {
+   "id": "khuh",
+   "name": "경희대학교병원",
+   "aliases": [
+    "경희대병원",
+    "경희의료원"
+   ],
+   "region": "서울",
+   "address": null,
+   "phone": "02-958-8114",
+   "url": "https://www.khuh.or.kr/",
+   "branches": "강동경희대학교병원(미등록)",
+   "centers": [],
+   "tests": [],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "사이트가 응답하지 않아 직접 열지 못함",
+    "주소, 초진·의뢰서 안내, 센터와 검사"
+   ],
+   "verification": {
+    "status": "needs_check",
+    "method": "search_snippet",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.khuh.or.kr/",
+     "https://www.khuh.or.kr/03/02.php"
+    ]
+   }
+  },
+  {
+   "id": "korea-anam",
+   "name": "고려대학교 안암병원",
+   "aliases": [
+    "고대안암병원",
+    "고대안암",
+    "안암병원",
+    "고려대안암병원"
+   ],
+   "region": "서울",
+   "address": "서울시 성북구 고려대로 73(안암동5가) (02841)",
+   "phone": "1577-0083",
+   "url": "https://anam.kumc.or.kr/kr/index.do",
+   "branches": null,
+   "centers": [
+    {
+     "name": "갑상선센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "뇌신경센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "당뇨센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "당뇨족부센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "부정맥센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "수면센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "스포츠의학센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "심혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "척추내시경센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "통증센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/center.do"
+    },
+    {
+     "name": "갑상선 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "경추통증클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "고혈압클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "근골격계통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "금연클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "노인성 척추질환 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "뇌졸중(중풍) 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "뇌질환 재활클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "뇌혈관 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "당뇨병클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "두통 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "로봇갑상선수술",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "류마티스관절염",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "복막투석클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "부정맥클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "비뇨의학과 건강검진 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "선천성 심장병 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "손목 통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "수면 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "수면장애 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "수면장애클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "실신 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "심부전 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "심장판막 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "어깨 팔꿈치 통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "어지럼증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "요추통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "유전성 심장질환 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "인공고관절클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "인공무릎관절클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "인지언어재활클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "중풍재활클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "척추디스크클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "척추외과 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "척추측만증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "척추통증 크리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "최소침습 척추클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "통증클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "투석관 동정맥루 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "폐경 골다공증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "하지정맥류 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    },
+    {
+     "name": "혈관접속장치클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department.do"
+    }
+   ],
+   "tests": [
+    {
+     "name": "자율신경기능검사(ANS test, QSART, Tilt-table test)",
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department/view.do?deptCd=AANU",
+     "note": "신경과 소개에 적힌 검사"
+    },
+    {
+     "name": "신경전도검사(NCS)",
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department/view.do?deptCd=AANU",
+     "note": "신경과 소개에 적힌 검사"
+    },
+    {
+     "name": "근전도(EMG)",
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department/view.do?deptCd=AANU",
+     "note": "신경과 소개에 적힌 검사"
+    },
+    {
+     "name": "뇌파(EEG)",
+     "status": "verified",
+     "url": "https://anam.kumc.or.kr/kr/doctor-department/department/view.do?deptCd=AANU",
+     "note": "신경과 소개에 적힌 검사"
+    }
+   ],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "초진과 의뢰서 안내 문구"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://anam.kumc.or.kr/kr/index.do",
+     "https://anam.kumc.or.kr/kr/doctor-department/center.do",
+     "https://anam.kumc.or.kr/kr/doctor-department/department.do",
+     "https://anam.kumc.or.kr/kr/doctor-department/department/view.do?deptCd=AANU"
+    ]
+   }
+  },
+  {
+   "id": "samsung",
+   "name": "삼성서울병원",
+   "aliases": [
+    "삼성병원",
+    "서울삼성병원"
+   ],
+   "region": "서울",
+   "address": "서울특별시 강남구 일원로 81 (06351)",
+   "phone": "1599-3114",
+   "url": "https://www.samsunghospital.com/home/main/index.do",
+   "branches": null,
+   "centers": [
+    {
+     "name": "부정맥센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.samsunghospital.com/m/smc/reservation/search.do?DP_TYPE=O"
+    },
+    {
+     "name": "뇌졸중센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.samsunghospital.com/m/smc/reservation/search.do?DP_TYPE=O"
+    },
+    {
+     "name": "뇌신경센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.samsunghospital.com/m/smc/reservation/search.do?DP_TYPE=O"
+    },
+    {
+     "name": "스포츠의학센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.samsunghospital.com/m/smc/reservation/search.do?DP_TYPE=O"
+    }
+   ],
+   "tests": [
+    {
+     "name": "기립경사검사",
+     "status": "needs_check",
+     "url": "http://www.samsunghospital.com/home/hbv/disease/check/view.do?VIEW=guide04",
+     "note": "검색 결과로만 확인. 페이지가 http 주소로만 열려 직접 읽지 못함"
+    }
+   ],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "초진과 의뢰서 안내 문구"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.samsunghospital.com/home/main/index.do",
+     "https://www.samsunghospital.com/m/smc/reservation/search.do?DP_TYPE=O",
+     "http://www.samsunghospital.com/home/hbv/disease/check/view.do?VIEW=guide04"
+    ]
+   }
+  },
+  {
+   "id": "schmc-bucheon",
+   "name": "순천향대학교 부천병원",
+   "aliases": [
+    "순천향대 부천병원",
+    "순천향부천",
+    "순천향병원 부천"
+   ],
+   "region": "부천",
+   "address": "경기도 부천시 원미구 조마루로 170 (14584)",
+   "phone": null,
+   "url": "https://www.schmc.ac.kr/bucheon/index.do",
+   "branches": null,
+   "centers": [
+    {
+     "name": "건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "뇌신경센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "신장센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "어지럼증센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "관절센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "수면의학센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "심장혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "일반검진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "심뇌혈관질환센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "갑상선 고주파 절제술 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "갑상선 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "골다공증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "관절경 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "근골격계 통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "내분비외과(췌장,부신,갑상선) 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "뇌졸중 재활클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "당뇨병 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "부정맥 및 심방세동 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "수면장애 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "심장병 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "어지럼증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "인공관절 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "정맥류 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "정형외과 척추 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "족부-족관절-당뇨발 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "척수손상재활 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "척수손상재활클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "척추 측만증 및 골반교정 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "척추질환 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "코골이 및 수면무호흡클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "코골이 장치 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "통증클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    },
+    {
+     "name": "혈관외과 동정맥루 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    }
+   ],
+   "tests": [],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "초진과 의뢰서 안내 문구"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.schmc.ac.kr/bucheon/index.do",
+     "https://www.schmc.ac.kr/bucheon/doctr/list.do?key=2947"
+    ]
+   }
+  },
+  {
+   "id": "seoul-st-mary",
+   "name": "서울성모병원",
+   "aliases": [
+    "성모병원",
+    "가톨릭대학교 서울성모병원"
+   ],
+   "region": "서울",
+   "address": "서울시 서초구 반포대로 222 (06591)",
+   "phone": null,
+   "url": "https://www.cmcseoul.or.kr/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "뇌졸중센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/C"
+    },
+    {
+     "name": "심뇌혈관병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/C"
+    },
+    {
+     "name": "이명·난청·어지럼센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/C"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/C"
+    },
+    {
+     "name": "평생건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/C"
+    },
+    {
+     "name": "혈액투석 혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/C"
+    },
+    {
+     "name": "갑상선 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "고관절클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "골다공증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "골반 재활 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "관절 및 스포츠의학 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "관절 초음파 클리닉(관절 정밀진단 클리닉)",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "관절염 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "근골격계통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "금연 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "노인 질환 재활 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "뇌신경질환 재활 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "뇌졸중 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "당뇨병 신장병증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "당뇨병성 혈관 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "당뇨합병증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "두경부암(갑상선) 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "두통 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "만성피로 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "선천성 심장병 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "스포츠재활 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "신경병증성통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "실신 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "심장질환 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "암 환자 재활 클리닉 (림프부종)",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "암성통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "어깨통증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "어지럼 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "여성골다공증 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "요통 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "임산부 당뇨병 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "임신당뇨 및 임신비만 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "지체절단 재활 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "척수손상 및 척수질환 재활 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "척추 변형 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "척추 인공관절 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "척추외과 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "코골이 및 수면무호흡 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    },
+    {
+     "name": "폐동맥 고혈압 클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.cmcseoul.or.kr/page/department/B"
+    }
+   ],
+   "tests": [],
+   "first_visit": "1층 초진창구에서 접수",
+   "referral": "1·2차 진료기관에서 발급한 요양급여의뢰서 또는 이상 소견이 적힌 건강진단결과표가 필요하다. 진료 당일까지 내야 급여가 적용된다. 가정의학과, 치과, 재활의학과는 의뢰서가 없어도 된다(의료급여는 예외).",
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.cmcseoul.or.kr/",
+     "https://www.cmcseoul.or.kr/hospitalguide.ambulatory_care.sp",
+     "https://www.cmcseoul.or.kr/page/department/C",
+     "https://www.cmcseoul.or.kr/page/department/B"
+    ]
+   }
+  },
+  {
+   "id": "severance",
+   "name": "세브란스병원",
+   "aliases": [
+    "신촌세브란스",
+    "신촌세브란스병원",
+    "연세대학교 세브란스병원",
+    "세브란스 심장혈관병원"
+   ],
+   "region": "서울",
+   "address": "서울특별시 서대문구 연세로 50-1 (03722)",
+   "phone": "1599-1004",
+   "url": "https://sev.severance.healthcare/",
+   "branches": "강남세브란스병원(별도 등록), 심장혈관병원·재활병원 등은 같은 신촌 의료원 안의 전문병원",
+   "centers": [
+    {
+     "name": "부정맥센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://sev-heart.severance.healthcare/sev-heart/"
+    },
+    {
+     "name": "혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://sev-heart.severance.healthcare/sev-heart/"
+    },
+    {
+     "name": "심장혈관병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://sev.severance.healthcare/"
+    },
+    {
+     "name": "재활병원",
+     "focus": [],
+     "status": "verified",
+     "url": "https://sev.severance.healthcare/"
+    }
+   ],
+   "tests": [
+    {
+     "name": "기립경검사",
+     "status": "needs_check",
+     "url": "https://sev-heart.severance.healthcare/sev-heart/patient-carer/guide/facility/floormap.do",
+     "note": "검색 결과로만 확인(심장혈관병원 2층 기립경검사실). 페이지 응답 없음"
+    }
+   ],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "의료진 전체 명단: 목록 주소가 robots.txt로 막혀 일부 개인 프로필만 확인",
+    "초진과 의뢰서 안내 문구"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://sev.severance.healthcare/",
+     "https://sev-heart.severance.healthcare/sev-heart/department/department-center-clinic-all/arrhythmia-center.do",
+     "https://sev-heart.severance.healthcare/sev-heart/",
+     "https://sev-heart.severance.healthcare/sev-heart/patient-carer/guide/facility/floormap.do"
+    ]
+   }
+  },
+  {
+   "id": "snubh",
+   "name": "분당서울대학교병원",
+   "aliases": [
+    "분당서울대병원",
+    "분당서울대"
+   ],
+   "region": "경기",
+   "address": "경기도 성남시 분당구 구미로173번길 82 (13620)",
+   "phone": "1588-3369",
+   "url": "https://www.snubh.org/",
+   "branches": null,
+   "centers": [
+    {
+     "name": "뇌신경센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "건강증진센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "권역심뇌혈관질환센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "심장혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "관절센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "척추센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "어지럼증센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "통증센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "갑상선암센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "뇌신경재활센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "뇌전증·수면센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "뇌혈관센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "뇌혈관시술센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "수면센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "청각재활센터",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "당뇨족창상클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "대동맥류혈관클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    },
+    {
+     "name": "어깨관절클리닉",
+     "focus": [],
+     "status": "verified",
+     "url": "https://www.snubh.org/medical/drMedicalTeam2.do"
+    }
+   ],
+   "tests": [],
+   "first_visit": "처음 이용하는 사람을 위한 첫 방문 예약상담이 있다",
+   "referral": "요양급여의뢰서(진료의뢰서)를 내지 않으면 진료는 되지만 진료비 전액을 본인이 부담한다. 가정의학과, 치과, 재활의학과(등록장애인 또는 작업치료·운동치료 등)는 없어도 보험이 적용된다.",
+   "booking": "https://www.snubh.org/reserve/firstReserve.do",
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계"
+   ],
+   "verification": {
+    "status": "verified",
+    "method": "official_page_opened",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.snubh.org/",
+     "https://www.snubh.org/medical/out/clinic01.do",
+     "https://www.snubh.org/medical/drMedicalTeam2.do"
+    ]
+   }
+  },
+  {
+   "id": "snuh",
+   "name": "서울대학교병원",
+   "aliases": [
+    "서울대병원"
+   ],
+   "region": "서울",
+   "address": null,
+   "phone": null,
+   "url": "https://www.snuh.org/",
+   "branches": "분당서울대학교병원(별도 등록)",
+   "centers": [],
+   "tests": [],
+   "first_visit": null,
+   "referral": null,
+   "booking": null,
+   "uncertain": [
+    "의료장비 모델",
+    "협진 체계",
+    "병원 사이트가 이 환경의 연결을 끊어 직접 열지 못함",
+    "주소, 초진·의뢰서 안내, 센터와 검사"
+   ],
+   "verification": {
+    "status": "needs_check",
+    "method": "search_snippet",
+    "checked_on": "2026-12-26",
+    "evidence_urls": [
+     "https://www.snuh.org/",
+     "https://www.snuh.org/reservation/meddept/IMC/mainIntro.do"
+    ]
+   }
+  }
+ ]
+}

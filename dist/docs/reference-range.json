@@ -1,0 +1,187 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Crit Rev Clin Lab Sci",
+    "title": "Distinguishing reference intervals and clinical decision limits - A review by the IFCC Committee on Reference Intervals and Decision Limits.",
+    "year": "2018"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "30047297",
+   "quote": "RIs describe the typical distribution of results seen in a healthy reference population while CDLs are associated with a significantly higher risk of adverse clinical outcomes or are diagnostic for the presence of a specific disease",
+   "section": "정상 범위의 뜻",
+   "status": "verified",
+   "text": "정상 범위는 건강한 사람들의 값이 퍼져 있는 구간이고, 진단 기준값은 질병이나 위험과 연결된 값이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Crit Rev Clin Lab Sci",
+    "title": "Distinguishing reference intervals and clinical decision limits - A review by the IFCC Committee on Reference Intervals and Decision Limits.",
+    "year": "2018"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "30047297",
+   "quote": "laboratory results that fall outside a RI do not necessarily indicate a disease",
+   "section": "정상 범위의 뜻",
+   "status": "verified",
+   "text": "범위를 벗어났다고 반드시 병은 아니다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Lancet Haematol",
+    "title": "The origin of ferritin reference intervals: a systematic review.",
+    "year": "2024"
+   },
+   "id": "c3",
+   "level": "systematic_review",
+   "pmid": "38937026",
+   "quote": "A serum ferritin concentration of less than 30 μg/L has a high specificity and sensitivity for diagnosing iron deficiency in adults, but the laboratory reported lower limit of normal (LLN) is typically lower",
+   "section": "정상인데도 부족할 수 있다",
+   "status": "verified",
+   "text": "페리틴의 '정상 하한'은 흔히 30 μg/L보다 낮게 적혀 있어 철 결핍을 놓칠 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Crit Rev Clin Lab Sci",
+    "title": "Managing biological variation data: modern approaches for study design and clinical application.",
+    "year": "2021"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "34130605",
+   "quote": "(i) pre-analytical variation, occurring at sample collection and processing steps; (ii) analytical variation of the test method for which measurements are taken, and; (iii) biological variation (BV)",
+   "section": "값이 달라지는 세 가지 이유",
+   "status": "verified",
+   "text": "채혈 과정, 검사법의 오차, 몸 안의 자연스러운 변화가 합쳐진 것이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Clin Chem Lab Med",
+    "title": "Biological variation: recent development and future challenges.",
+    "year": "2023"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "36537071",
+   "quote": "to calculate reference change values, to define the index of individuality and to establish personalized reference intervals",
+   "section": "값이 달라지는 세 가지 이유",
+   "status": "verified",
+   "text": "그래서 두 값의 차이가 실제 변화인지 보려면 기준 변화값을 계산한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "병원끼리 비교할 때",
+   "status": "unverified",
+   "text": "단위, 검사법, 검체, 공복 여부, 시각, 참고범위가 같은지 먼저 확인한다. 이 도구는 같은 조건이 아니면 '비교에 주의'로 표시한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "검사의학",
+ "hpo": [],
+ "id": "reference-range",
+ "kind": "concept",
+ "links": [],
+ "related": [
+  "hba1c-test",
+  "iron-deficiency",
+  "diagnostic-accuracy"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "값이 달라지는 세 가지 이유": [
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "34130605",
+    "status": "verified",
+    "text": "채혈 과정, 검사법의 오차, 몸 안의 자연스러운 변화가 합쳐진 것이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "36537071",
+    "status": "verified",
+    "text": "그래서 두 값의 차이가 실제 변화인지 보려면 기준 변화값을 계산한다.",
+    "where": "abstract"
+   }
+  ],
+  "병원끼리 비교할 때": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "단위, 검사법, 검체, 공복 여부, 시각, 참고범위가 같은지 먼저 확인한다. 이 도구는 같은 조건이 아니면 '비교에 주의'로 표시한다."
+   }
+  ],
+  "정상 범위의 뜻": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "30047297",
+    "status": "verified",
+    "text": "정상 범위는 건강한 사람들의 값이 퍼져 있는 구간이고, 진단 기준값은 질병이나 위험과 연결된 값이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "30047297",
+    "status": "verified",
+    "text": "범위를 벗어났다고 반드시 병은 아니다.",
+    "where": "abstract"
+   }
+  ],
+  "정상인데도 부족할 수 있다": [
+   {
+    "id": "c3",
+    "level": "systematic_review",
+    "pmid": "38937026",
+    "status": "verified",
+    "text": "페리틴의 '정상 하한'은 흔히 30 μg/L보다 낮게 적혀 있어 철 결핍을 놓칠 수 있다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "진단검사의학과"
+  },
+  {
+   "dept": "가정의학과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "정상 범위",
+  "참고치",
+  "참고범위",
+  "정상 수치",
+  "생물학적 변이",
+  "reference interval"
+ ],
+ "test_keys": [],
+ "title": "정상 범위와 검사값의 흔들림",
+ "title_en": "Reference intervals and variation",
+ "version": "1"
+}

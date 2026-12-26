@@ -1,0 +1,285 @@
+{
+ "note": "일반 의학 주제만 둔다. 개인의 증상 조합으로 검색식을 만들지 않는다. humans[mh] 때문에 아직 MeSH가 붙지 않은 최신 논문은 늦게 잡힐 수 있다.",
+ "topics": [
+  {
+   "id": "research-orthostatic",
+   "name": "기립불내증·자율신경: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "((\"Postural Orthostatic Tachycardia Syndrome\"[mh] OR \"Hypotension, Orthostatic\"[mh] OR \"orthostatic intolerance\"[tiab])) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-orthostatic",
+   "name": "기립불내증·자율신경: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "((\"Postural Orthostatic Tachycardia Syndrome\"[mh] OR \"Hypotension, Orthostatic\"[mh] OR \"orthostatic intolerance\"[tiab])) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-syncope",
+   "name": "실신: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Syncope\"[mh]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-syncope",
+   "name": "실신: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Syncope\"[mh]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-atrial-fibrillation",
+   "name": "심방세동과 부정맥: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Atrial Fibrillation\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-atrial-fibrillation",
+   "name": "심방세동과 부정맥: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Atrial Fibrillation\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-hypertension",
+   "name": "고혈압: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Hypertension\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-hypertension",
+   "name": "고혈압: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Hypertension\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-heart-failure",
+   "name": "심부전: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Heart Failure\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-heart-failure",
+   "name": "심부전: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Heart Failure\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-dyslipidemia",
+   "name": "이상지질혈증: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Dyslipidemias\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-dyslipidemia",
+   "name": "이상지질혈증: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Dyslipidemias\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-venous-disease",
+   "name": "만성 정맥질환: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "((\"Venous Insufficiency\"[mh] OR \"Varicose Veins\"[majr])) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-venous-disease",
+   "name": "만성 정맥질환: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "((\"Venous Insufficiency\"[mh] OR \"Varicose Veins\"[majr])) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-venous-thromboembolism",
+   "name": "정맥혈전색전증: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Venous Thromboembolism\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-venous-thromboembolism",
+   "name": "정맥혈전색전증: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Venous Thromboembolism\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-migraine",
+   "name": "편두통과 두통: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Migraine Disorders\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-migraine",
+   "name": "편두통과 두통: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Migraine Disorders\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-restless-legs",
+   "name": "하지불안증후군: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Restless Legs Syndrome\"[mh]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-restless-legs",
+   "name": "하지불안증후군: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Restless Legs Syndrome\"[mh]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-sleep-apnea",
+   "name": "수면무호흡: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Sleep Apnea, Obstructive\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-sleep-apnea",
+   "name": "수면무호흡: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Sleep Apnea, Obstructive\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-insomnia",
+   "name": "불면: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Sleep Initiation and Maintenance Disorders\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-insomnia",
+   "name": "불면: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Sleep Initiation and Maintenance Disorders\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-low-back-pain",
+   "name": "요통과 척추: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Low Back Pain\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-low-back-pain",
+   "name": "요통과 척추: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Low Back Pain\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-osteoarthritis",
+   "name": "골관절염: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Osteoarthritis\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-osteoarthritis",
+   "name": "골관절염: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Osteoarthritis\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-diabetes",
+   "name": "제2형 당뇨병: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Diabetes Mellitus, Type 2\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-diabetes",
+   "name": "제2형 당뇨병: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Diabetes Mellitus, Type 2\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-thyroid",
+   "name": "갑상선 기능 이상: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "((\"Hypothyroidism\"[majr] OR \"Hyperthyroidism\"[majr])) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-thyroid",
+   "name": "갑상선 기능 이상: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "((\"Hypothyroidism\"[majr] OR \"Hyperthyroidism\"[majr])) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-osteoporosis",
+   "name": "골다공증: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Osteoporosis\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-osteoporosis",
+   "name": "골다공증: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Osteoporosis\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-chronic-kidney-disease",
+   "name": "만성콩팥병: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Renal Insufficiency, Chronic\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-chronic-kidney-disease",
+   "name": "만성콩팥병: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Renal Insufficiency, Chronic\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-iron-deficiency",
+   "name": "철 결핍: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Anemia, Iron-Deficiency\"[mh] OR \"Iron Deficiencies\"[mh]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-iron-deficiency",
+   "name": "철 결핍: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Anemia, Iron-Deficiency\"[mh] OR \"Iron Deficiencies\"[mh]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  },
+  {
+   "id": "research-screening",
+   "name": "건강검진: 새 연구",
+   "kind": "research",
+   "every_days": 7,
+   "query": "(\"Mass Screening\"[majr]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh]"
+  },
+  {
+   "id": "guideline-screening",
+   "name": "건강검진: 진료지침",
+   "kind": "guideline",
+   "every_days": 28,
+   "query": "(\"Mass Screening\"[majr]) AND (practice guideline[pt] OR guideline[pt] OR consensus statement[pt] OR \"consensus statement\"[ti] OR guideline*[ti])"
+  }
+ ]
+}

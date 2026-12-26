@@ -1,0 +1,53 @@
+id: hypothyroidism
+title: 갑상선기능저하증
+title_en: Hypothyroidism
+kind: disease
+domain: 내분비대사
+terms: [갑상선 기능 저하, 갑상선저하증, 하시모토, 무증상 갑상선기능저하증, TSH 상승, hypothyroidism]
+symptoms: [피로, 체중 증가, 추위를 탐, 변비, 집중 어려움]
+test_keys: [tsh, free_t4]
+specialties:
+  - {dept: 내분비내과, focus: 갑상선}
+version: 1
+last_checked: 2026-12-26
+related: [hyperthyroidism, thyroid-nodule, dyslipidemia]
+sections:
+  정의와 진단:
+    - t: "갑상선자극호르몬(TSH)이 높고 유리 T4가 낮으면 현성 일차성 갑상선기능저하증으로 본다."
+      p: "40900603"
+      q: "a high thyrotropin (TSH) level and a low free thyroxine (T4) level indicate overt primary hypothyroidism"
+      l: review
+    - t: "TSH만 높고 유리 T4가 정상이면 무증상(불현성) 갑상선기능저하증이라고 하며 성인의 최대 10%에서 보인다."
+      p: "31287527"
+      q: "with normal levels of free thyroxine (FT4) affects up to 10% of the adult population"
+      l: review
+  주요 증상:
+    - t: "피로, 체중 증가, 기억력·집중력 저하, 생리 불순처럼 특징이 뚜렷하지 않은 증상이 흔하다."
+      p: "40900603"
+      q: "Patients with hypothyroidism may have nonspecific symptoms due to metabolic slowing, including fatigue (68%-83%), weight gain (24%-59%)"
+      l: review
+  검사와 한계:
+    - t: "나이가 들면 갑상선 질환이 없어도 TSH가 올라 젊은 사람 기준의 상한을 넘을 수 있다."
+      p: "31287527"
+      q: "serum thyrotropin levels rise as people without thyroid disease age"
+      l: review
+    - t: "비오틴을 많이 먹으면 비오틴을 쓰는 면역검사에서 결과가 실제보다 높거나 낮게 나올 수 있다."
+      p: "37998726"
+      q: "vulnerable to interference with high levels of supplemental biotin that may cause elevated or suppressed test results"
+      l: review
+    - "TSH는 급성 질환, 임신, 일부 약의 영향을 받으므로 한 번의 가벼운 이상은 시간을 두고 다시 확인하는 경우가 많다."
+  치료 원칙:
+    - t: "현성 저하증의 첫 치료는 레보티록신이며, 시작하거나 용량을 바꾼 뒤 6~8주에 TSH를 다시 확인한다."
+      p: "40900603"
+      q: "Thyrotropin monitoring should be performed 6 to 8 weeks after initiating levothyroxine treatment, or when changing the dose"
+      l: review
+    - t: "무증상 저하증은 대부분 치료 없이 지켜볼 수 있다."
+      p: "31287527"
+      q: "Subclinical hypothyroidism is common and most individuals can be observed without treatment"
+      l: review
+    - t: "칼슘, 철분, 일부 제산제 성분은 레보티록신 흡수를 줄이므로 복용 간격을 약사나 의사와 정한다."
+      p: "28153426"
+      q: "A decrease in the absorption of LT4 is established and clinically significant when administered concomitantly with"
+      l: review
+  응급 위험 신호:
+    - "의식이 흐려지고 체온이 떨어지며 숨이 느려지면 119에 연락한다."

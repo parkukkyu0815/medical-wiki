@@ -1,0 +1,168 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Lancet",
+    "title": "Migraine.",
+    "year": "2026"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "42843399",
+   "quote": "Migraine is a chronic neurovascular disorder characterised by recurrent attacks of moderate-to-severe head pain, accompanied by transient but disabling symptoms such as aura, nausea, vomiting, phonophobia, and photophobia",
+   "section": "정의와 증상",
+   "status": "verified",
+   "text": "중등도 이상의 두통 발작이 되풀이되고 조짐, 메스꺼움, 구토, 소리·빛 과민이 함께 올 수 있는 만성 신경혈관 질환이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Nat Rev Neurol",
+    "title": "Diagnosis and management of migraine in ten steps.",
+    "year": "2021"
+   },
+   "id": "c2",
+   "level": "consensus",
+   "pmid": "34145431",
+   "quote": "Despite its widespread prevalence, migraine remains under-diagnosed and under-treated",
+   "section": "정의와 증상",
+   "status": "verified",
+   "text": "흔하지만 진단과 치료가 부족한 병이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Handb Clin Neurol",
+    "title": "Migraine without aura.",
+    "year": "2023"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "38043959",
+   "quote": "Migraine without aura is the commonest form of migraine in both children and adults",
+   "section": "정의와 증상",
+   "status": "verified",
+   "text": "조짐이 없는 편두통이 어른과 아이 모두에서 가장 흔하다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "진단은 병력으로 한다. 뇌 MRI는 다른 원인을 배제하려고 찍으며, 정상이어도 편두통일 수 있다."
+  },
+  {
+   "id": "c5",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "두통 일기에 날짜, 지속 시간, 동반 증상, 먹은 진통제 횟수를 적으면 도움이 된다."
+  },
+  {
+   "id": "c6",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "급성기 약과 예방약을 나눠 생각한다. 진통제를 한 달에 10~15일 넘게 먹으면 약물과용두통이 생길 수 있으므로 의료진과 상의한다."
+  },
+  {
+   "id": "c7",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "벼락처럼 갑자기 최고조에 이른 두통, 한쪽 마비나 말 어눌함, 열과 목 뻣뻣함, 50세 이후 처음 생긴 두통은 바로 진료받는다. 마비나 말 어눌함이 있으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "신경",
+ "hpo": [],
+ "id": "migraine",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "dizziness",
+  "transient-ischemic-attack"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "진단은 병력으로 한다. 뇌 MRI는 다른 원인을 배제하려고 찍으며, 정상이어도 편두통일 수 있다."
+   },
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "두통 일기에 날짜, 지속 시간, 동반 증상, 먹은 진통제 횟수를 적으면 도움이 된다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "벼락처럼 갑자기 최고조에 이른 두통, 한쪽 마비나 말 어눌함, 열과 목 뻣뻣함, 50세 이후 처음 생긴 두통은 바로 진료받는다. 마비나 말 어눌함이 있으면 119에 연락한다."
+   }
+  ],
+  "정의와 증상": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "42843399",
+    "status": "verified",
+    "text": "중등도 이상의 두통 발작이 되풀이되고 조짐, 메스꺼움, 구토, 소리·빛 과민이 함께 올 수 있는 만성 신경혈관 질환이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "consensus",
+    "pmid": "34145431",
+    "status": "verified",
+    "text": "흔하지만 진단과 치료가 부족한 병이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "38043959",
+    "status": "verified",
+    "text": "조짐이 없는 편두통이 어른과 아이 모두에서 가장 흔하다.",
+    "where": "abstract"
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "급성기 약과 예방약을 나눠 생각한다. 진통제를 한 달에 10~15일 넘게 먹으면 약물과용두통이 생길 수 있으므로 의료진과 상의한다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "신경과",
+   "focus": "두통"
+  }
+ ],
+ "symptoms": [
+  "두통",
+  "편두통 양상"
+ ],
+ "terms": [
+  "편두통 조짐",
+  "조짐 편두통",
+  "전정편두통",
+  "migraine"
+ ],
+ "test_keys": [],
+ "title": "편두통",
+ "title_en": "Migraine",
+ "version": "1"
+}

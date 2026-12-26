@@ -1,0 +1,178 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Rev Cardiovasc Med",
+    "title": "Inappropriate sinus tachycardia: a review.",
+    "year": "2021"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "34957774",
+   "quote": "Inappropriate sinus tachycardia (IST) has been defined as a resting heart rate of >100 beats per minute and an average 24-hour heart rate >90 bpm with distressing symptoms resulting from the persistent tachycardia",
+   "section": "정의",
+   "status": "verified",
+   "text": "쉴 때 심박수가 100회/분을 넘고 24시간 평균이 90회/분을 넘으면서 괴로운 증상이 있는 상태로 정의해 왔다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Europace",
+    "title": "Inappropriate sinus tachycardia.",
+    "year": "2019"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "29931244",
+   "quote": "some individuals experience sinus tachycardia or persistent fast sinus rates with no symptoms",
+   "section": "정의",
+   "status": "verified",
+   "text": "심박수가 빨라도 증상이 전혀 없는 사람도 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Europace",
+    "title": "Inappropriate sinus tachycardia.",
+    "year": "2019"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "29931244",
+   "quote": "A thorough evaluation of secondary causes of tachycardia is required in the work-up of all cases and if found, must be treated before a diagnosis of IST can be made",
+   "section": "먼저 확인할 것",
+   "status": "verified",
+   "text": "빈맥의 다른 원인을 모두 살피고, 있으면 치료한 뒤에야 이 진단을 말할 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "먼저 확인할 것",
+   "status": "unverified",
+   "text": "빈혈, 갑상선기능항진, 탈수, 감염, 카페인, 약물, 불안, 체력 저하가 흔히 살피는 원인이다."
+  },
+  {
+   "id": "c5",
+   "section": "체위기립빈맥증후군과의 차이",
+   "status": "unverified",
+   "text": "누웠을 때도 빠르면 이 병 쪽을, 일어설 때만 크게 빨라지면 체위기립빈맥증후군 쪽을 먼저 생각하지만 겹칠 수 있다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Rev Cardiovasc Med",
+    "title": "Inappropriate sinus tachycardia: a review.",
+    "year": "2021"
+   },
+   "id": "c6",
+   "level": "review",
+   "pmid": "34957774",
+   "quote": "Various treatment options for patients with IST are ivabradine, beta-adrenergic blockers, calcium channel blockers, psychiatric evaluation, and exercise training",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "이바브라딘, 베타차단제, 칼슘통로차단제, 운동 훈련이 쓰인다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [],
+ "id": "inappropriate-sinus-tachycardia",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "postural-tachycardia-syndrome",
+  "hyperthyroidism",
+  "iron-deficiency"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "먼저 확인할 것": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "29931244",
+    "status": "verified",
+    "text": "빈맥의 다른 원인을 모두 살피고, 있으면 치료한 뒤에야 이 진단을 말할 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "빈혈, 갑상선기능항진, 탈수, 감염, 카페인, 약물, 불안, 체력 저하가 흔히 살피는 원인이다."
+   }
+  ],
+  "정의": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "34957774",
+    "status": "verified",
+    "text": "쉴 때 심박수가 100회/분을 넘고 24시간 평균이 90회/분을 넘으면서 괴로운 증상이 있는 상태로 정의해 왔다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "29931244",
+    "status": "verified",
+    "text": "심박수가 빨라도 증상이 전혀 없는 사람도 있다.",
+    "where": "abstract"
+   }
+  ],
+  "체위기립빈맥증후군과의 차이": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "누웠을 때도 빠르면 이 병 쪽을, 일어설 때만 크게 빨라지면 체위기립빈맥증후군 쪽을 먼저 생각하지만 겹칠 수 있다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c6",
+    "level": "review",
+    "pmid": "34957774",
+    "status": "verified",
+    "text": "이바브라딘, 베타차단제, 칼슘통로차단제, 운동 훈련이 쓰인다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "부정맥"
+  }
+ ],
+ "symptoms": [
+  "두근거림",
+  "피로",
+  "운동 못 견딤"
+ ],
+ "terms": [
+  "동성빈맥",
+  "부적절한 동성빈맥",
+  "안정 시 빈맥",
+  "IST",
+  "inappropriate sinus tachycardia"
+ ],
+ "test_keys": [
+  "heart_rate",
+  "tsh",
+  "hemoglobin"
+ ],
+ "title": "부적절 동성빈맥",
+ "title_en": "Inappropriate sinus tachycardia",
+ "version": "1"
+}

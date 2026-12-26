@@ -1,0 +1,31 @@
+id: vitamin-b12-deficiency
+title: 비타민 B12 결핍
+title_en: Vitamin B12 deficiency
+kind: disease
+domain: 혈액
+terms: [비타민B12 부족, 코발라민 결핍, vitamin B12 deficiency]
+symptoms: [저림·감각 저하, 피로, 집중 어려움]
+test_keys: [hemoglobin]
+specialties:
+  - {dept: 혈액내과}
+  - {dept: 신경과, focus: 말초신경}
+version: 1
+last_checked: 2026-12-26
+related: [iron-deficiency, nerve-conduction-emg]
+sections:
+  증상:
+    - t: "피로, 멍함, 우울, 말초신경병증, 비틀거림이 나타날 수 있다."
+      p: "40961307"
+      q: "may include fatigue, brain fog, depression, peripheral neuropathy, and ataxia"
+      l: review
+  원인:
+    - t: "흡수 장애, 적은 섭취, 메트포르민이나 위산억제제 복용, 고령이 위험 요인이다."
+      p: "40961307"
+      q: "use of certain medications (eg, metformin, proton pump inhibitors), and older age"
+      l: review
+  검사와 한계:
+    - t: "180 pg/mL 미만이면 결핍, 180~350이면 메틸말론산 검사로 확인하도록 제시한다."
+      p: "40961307"
+      q: "Borderline levels (180-350 pg/mL) warrant a methylmalonic acid measurement, which is diagnostic for vitamin B12 deficiency if elevated"
+      l: review
+    - "빈혈이 없어도 신경 증상이 먼저 올 수 있다. 영양제를 먹은 뒤 잰 수치는 해석이 어려우므로 복용 여부를 적는다."

@@ -1,0 +1,38 @@
+id: cpap
+title: 양압기(CPAP)
+title_en: Positive airway pressure device
+kind: device
+domain: 수면
+terms: [양압기, 지속적 양압기, CPAP, APAP, PAP]
+symptoms: [수면 중 무호흡, 코골이, 낮 졸림]
+test_keys: [ahi, spo2]
+specialties:
+  - {dept: 이비인후과, focus: 수면}
+  - {dept: 신경과, focus: 수면}
+  - {dept: 호흡기내과, focus: 수면}
+version: 1
+last_checked: 2026-12-26
+related: [obstructive-sleep-apnea, polysomnography]
+sections:
+  원리:
+    - "코나 얼굴 마스크로 공기 압력을 주어 잠자는 동안 기도가 막히지 않게 한다."
+  효과와 근거:
+    - t: "양압기 치료군에서 심혈관 사망이 더 적었다는 분석이 있다. 관찰 연구가 많이 포함되어 있고 제조사 후원 연구다."
+      p: "40118084"
+      q: "Our results are consistent with a potentially beneficial effect of PAP therapy on all-cause and cardiovascular mortality in patients with OSA"
+      l: systematic_review
+    - t: "시작할 때 교육을 함께 하도록 강하게 권고한다."
+      p: "30736887"
+      q: "We recommend that educational interventions be given with initiation of PAP therapy in adults with OSA"
+      l: guideline
+  방식의 차이:
+    - t: "일상 치료에는 이중압력(BPAP)보다 고정형(CPAP)이나 자동형(APAP)을 조건부로 권한다."
+      p: "30736887"
+      q: "We suggest that clinicians use CPAP or APAP over BPAP in the routine treatment of OSA in adults"
+      l: guideline
+  기기 수치의 한계:
+    - "기기가 보여 주는 무호흡저호흡지수는 공기 흐름만으로 추정한 값이라 병원 수면다원검사의 AHI와 같지 않다. 추세를 보는 데 쓴다."
+  불편할 때:
+    - "새는 공기, 입마름, 코막힘, 압력 불편은 마스크와 설정을 바꿔 해결할 수 있으므로 혼자 그만두지 말고 상의한다."
+  사용 전에 알릴 것:
+    - "기흉, 심한 폐기포, 뇌척수액 누출, 최근 뇌·얼굴 수술, 매우 낮은 혈압이 있으면 먼저 의사에게 말한다."

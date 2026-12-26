@@ -1,0 +1,30 @@
+id: fatty-liver-disease
+title: 대사이상 지방간질환
+title_en: Metabolic dysfunction-associated steatotic liver disease
+kind: disease
+domain: 소화기
+terms: [지방간, 비알코올성 지방간, 간수치 상승, MASLD, NAFLD]
+test_keys: [ast, alt, ggt, platelet, bmi, waist]
+specialties:
+  - {dept: 소화기내과, focus: 간}
+  - {dept: 내분비내과, focus: 대사}
+version: 1
+last_checked: 2026-12-26
+related: [metabolic-syndrome, diabetes-mellitus, dyslipidemia]
+sections:
+  정의:
+    - t: "심혈관대사 위험 요인이 하나 이상 있고 해로운 음주가 없는 지방간을 말하며 예전 이름은 비알코올 지방간질환이다."
+      p: "38851997"
+      q: "is defined as steatotic liver disease (SLD) in the presence of one or more cardiometabolic risk factor(s) and the absence of harmful alcohol intake"
+      l: guideline
+  검사와 한계:
+    - t: "FIB-4 같은 혈액 점수와 탄성초음파를 차례로 써서 진행된 섬유화를 가려낸다."
+      p: "38851997"
+      q: "A stepwise approach using blood-based scores (such as FIB-4) and, sequentially, imaging techniques (such as transient elastography) is suitable to rule-out/in advanced fibrosis"
+      l: guideline
+    - "간수치가 정상이어도 지방간이나 섬유화가 있을 수 있다. 초음파의 '경도·중등도'는 검사자에 따라 달라질 수 있다."
+  치료 원칙:
+    - t: "체중 감량, 식사 조절, 운동, 절주가 기본이다."
+      p: "38851997"
+      q: "lifestyle modification - including weight loss, dietary changes, physical exercise and discouraging alcohol consumption"
+      l: guideline

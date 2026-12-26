@@ -1,0 +1,19 @@
+# 원본 의료 문서는 Git에 올리지 않는다. 안내 파일만 남긴다.
+originals/*
+!originals/README.md
+
+# 다른 AI로 넘기는 묶음과 임시 파일
+handoff/
+proposed-change.json
+batch*.json
+*.tmp
+
+# 웨어러블 원본 내보내기(요약 CSV만 남긴다)
+wearables/*.zip
+wearables/*.xml
+
+__pycache__/
+*.pyc
+.DS_Store
+.env
+private-terms.txt

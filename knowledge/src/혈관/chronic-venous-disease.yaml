@@ -1,0 +1,44 @@
+id: chronic-venous-disease
+title: 만성 정맥질환과 하지정맥류
+title_en: Chronic venous disease
+kind: disease
+domain: 혈관
+terms: [하지정맥류, 정맥류, 정맥부전, 정맥 역류, 다리 부종, 다리 무거움, varicose veins, chronic venous insufficiency, CVI]
+symptoms: [다리 부기, 다리 무거움, 다리 통증]
+test_keys: [reflux_time]
+specialties:
+  - {dept: 혈관외과, focus: 정맥질환}
+  - {dept: 흉부외과, focus: 정맥질환}
+version: 2
+last_checked: 2026-12-26
+related: [deep-vein-thrombosis, venous-duplex-ultrasound, leg-swelling, peripheral-artery-disease]
+sections:
+  정의:
+    - 다리 정맥의 판막이나 벽에 문제가 생겨 피가 거꾸로 흐르거나 고이는 상태를 통틀어 말한다.
+  주요 증상:
+    - t: 다리가 무겁고 쑤시며 가렵거나 화끈거리고, 오래 서 있으면 심해진다.
+      p: "31150188"
+      q: "Symptoms of varicose veins include a heavy, achy feeling and an itching or burning sensation; these symptoms worsen with prolonged standing."
+      l: review
+    - t: 증상만으로 정맥류가 있는지 가늠하기는 어렵다. 인구 연구에서 둘의 일치 정도는 매우 낮았다.
+      p: "9933194"
+      q: "the level of agreement between the presence of symptoms and trunk varices was too low to be of clinical value"
+      l: cross_sectional
+    - 다리 붓기, 저녁에 심해지는 통증, 쥐, 튀어나온 정맥, 피부색 변화, 궤양이 나타날 수 있다.
+  검사와 한계:
+    - 혈관 초음파로 역류를 본다.
+    - t: 표재정맥의 역류 측정은 아침에 선 자세로 할 때 더 잘 재현되었다.
+      p: "22178437"
+      q: "Reflux measurements in the superficial veins were more repeatable (P < .05) when performed in the morning with the patient standing"
+      l: cohort
+    - 다른 병원의 역류 시간을 비교할 때는 자세와 유발 방법이 같은지 먼저 확인한다.
+  치료 원칙:
+    - t: 오래 서 있기 피하기, 운동, 다리 올리기, 체중 감량, 압박이 보존 치료다.
+      p: "31150188"
+      q: "Conservative treatment options include external compression; lifestyle modifications, such as avoidance of prolonged standing and straining, exercise"
+      l: review
+    - t: 궤양이 없는 정맥류에서 압박스타킹이 효과적인지는 근거가 충분하지 않다.
+      p: "31150188"
+      q: "There is not enough evidence to determine if compression stockings are effective in the treatment of varicose veins in the absence of active or healed venous ulcers."
+      l: review
+    - 말초동맥질환이 있으면 압박스타킹이 해로울 수 있으므로 먼저 확인한다.

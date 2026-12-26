@@ -1,0 +1,185 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "원리",
+   "status": "unverified",
+   "text": "코나 얼굴 마스크로 공기 압력을 주어 잠자는 동안 기도가 막히지 않게 한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Lancet Respir Med",
+    "title": "Positive airway pressure therapy and all-cause and cardiovascular mortality in people with obstructive sleep apnoea: a systematic review and meta-analysis of randomised controlled trials and confounder-adjusted, non-randomised controlled studies.",
+    "year": "2025"
+   },
+   "id": "c2",
+   "level": "systematic_review",
+   "pmid": "40118084",
+   "quote": "Our results are consistent with a potentially beneficial effect of PAP therapy on all-cause and cardiovascular mortality in patients with OSA",
+   "section": "효과와 근거",
+   "status": "verified",
+   "text": "양압기 치료군에서 심혈관 사망이 더 적었다는 분석이 있다. 관찰 연구가 많이 포함되어 있고 제조사 후원 연구다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Sleep Med",
+    "title": "Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+    "year": "2019"
+   },
+   "id": "c3",
+   "level": "guideline",
+   "pmid": "30736887",
+   "quote": "We recommend that educational interventions be given with initiation of PAP therapy in adults with OSA",
+   "section": "효과와 근거",
+   "status": "verified",
+   "text": "시작할 때 교육을 함께 하도록 강하게 권고한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Sleep Med",
+    "title": "Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+    "year": "2019"
+   },
+   "id": "c4",
+   "level": "guideline",
+   "pmid": "30736887",
+   "quote": "We suggest that clinicians use CPAP or APAP over BPAP in the routine treatment of OSA in adults",
+   "section": "방식의 차이",
+   "status": "verified",
+   "text": "일상 치료에는 이중압력(BPAP)보다 고정형(CPAP)이나 자동형(APAP)을 조건부로 권한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "기기 수치의 한계",
+   "status": "unverified",
+   "text": "기기가 보여 주는 무호흡저호흡지수는 공기 흐름만으로 추정한 값이라 병원 수면다원검사의 AHI와 같지 않다. 추세를 보는 데 쓴다."
+  },
+  {
+   "id": "c6",
+   "section": "불편할 때",
+   "status": "unverified",
+   "text": "새는 공기, 입마름, 코막힘, 압력 불편은 마스크와 설정을 바꿔 해결할 수 있으므로 혼자 그만두지 말고 상의한다."
+  },
+  {
+   "id": "c7",
+   "section": "사용 전에 알릴 것",
+   "status": "unverified",
+   "text": "기흉, 심한 폐기포, 뇌척수액 누출, 최근 뇌·얼굴 수술, 매우 낮은 혈압이 있으면 먼저 의사에게 말한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "수면",
+ "hpo": [],
+ "id": "cpap",
+ "kind": "device",
+ "links": [],
+ "related": [
+  "obstructive-sleep-apnea",
+  "polysomnography"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "기기 수치의 한계": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "기기가 보여 주는 무호흡저호흡지수는 공기 흐름만으로 추정한 값이라 병원 수면다원검사의 AHI와 같지 않다. 추세를 보는 데 쓴다."
+   }
+  ],
+  "방식의 차이": [
+   {
+    "id": "c4",
+    "level": "guideline",
+    "pmid": "30736887",
+    "status": "verified",
+    "text": "일상 치료에는 이중압력(BPAP)보다 고정형(CPAP)이나 자동형(APAP)을 조건부로 권한다.",
+    "where": "abstract"
+   }
+  ],
+  "불편할 때": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "새는 공기, 입마름, 코막힘, 압력 불편은 마스크와 설정을 바꿔 해결할 수 있으므로 혼자 그만두지 말고 상의한다."
+   }
+  ],
+  "사용 전에 알릴 것": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "기흉, 심한 폐기포, 뇌척수액 누출, 최근 뇌·얼굴 수술, 매우 낮은 혈압이 있으면 먼저 의사에게 말한다."
+   }
+  ],
+  "원리": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "코나 얼굴 마스크로 공기 압력을 주어 잠자는 동안 기도가 막히지 않게 한다."
+   }
+  ],
+  "효과와 근거": [
+   {
+    "id": "c2",
+    "level": "systematic_review",
+    "pmid": "40118084",
+    "status": "verified",
+    "text": "양압기 치료군에서 심혈관 사망이 더 적었다는 분석이 있다. 관찰 연구가 많이 포함되어 있고 제조사 후원 연구다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "guideline",
+    "pmid": "30736887",
+    "status": "verified",
+    "text": "시작할 때 교육을 함께 하도록 강하게 권고한다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "이비인후과",
+   "focus": "수면"
+  },
+  {
+   "dept": "신경과",
+   "focus": "수면"
+  },
+  {
+   "dept": "호흡기내과",
+   "focus": "수면"
+  }
+ ],
+ "symptoms": [
+  "수면 중 무호흡",
+  "코골이",
+  "낮 졸림"
+ ],
+ "terms": [
+  "양압기",
+  "지속적 양압기",
+  "CPAP",
+  "APAP",
+  "PAP"
+ ],
+ "test_keys": [
+  "ahi",
+  "spo2"
+ ],
+ "title": "양압기(CPAP)",
+ "title_en": "Positive airway pressure device",
+ "version": "1"
+}

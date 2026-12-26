@@ -1,0 +1,174 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Management of Transient Ischemic Attack and Acute Ischemic Stroke: A Review.",
+    "year": "2021"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "33724327",
+   "quote": "an ischemic episode with neurologic deficits but without acute infarction defines transient ischemic attack (TIA)",
+   "section": "정의",
+   "status": "verified",
+   "text": "뇌 허혈로 신경학적 증상이 있었지만 급성 뇌경색이 보이지 않는 경우를 말한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Management of Transient Ischemic Attack and Acute Ischemic Stroke: A Review.",
+    "year": "2021"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "33724327",
+   "quote": "An estimated 7.5% to 17.4% of patients with TIA will have a stroke in the next 3 months",
+   "section": "왜 급한가",
+   "status": "verified",
+   "text": "일과성 허혈발작 뒤 석 달 안에 7.5~17.4%가 뇌졸중을 겪는 것으로 추정된다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Long-Term Risk of Stroke After Transient Ischemic Attack or Minor Stroke: A Systematic Review and Meta-Analysis.",
+    "year": "2025"
+   },
+   "id": "c3",
+   "level": "systematic_review",
+   "pmid": "40136306",
+   "quote": "Patients who have had a TIA or minor stroke are at a persistently high risk of subsequent stroke",
+   "section": "왜 급한가",
+   "status": "verified",
+   "text": "그 뒤로도 위험이 오래 이어진다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Management of Transient Ischemic Attack and Acute Ischemic Stroke: A Review.",
+    "year": "2021"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "33724327",
+   "quote": "thrombolysis within 4.5 hours and mechanical thrombectomy within 24 hours after symptom onset improves functional outcomes",
+   "section": "왜 급한가",
+   "status": "verified",
+   "text": "막힌 혈관을 여는 치료는 시간 제한이 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "한쪽 얼굴·팔·다리 힘 빠짐, 말 어눌함, 갑자기 안 보임, 갑작스러운 심한 어지럼과 걷기 어려움은 저절로 좋아져도 즉시 119에 연락한다. 마지막으로 정상이었던 시각을 말한다."
+  },
+  {
+   "id": "c6",
+   "section": "평가",
+   "status": "unverified",
+   "text": "뇌 영상, 목과 뇌 혈관 검사, 심전도와 심장 리듬 기록으로 원인을 찾는다."
+  }
+ ],
+ "criteria": [],
+ "domain": "신경",
+ "hpo": [],
+ "id": "transient-ischemic-attack",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "atrial-fibrillation",
+  "hypertension"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "왜 급한가": [
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "33724327",
+    "status": "verified",
+    "text": "일과성 허혈발작 뒤 석 달 안에 7.5~17.4%가 뇌졸중을 겪는 것으로 추정된다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "systematic_review",
+    "pmid": "40136306",
+    "status": "verified",
+    "text": "그 뒤로도 위험이 오래 이어진다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "33724327",
+    "status": "verified",
+    "text": "막힌 혈관을 여는 치료는 시간 제한이 있다.",
+    "where": "abstract"
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "한쪽 얼굴·팔·다리 힘 빠짐, 말 어눌함, 갑자기 안 보임, 갑작스러운 심한 어지럼과 걷기 어려움은 저절로 좋아져도 즉시 119에 연락한다. 마지막으로 정상이었던 시각을 말한다."
+   }
+  ],
+  "정의": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "33724327",
+    "status": "verified",
+    "text": "뇌 허혈로 신경학적 증상이 있었지만 급성 뇌경색이 보이지 않는 경우를 말한다.",
+    "where": "abstract"
+   }
+  ],
+  "평가": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "뇌 영상, 목과 뇌 혈관 검사, 심전도와 심장 리듬 기록으로 원인을 찾는다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "신경과",
+   "focus": "뇌졸중"
+  }
+ ],
+ "symptoms": [
+  "근력 저하",
+  "저림·감각 저하",
+  "어지럼"
+ ],
+ "terms": [
+  "일과성 뇌허혈",
+  "미니 뇌졸중",
+  "뇌졸중",
+  "뇌경색",
+  "TIA",
+  "stroke"
+ ],
+ "test_keys": [],
+ "title": "일과성 허혈발작과 뇌졸중 경고",
+ "title_en": "Transient ischemic attack and stroke warning",
+ "version": "1"
+}

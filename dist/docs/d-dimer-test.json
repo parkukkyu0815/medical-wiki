@@ -1,0 +1,118 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Cardiovasc Pharmacol",
+    "title": "Effect of Antiplatelet Drugs on D-Dimer Levels: A Systematic Review and Meta-analysis.",
+    "year": "2019"
+   },
+   "id": "c1",
+   "level": "systematic_review",
+   "pmid": "31162242",
+   "quote": "In clinical practice, D-dimer levels are commonly used to rule out venous thromboembolism",
+   "section": "쓰임",
+   "status": "verified",
+   "text": "정맥혈전색전증을 배제하는 데 쓴다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Cochrane Database Syst Rev",
+    "title": "D-dimer test for excluding the diagnosis of pulmonary embolism.",
+    "year": "2016"
+   },
+   "id": "c2",
+   "level": "systematic_review",
+   "pmid": "27494075",
+   "quote": "D-dimer assays demonstrated high sensitivity in all four studies, but with high levels of false-positive results, especially among those over the age of 65 years",
+   "section": "한계",
+   "status": "verified",
+   "text": "민감도는 높지만 가짜 양성이 많고 65세가 넘으면 더 그렇다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "한계",
+   "status": "unverified",
+   "text": "염증, 임신, 수술, 암, 외상에서도 오른다. 증상이 없는 사람의 수치만으로 혈전이 있다고 하지 않는다."
+  },
+  {
+   "id": "c4",
+   "section": "비교할 때",
+   "status": "unverified",
+   "text": "단위가 FEU인지 DDU인지에 따라 숫자가 약 두 배 차이 난다. 결과지의 단위 표기를 그대로 옮긴다."
+  }
+ ],
+ "criteria": [],
+ "domain": "검사의학",
+ "hpo": [],
+ "id": "d-dimer-test",
+ "kind": "test",
+ "links": [],
+ "related": [
+  "deep-vein-thrombosis"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "비교할 때": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "단위가 FEU인지 DDU인지에 따라 숫자가 약 두 배 차이 난다. 결과지의 단위 표기를 그대로 옮긴다."
+   }
+  ],
+  "쓰임": [
+   {
+    "id": "c1",
+    "level": "systematic_review",
+    "pmid": "31162242",
+    "status": "verified",
+    "text": "정맥혈전색전증을 배제하는 데 쓴다.",
+    "where": "abstract"
+   }
+  ],
+  "한계": [
+   {
+    "id": "c2",
+    "level": "systematic_review",
+    "pmid": "27494075",
+    "status": "verified",
+    "text": "민감도는 높지만 가짜 양성이 많고 65세가 넘으면 더 그렇다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "염증, 임신, 수술, 암, 외상에서도 오른다. 증상이 없는 사람의 수치만으로 혈전이 있다고 하지 않는다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "혈액내과"
+  },
+  {
+   "dept": "응급의학과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "디다이머",
+  "D-dimer",
+  "디 다이머"
+ ],
+ "test_keys": [
+  "d_dimer"
+ ],
+ "title": "D-dimer 검사",
+ "title_en": "D-dimer test",
+ "version": "1"
+}

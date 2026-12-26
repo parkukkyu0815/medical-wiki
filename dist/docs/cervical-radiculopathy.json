@@ -1,0 +1,143 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "개요",
+   "status": "unverified",
+   "text": "목에서 나온 신경뿌리가 눌리거나 자극되어 목에서 팔로 뻗치는 통증, 저림, 근력 저하가 생기는 상태다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Am J Phys Med Rehabil",
+    "title": "Diagnostic Performance of Spurling's Test for the Assessment Subacute and Chronic Cervical Radiculopathy: A Systematic Review and Meta-analysis.",
+    "year": "2025"
+   },
+   "id": "c2",
+   "level": "systematic_review",
+   "pmid": "39938056",
+   "quote": "The pooled sensitivity of Spurling's test was 0.53 (95% confidence interval: 0.29-0.78)",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "스펄링 검사는 특이도(0.92)가 높지만 민감도(0.53)는 낮아, 음성이라고 배제되지는 않는다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "MRI에서 보이는 디스크 변화는 증상이 없는 사람에게도 흔하므로 증상과 같은 위치인지 확인한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Clin J Pain",
+    "title": "Conservative Management of Cervical Radiculopathy: A Systematic Review.",
+    "year": "2023"
+   },
+   "id": "c4",
+   "level": "systematic_review",
+   "pmid": "36599029",
+   "quote": "There is a lack of high-quality evidence, limiting our ability to make any meaningful conclusions",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "보존적 치료들은 근거의 확실성이 낮아 어느 하나가 낫다고 말하기 어렵다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "손놀림이 서툴러지거나 걸음이 휘청이고, 대소변 조절이 어려워지면 척수 압박일 수 있어 바로 진료받는다."
+  }
+ ],
+ "criteria": [],
+ "domain": "근골격",
+ "hpo": [],
+ "id": "cervical-radiculopathy",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "nerve-conduction-emg",
+  "spine-imaging"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "개요": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "목에서 나온 신경뿌리가 눌리거나 자극되어 목에서 팔로 뻗치는 통증, 저림, 근력 저하가 생기는 상태다."
+   }
+  ],
+  "검사와 한계": [
+   {
+    "id": "c2",
+    "level": "systematic_review",
+    "pmid": "39938056",
+    "status": "verified",
+    "text": "스펄링 검사는 특이도(0.92)가 높지만 민감도(0.53)는 낮아, 음성이라고 배제되지는 않는다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "MRI에서 보이는 디스크 변화는 증상이 없는 사람에게도 흔하므로 증상과 같은 위치인지 확인한다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "손놀림이 서툴러지거나 걸음이 휘청이고, 대소변 조절이 어려워지면 척수 압박일 수 있어 바로 진료받는다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c4",
+    "level": "systematic_review",
+    "pmid": "36599029",
+    "status": "verified",
+    "text": "보존적 치료들은 근거의 확실성이 낮아 어느 하나가 낫다고 말하기 어렵다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "신경외과",
+   "focus": "경추"
+  },
+  {
+   "dept": "재활의학과",
+   "focus": "척추"
+  },
+  {
+   "dept": "정형외과",
+   "focus": "경추"
+  }
+ ],
+ "symptoms": [
+  "목 통증",
+  "저림·감각 저하",
+  "근력 저하",
+  "어깨 통증"
+ ],
+ "terms": [
+  "목디스크",
+  "경추 추간판탈출증",
+  "경추 신경근병증",
+  "팔 저림",
+  "cervical radiculopathy"
+ ],
+ "test_keys": [],
+ "title": "목 신경뿌리병증",
+ "title_en": "Cervical radiculopathy",
+ "version": "1"
+}

@@ -1,0 +1,35 @@
+id: polysomnography
+title: 수면다원검사와 간이 수면검사
+title_en: Polysomnography
+kind: test
+domain: 수면
+terms: [수면다원검사, 수면검사, 간이 수면검사, 무호흡저호흡지수, AHI, polysomnography]
+symptoms: [코골이, 수면 중 무호흡, 낮 졸림]
+test_keys: [ahi, spo2]
+specialties:
+  - {dept: 신경과, focus: 수면}
+  - {dept: 이비인후과, focus: 수면}
+  - {dept: 정신건강의학과, focus: 수면}
+version: 1
+last_checked: 2026-12-26
+related: [obstructive-sleep-apnea, restless-legs-syndrome, insomnia, cpap, consumer-sleep-tracker]
+sections:
+  무엇을 보나:
+    - "뇌파, 눈 움직임, 근전도, 호흡, 산소포화도, 심전도, 다리 움직임을 밤새 기록한다."
+  나이에 따른 변화:
+    - t: "건강한 성인에서도 열 살이 많아질 때마다 총수면시간은 약 10분 줄고 수면효율은 약 2% 낮아진다."
+      p: "31006560"
+      q: "For each decade of age, total sleep time decreased by 10·1 min (95% CI 7·5 to 12·8), sleep efficiency decreased by 2·1% (1·5 to 2·6)"
+      l: systematic_review
+    - t: "무호흡저호흡지수도 열 살마다 시간당 1.2회쯤 늘었다."
+      p: "31006560"
+      q: "apnea-hypopnea index increased by 1·2 events per h (0·9 to 1·4)"
+      l: systematic_review
+  결과의 한계:
+    - "하룻밤 결과라 밤마다 달라질 수 있다. 저호흡 기준(산소포화도 3% 또는 4% 감소), 바로 누워 잔 시간, 음주와 수면제 복용을 함께 확인한다."
+    - "간이검사는 잠든 시간을 직접 재지 못하는 기기가 많아 지수를 낮게 볼 수 있다."
+  언제 필요한가:
+    - t: "불면만으로는 보통 필요하지 않고 다른 수면 질환이 의심될 때 쓴다."
+      p: "38016484"
+      q: "Polysomnography should be used to evaluate other sleep disorders if suspected"
+      l: guideline

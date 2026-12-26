@@ -1,0 +1,43 @@
+{
+ "note": "의료진 목록이 robots.txt로 막힌 병원에서 개별 프로필 주소를 하나씩 열 때 쓴다. 전체 명단이 아니다.",
+ "pages": {
+  "severance": [
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNNIGikwPFft3Va%2FPDBBLPHPywk4Y38oB%2FWRG4oaXX0s%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSikwTFP9CVa7BDBFJNd%2FQqlIdsvDVDC8RMZ51TKw%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMEujGoGFedrVa%2FADBBLNHyRIaaphmXmLy9bh6%2Bmxzo%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNN82i0EWFPtOVa7LDRNINYV3WGsSAdwLBUzkLAkaPFw%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmjWsqFPpuVa7JDRVIM%2BzF67FOT7rFu1bIBPDH%2FwI%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNOw6i103FfZyVaHJDRNLNck3XCSQGr3MT27SQl7mgKw%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmjFYOFedrVa7LDRRLPJ1uwdrr3dSeQ5jNmTYBaGc%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmi3kCFf1aVaDKDRRIMpJ%2FGwbMGQjXRGU6%2FPTcMGY%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNcw6ikETFcRyVaDPDRhLNi7xgzpi2cwTQZP68XNiCBk%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmjGoGEs9OVa7ODRZJMeCo3KzqRyEsFwOi9owFeDU%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMUGiloLFPtyVa%2FJDBBINE5avWltZLGtuMjb8UOsWeg%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmjGsDFedrVa7ADRlLPbyfGzYgLZgBCUuSwhBRq5c%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNcw6i1MuFPt3Va%2FJDRJLPcZoLJQ6GkUC47FPOCXlJ2Q%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmikELE9FLVaDNDRVJN1%2B2W4%2FT2E4cVAxnyN4hNVc%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSjGoGFfpyVa7ADRhIPPtWmX8T98aGhFyGT6fRyo8%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMukzi0QXFedrVa%2FIDRNLMbDdvp3Nz2C9YkE0iFYmLpo%3D",
+   "https://sev.severance.healthcare/sev/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNNIGjFYOFfRLVa%2FPDRNLMIENikRCZz5wzn%2FjoeppcMM%3D",
+   "https://sev-heart.severance.healthcare/sev-heart/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNPkzjGojFft3Va7ADRlIMFCdkftAHahlobe8jlZ8dZs%3D",
+   "https://sev-heart.severance.healthcare/sev-heart/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMUGikQ7FOBqVaDIDRRLMu0yhTiv9rpCCuWzjx8fTFM%3D",
+   "https://sev-heart.severance.healthcare/sev-heart/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuoGi0EWE9ZbVa7PDRRJNUWbbL28cBhjHomQmrPqPN8%3D",
+   "https://sev-heart.severance.healthcare/sev-heart/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi1oWFfteVaDMDRdIM9fqUG7rDOiEHdEp8iOcqcI%3D"
+  ],
+  "gangnam-severance": [
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmi3sSFf9SVa%2FJDRZJMlEq%2FFZyveGHXtI6c32UOO4%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmi0QvFetuVaDNDBNJN%2FPiBmscKBD9jfvu42yGG5w%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNNIGi3sSFPhyVaHIDRVLPeWsqr6lVzvpYc3l1XGGrvw%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi3kCFfhmVaDADBFIPI6R6RObFs7dwVOt2%2F6grhw%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNcArjGsDE9tGVa7KDRlLNat4lTKltfFQ5ZNkneMdonk%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi0EWEslfVa%2FIDRZIN4PS%2FyiXOdGcZptrXYUq2MA%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmjW4rFetuVa7LDRhLMnMitJiZ%2FkSFWHCNxBWY7Wg%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmjWsqFPtyVa%2FPDRBIMLpWYLx0nNX2jnK5v6yOZQ8%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuwKi10mFflHVa7BDRNJPQo989LwA8DX26SLnLGAeNM%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApM9YiikADEsxOVaDLDRRJMe64tgD%2Fg5QFUc690g09Xg0%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApMuAmjWsqFetuVa7LDRBIPYm9Hu1LwNLZRS2WZ84RTPM%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNN07jWsqFetuVa7NDRlLPWHcejo4kcGFOKOKbpa7wCQ%3D",
+   "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSjGoGFPtOVa%2FODRhINuS2rfuCoHabwKpno3wibxI%3D"
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "HNO",
+    "title": "Diagnosis and treatment of vertigo and dizziness : Interdisciplinary guidance paper for clinical practice.",
+    "year": "2025"
+   },
+   "id": "c1",
+   "level": "consensus",
+   "pmid": "40526155",
+   "quote": "AVS: e.g., stroke or acute unilateral vestibulopathy; EVS: e.g., benign paroxysmal positional vertigo [BPPV], Menière's disease, vestibular migraine, vestibular paroxysmia",
+   "section": "나누어 보기",
+   "status": "verified",
+   "text": "급성, 발작성, 만성으로 나누면 의심할 병이 달라진다. 급성에는 뇌졸중, 발작성에는 이석증·메니에르병·전정편두통이 들어간다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c2",
+   "section": "나누어 보기",
+   "status": "unverified",
+   "text": "일어설 때 생기면 혈압과 심박 변화, 누워서 돌 때 생기면 이석증, 가만히 있어도 계속되면 전정신경이나 뇌 쪽을 먼저 생각한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "HNO",
+    "title": "Diagnosis and treatment of vertigo and dizziness : Interdisciplinary guidance paper for clinical practice.",
+    "year": "2025"
+   },
+   "id": "c3",
+   "level": "consensus",
+   "pmid": "40526155",
+   "quote": "Structured history taking and clinical neurotological examination form the basis for the differential diagnosis",
+   "section": "평가",
+   "status": "verified",
+   "text": "짜임새 있는 문진과 신경·이과 진찰이 기본이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Continuum (Minneap Minn)",
+    "title": "Chronic Dizziness.",
+    "year": "2021"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "34351113",
+   "quote": "extracting some basic elements of the patient's history can reduce the differential diagnosis significantly",
+   "section": "평가",
+   "status": "verified",
+   "text": "만성 어지럼은 처음 계기, 시간 경과, 동반 증상, 악화 요인을 묻는 것만으로도 범위가 많이 좁혀진다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "낙상 위험",
+   "status": "unverified",
+   "text": "어지럼이 있는 노인은 이후 낙상이 더 많을 수 있으므로 집 안 환경과 복용 약을 살핀다."
+  },
+  {
+   "id": "c6",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "갑작스러운 어지럼과 함께 걷지 못함, 말 어눌함, 겹쳐 보임, 한쪽 마비, 심한 두통이 있으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "신경",
+ "hpo": [],
+ "id": "dizziness",
+ "kind": "symptom",
+ "links": [],
+ "related": [
+  "bppv",
+  "orthostatic-hypotension",
+  "postural-tachycardia-syndrome",
+  "vasovagal-syncope",
+  "migraine",
+  "transient-ischemic-attack"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "나누어 보기": [
+   {
+    "id": "c1",
+    "level": "consensus",
+    "pmid": "40526155",
+    "status": "verified",
+    "text": "급성, 발작성, 만성으로 나누면 의심할 병이 달라진다. 급성에는 뇌졸중, 발작성에는 이석증·메니에르병·전정편두통이 들어간다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "status": "unverified",
+    "text": "일어설 때 생기면 혈압과 심박 변화, 누워서 돌 때 생기면 이석증, 가만히 있어도 계속되면 전정신경이나 뇌 쪽을 먼저 생각한다."
+   }
+  ],
+  "낙상 위험": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "어지럼이 있는 노인은 이후 낙상이 더 많을 수 있으므로 집 안 환경과 복용 약을 살핀다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "갑작스러운 어지럼과 함께 걷지 못함, 말 어눌함, 겹쳐 보임, 한쪽 마비, 심한 두통이 있으면 119에 연락한다."
+   }
+  ],
+  "평가": [
+   {
+    "id": "c3",
+    "level": "consensus",
+    "pmid": "40526155",
+    "status": "verified",
+    "text": "짜임새 있는 문진과 신경·이과 진찰이 기본이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "34351113",
+    "status": "verified",
+    "text": "만성 어지럼은 처음 계기, 시간 경과, 동반 증상, 악화 요인을 묻는 것만으로도 범위가 많이 좁혀진다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "신경과",
+   "focus": "어지럼"
+  },
+  {
+   "dept": "이비인후과",
+   "focus": "어지럼"
+  }
+ ],
+ "symptoms": [
+  "어지럼",
+  "회전성 어지럼",
+  "기립 시 증상"
+ ],
+ "terms": [
+  "어지러움",
+  "어지럼증",
+  "현훈",
+  "빙빙 도는 느낌",
+  "dizziness",
+  "vertigo"
+ ],
+ "test_keys": [
+  "orthostatic_sbp_drop",
+  "orthostatic_hr_increase",
+  "hemoglobin"
+ ],
+ "title": "어지럼의 종류와 평가",
+ "title_en": "Dizziness and vertigo",
+ "version": "1"
+}

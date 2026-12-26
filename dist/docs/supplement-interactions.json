@@ -1,0 +1,155 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Curr Issues Mol Biol",
+    "title": "An Analysis of the Biotin-(Strept)avidin System in Immunoassays: Interference and Mitigation Strategies.",
+    "year": "2023"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "37998726",
+   "quote": "vulnerable to interference with high levels of supplemental biotin that may cause elevated or suppressed test results",
+   "section": "검사값을 바꾸는 것",
+   "status": "verified",
+   "text": "비오틴을 많이 먹으면 일부 면역검사가 실제보다 높거나 낮게 나온다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c2",
+   "section": "검사값을 바꾸는 것",
+   "status": "unverified",
+   "text": "크레아틴 보충제와 큰 근육량은 크레아티닌을, 철분제는 페리틴과 철 수치를 바꾼다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Clin Ther",
+    "title": "Factors Affecting Gastrointestinal Absorption of Levothyroxine: A Review.",
+    "year": "2017"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "28153426",
+   "quote": "calcium carbonate, calcium citrate, calcium acetate, iron sulfate, ciprofloxacin, aluminum hydroxide, sevelamer, or proton pump inhibitors",
+   "section": "약의 흡수를 줄이는 것",
+   "status": "verified",
+   "text": "칼슘과 철분은 레보티록신의 흡수를 줄인다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Anesth",
+    "title": "Use of herbal medication in the perioperative period: Potential adverse drug interactions.",
+    "year": "2024"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "38613937",
+   "quote": "the coagulation system (e.g., increasing the risk of perioperative bleeding), the cardiovascular system (e.g., arrhythmias, hypotension, hypertension)",
+   "section": "출혈·심장에 영향",
+   "status": "verified",
+   "text": "생약 제품은 출혈 위험, 부정맥, 혈압 변화, 진정 같은 영향을 줄 수 있어 수술 전에 알린다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "출혈·심장에 영향",
+   "status": "unverified",
+   "text": "세인트존스워트는 와파린, 피임약, 일부 심장약과 항우울제의 효과를 바꿀 수 있다."
+  },
+  {
+   "id": "c6",
+   "section": "기록하는 법",
+   "status": "unverified",
+   "text": "제품 이름, 성분과 함량, 하루 양, 시작일을 약과 따로 적고 검사 며칠 전까지 먹었는지 남긴다."
+  }
+ ],
+ "criteria": [],
+ "domain": "약리학",
+ "hpo": [],
+ "id": "supplement-interactions",
+ "kind": "basic",
+ "links": [],
+ "related": [
+  "hypothyroidism",
+  "vitamin-d-test"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사값을 바꾸는 것": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "37998726",
+    "status": "verified",
+    "text": "비오틴을 많이 먹으면 일부 면역검사가 실제보다 높거나 낮게 나온다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "status": "unverified",
+    "text": "크레아틴 보충제와 큰 근육량은 크레아티닌을, 철분제는 페리틴과 철 수치를 바꾼다."
+   }
+  ],
+  "기록하는 법": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "제품 이름, 성분과 함량, 하루 양, 시작일을 약과 따로 적고 검사 며칠 전까지 먹었는지 남긴다."
+   }
+  ],
+  "약의 흡수를 줄이는 것": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "28153426",
+    "status": "verified",
+    "text": "칼슘과 철분은 레보티록신의 흡수를 줄인다.",
+    "where": "abstract"
+   }
+  ],
+  "출혈·심장에 영향": [
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "38613937",
+    "status": "verified",
+    "text": "생약 제품은 출혈 위험, 부정맥, 혈압 변화, 진정 같은 영향을 줄 수 있어 수술 전에 알린다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "세인트존스워트는 와파린, 피임약, 일부 심장약과 항우울제의 효과를 바꿀 수 있다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "가정의학과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "영양제 상호작용",
+  "건강기능식품",
+  "비오틴",
+  "오메가3",
+  "약물 상호작용",
+  "supplement interaction"
+ ],
+ "test_keys": [],
+ "title": "영양제가 약과 검사에 주는 영향",
+ "title_en": "Supplement effects on drugs and tests",
+ "version": "1"
+}

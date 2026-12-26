@@ -1,0 +1,33 @@
+name: 기록 검증
+# 로그에는 개수만 남긴다. 의료 정보를 출력하는 명령을 넣지 않는다.
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 13계층 검증(개수만 출력)
+        run: PYTHONPATH=tools python3 -m medwiki validate --quiet
+      - name: 원장이 추가만 되었는지 확인
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE:records/ledger.jsonl" 2>/dev/null; then
+            git show "$BEFORE:records/ledger.jsonl" > /tmp/before.jsonl
+            head -c "$(stat -c %s /tmp/before.jsonl)" records/ledger.jsonl | cmp -s - /tmp/before.jsonl || { echo "이전 기록이 바뀌거나 지워졌습니다"; exit 1; }
+          fi
+          echo "이전 기록이 그대로 있습니다"
+      - name: 원본 문서가 올라오지 않았는지 확인
+        run: test "$(git ls-files originals | grep -v '^originals/README.md$' | wc -l)" = 0
+      - name: 위키가 원장과 맞는지 확인
+        run: PYTHONPATH=tools python3 -m medwiki wiki --check > /dev/null

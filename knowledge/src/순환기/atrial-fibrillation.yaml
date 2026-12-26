@@ -1,0 +1,52 @@
+id: atrial-fibrillation
+title: 심방세동
+title_en: Atrial fibrillation
+kind: disease
+domain: 순환기
+terms: [심방 세동, AF, AFib, 부정맥, 불규칙한 맥박, 두근거림, 심계항진, palpitation, palpitations]
+symptoms: [두근거림, 불규칙한 맥박, 피로, 호흡곤란, 어지럼]
+test_keys: [heart_rate, tsh, lvef, potassium]
+hpo: ["HP:0001962"]
+specialties:
+  - {dept: 순환기내과, focus: 부정맥}
+version: 1
+last_checked: 2026-12-26
+related: [hypertension, vasovagal-syncope, obstructive-sleep-apnea]
+sections:
+  주요 증상:
+    - t: 두근거림, 숨참, 가슴 통증, 실신 직전 느낌, 운동 능력 저하, 피로가 나타나지만 10~40%는 증상이 없다.
+      p: "39680399"
+      q: "Symptoms of AF include palpitations, dyspnea, chest pain, presyncope, exertional intolerance, and fatigue, although approximately 10% to 40% of people with AF are asymptomatic."
+      l: review
+  분류:
+    - t: 발작성은 7일 이하로 반복되는 경우, 지속성은 7일 넘게 이어지는 경우를 말한다.
+      p: "39680399"
+      q: "paroxysmal (recurrent AF episodes lasting ≤7 days) or persistent (continuous AF episode lasting >7 days) AF subtypes"
+      l: review
+  위험 요인:
+    - t: 과음, 수면무호흡, 갑상선기능항진이 위험 증가와 관련된다.
+      p: "39680399"
+      q: "Additional factors associated with increased AF risk include more than moderate alcohol use (defined as >1 standard alcoholic drink per day or binge drinking), sleep apnea, and hyperthyroidism."
+      l: review
+  검사와 한계:
+    - t: 심전도를 오래 기록할수록 발견될 가능성이 커진다. 짧은 심전도가 정상이라고 배제되지 않는다.
+      p: "39680399"
+      q: "The probability of AF detection increases with electrocardiogram (ECG) monitoring duration."
+      l: review
+    - t: 혈액검사로 혈구, 대사 항목, 갑상선 기능을 확인한다.
+      p: "39680399"
+      q: "Basic laboratory testing, including complete blood count, metabolic panel, and thyroid function, is appropriate."
+      l: review
+    - t: 웨어러블 기기로 우연히 발견되기도 한다.
+      p: "39680399"
+      q: "AF can be detected incidentally during clinical encounters, with wearable devices, or through interrogation of cardiac implanted electronic devices."
+      l: review
+    - 웨어러블의 알림은 진단이 아니므로 의료용 심전도로 확인해야 한다.
+  치료 원칙:
+    - t: 뇌졸중·색전 위험이 연 2% 이상으로 추정되면 항응고제가 위험을 크게 줄인다.
+      p: "39680399"
+      q: "In patients with estimated risk of stroke and thromboembolic events of 2% or greater per year, anticoagulation with a vitamin K antagonist or direct oral anticoagulant reduces stroke risk by 60% to 80% compared with placebo."
+      l: review
+    - 항응고제를 임의로 끊거나 시작하면 위험하다. 변경은 처방한 의료진과 정한다.
+  응급 위험 신호:
+    - 가슴 통증, 심한 호흡곤란, 실신, 한쪽 마비나 말 어눌함이 있으면 119에 연락한다.

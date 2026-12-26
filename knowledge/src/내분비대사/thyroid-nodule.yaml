@@ -1,0 +1,40 @@
+id: thyroid-nodule
+title: 갑상선결절
+title_en: Thyroid nodule
+kind: disease
+domain: 내분비대사
+terms: [갑상선 결절, 갑상선 혹, TIRADS, 세침흡인검사, thyroid nodule]
+test_keys: [tsh, free_t4]
+specialties:
+  - {dept: 내분비내과, focus: 갑상선}
+  - {dept: 외과, focus: 갑상선}
+version: 1
+last_checked: 2026-12-26
+related: [hyperthyroidism, hypothyroidism]
+sections:
+  개요:
+    - t: "대부분 양성이고 증상이 없으며 치료가 필요하지 않다."
+      p: "37358008"
+      q: "Most lesions are benign, asymptomatic, and do not warrant treatment"
+      l: guideline
+    - t: "약 10~15%는 악성으로 보고되어 평가가 필요하다."
+      p: "35752200"
+      q: "10-15% prove malignant and serve as the rationale for diagnostic assessment"
+      l: review
+  검사:
+    - t: "결절이 의심되면 초음파가 첫 평가 방법이다."
+      p: "35752200"
+      q: "Ultrasound is the principal means of initial nodule assessment and should be performed when any thyroid nodule is suspected"
+      l: review
+    - t: "낭성이나 해면 모양은 양성을 시사하는 초음파 소견이다."
+      p: "29509871"
+      q: "Certain ultrasound features, such as a cystic or spongiform appearance, suggest a benign process that does not require additional testing"
+      l: review
+    - t: "TIRADS 같은 초음파 분류로 악성 위험을 추정해 조직검사 필요성을 정한다."
+      p: "39152228"
+      q: "might help to predict the malignancy risk of nodules, potentially eliminating the need for biopsy in many instances"
+      l: review
+  비교할 때:
+    - "다른 병원 결과를 비교할 때는 결절 위치, 세 방향 크기, 쓰인 분류 체계의 이름(K-TIRADS, ACR 등)이 같은지 먼저 본다. 1~2 mm 차이는 측정 오차일 수 있다."
+  진료가 필요한 신호:
+    - "목소리가 계속 쉬거나, 빠르게 커지거나, 삼키기·숨쉬기가 어려우면 진료를 앞당긴다."

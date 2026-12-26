@@ -1,0 +1,34 @@
+id: hyponatremia
+title: 저나트륨혈증
+title_en: Hyponatremia
+kind: disease
+domain: 신장
+terms: [나트륨 부족, 나트륨 수치 저하, hyponatremia]
+symptoms: [피로, 어지럼]
+test_keys: [sodium, potassium]
+specialties:
+  - {dept: 신장내과}
+version: 1
+last_checked: 2026-12-26
+related: [heart-failure]
+sections:
+  정의:
+    - t: "혈청 나트륨이 135 mEq/L 미만인 상태이며 대개 물이 몸에 남아서 생긴다."
+      p: "35852524"
+      q: "Hyponatremia is defined by a serum sodium level of less than 135 mEq/L and most commonly results from water retention"
+      l: review
+  증상:
+    - t: "가벼우면 기운 없음이나 메스꺼움, 심하면 경련이나 혼수까지 올 수 있다."
+      p: "35852524"
+      q: "range from mild and nonspecific (such as weakness or nausea) to severe and life-threatening (such as seizures or coma)"
+      l: review
+    - t: "가벼운 만성 저나트륨혈증도 보행 장애, 낙상, 골절 증가와 관련된다."
+      p: "35852524"
+      q: "Mild chronic hyponatremia is associated with cognitive impairment, gait disturbances, and increased rates of falls and fractures"
+      l: review
+  확인할 원인:
+    - "이뇨제(특히 티아지드), 일부 항우울제, 구토·설사, 지나친 물 섭취, 심부전·간·신장질환을 살핀다."
+  치료 원칙:
+    - "너무 빨리 올려도 위험하므로 스스로 소금을 많이 먹어 고치지 않는다."
+  응급 위험 신호:
+    - "경련, 의식 저하, 심한 구토와 두통이 있으면 119에 연락한다."
