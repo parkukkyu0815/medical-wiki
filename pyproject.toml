@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.coverage.run]
+source = ["src/medwiki"]
+branch = true
+
+[tool.coverage.report]
+show_missing = false
+exclude_also = ["if __name__ == .__main__.:"]

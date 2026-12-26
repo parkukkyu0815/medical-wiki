@@ -382,3 +382,24 @@ def test_personal_repo_runs_with_its_own_copy(tmp_path):
     out = subprocess.run([sys.executable, "-m", "medwiki", "status"], cwd=r.root, env={"PYTHONPATH": "tools", "PATH": "/usr/bin:/bin"}, capture_output=True, text=True)
     assert out.returncode == 0 and '"person-a"' in out.stdout
     assert Repo(r.root).config["medical_wiki"]["repository"] == "example/medical-wiki"
+
+
+def test_cli_write_path(repo, run, tmp_path):
+    """결과지 → 초안 → 추가 → 정정안 → 보고서까지 명령줄로."""
+    src, batch = P.HERE / "p01-checkup-2026.txt", tmp_path / "b.json"
+    assert run(repo, "extract", src, "--title", "결과지", "--institution", P.GARAM, "--date", "collected=2026-03-05", "--matched", "합성", "--out", batch)[0] == 0
+    n = len(repo.entries)
+    assert run(repo, "add", "--file", batch, "--dry-run")[0] == 0 and len(Repo(repo.root).entries) == n
+    assert run(repo, "add", "--file", batch)[0] == 0 and len(Repo(repo.root).entries) == n + 12
+    commit(repo.root)
+    more, change = tmp_path / "c.json", tmp_path / "change.json"
+    more.write_text(json.dumps({"sources": [P.talk("커피를 줄였어요")], "events": [P.ev("lifestyle", "커피 줄임", "patient_experience", {"unknown": True}, {}, "커피를 줄였어요")]}, ensure_ascii=False), encoding="utf-8")
+    assert run(repo, "propose", "--file", more, "--reason", "추가", "--out", change)[0] == 0
+    assert run(repo, "apply", "--file", change, "--dry-run")[0] == 0 and run(repo, "apply", "--file", change)[0] == 0
+    assert len(Repo(repo.root).entries) == n + 14
+    assert run(repo, "report", "--purpose", "상담", "--no-pdf")[0] == 0 and run(repo, "handoff", "--question", "콜레스테롤")[0] == 0
+    bad = json.loads(batch.read_text(encoding="utf-8"))
+    bad["events"][0]["data"]["value"] = "999"
+    more.write_text(json.dumps(bad), encoding="utf-8")
+    assert run(repo, "add", "--file", more)[0] == 1, "막힌 입력은 종료 코드로도 알 수 있어야 한다"
+    assert run(None, "privacy", repo.root)[0] in (0, 1)

@@ -96,7 +96,7 @@ def match(registry: dict, index: dict, question: str, hospitals=(), region=None,
         "hospitals_without_match": [{"hospital": hos[h]["name"], "url": hos[h].get("url"), "note": "등록된 의료진 가운데 공식 진료 분야가 맞는 사람을 찾지 못함. 공식 홈페이지에서 직접 확인 필요"} for h in sorted(want) if hos[h]["name"] not in covered],
         "unknown_hospitals": unknown_h,
         "ask_before_booking": ["이 증상·질환을 이 교수님 외래에서 보는지", "초진 예약이 되는지, 대기 기간은 얼마인지", "진료의뢰서(요양급여의뢰서)가 필요한지", "이전 병원의 영상 CD와 결과지를 미리 등록해야 하는지", "필요한 검사를 이 병원에서 하는지"],
-        "bring": ["진료의뢰서", "최근 검사 결과지 사본", "영상 CD와 판독지", "복용 약 목록 또는 약 봉투", "A4 한 장 요약(report visit으로 생성)"],
+        "bring": ["진료의뢰서", "최근 검사 결과지 사본", "영상 CD와 판독지", "복용 약 목록 또는 약 봉투", "A4 한 장 요약(medwiki report로 생성)"],
         "note": "명성이나 병원 순위로 추천하지 않습니다. 확인 날짜 이후 진료 분야와 일정이 바뀌었을 수 있으니 예약 전에 병원에 확인하세요.",
     }
 

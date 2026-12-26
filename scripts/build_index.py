@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """knowledge/src/*.yaml과 registry/*.json에서 공용 지식 인덱스와 문서를 만든다.
 
-만드는 것: dist/index.json, dist/docs/*.json, dist/registry.json, knowledge/wiki/*.md, registry/README.md
+만드는 것: dist/index.json, dist/docs/*.json, dist/registry.json, knowledge/wiki/*.md, knowledge/TAXONOMY.md, registry/README.md
 --check: 저장소의 산출물이 원본과 일치하는지만 확인한다(CI용).
 """
 import argparse
@@ -61,6 +61,10 @@ def build():
     flags = read_json(ROOT / "literature/retractions.json", {"retracted": {}, "corrected": {}})
     files, entries, docs = {}, [], load_sources()
     ids = {d["id"] for d in docs}
+    tax = read_json(ROOT / "knowledge/taxonomy.json")
+    fields = {f["name"] for g in tax["groups"] for f in g["fields"]}
+    if bad := sorted({d["domain"] for d in docs} - fields):
+        raise SystemExit(f"분류 체계(knowledge/taxonomy.json)에 없는 분야: {bad}")
     for d in docs:
         for c in d["claims"]:
             v = ver.get(claim_hash(c["pmid"], c["quote"])) if c.get("pmid") else None
@@ -111,6 +115,10 @@ def build():
     for (k, dn), es in sorted(dom.items()):
         o += [f"## {k} · {dn}", "", table(["문서", "상태", "확인된 주장", "확인일"], [[f"[{e['title']}]({e['id']}.md)", knowledge.REVIEW_KO[e["review_status"]], f"{e['claims_verified']}/{e['claims']}", e["last_checked"]] for e in es]), ""]
     files["knowledge/wiki/index.md"] = "\n".join(o)
+    o = ["<!-- 자동 생성: scripts/build_index.py. 분류는 knowledge/taxonomy.json에서 고친다 -->", "# 지식 분류 체계와 채워진 정도", "", tax["note"], "", "문서가 0인 분야는 아직 비어 있다는 뜻이다.", ""]
+    for g in tax["groups"]:
+        o += [f"## {g['name']}", "", table(["분야", "다루는 것", "관련 진료과", "문서"], [[f["name"], f["covers"], f.get("dept", "-"), ", ".join(f"[{e['title']}](wiki/{e['id']}.md)" for e in entries if e["domain"] == f["name"]) or "0"] for f in g["fields"]]), ""]
+    files["knowledge/TAXONOMY.md"] = "\n".join(o)
     st = {"verified": "공식 페이지 확인", "needs_check": "확인 필요 후보"}
     hn = {h["id"]: h["name"] for h in hosp}
     link = lambda x, n: f"[{n}]({x})" if x else "미확인"
