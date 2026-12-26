@@ -62,11 +62,6 @@ def convert(test_key: str, value, unit: str, target: str | None = None) -> Decim
     return (base - Decimal(b.get("offset", "0"))) / Decimal(b["factor"])
 
 
-def rounded(d: Decimal, places: int = 4) -> str:
-    q = d.quantize(Decimal(1).scaleb(-places)).normalize()
-    return format(q, "f")
-
-
 def find_test(name: str):
     """검사명/약어/동의어로 항목을 찾는다. 하나로 정해지지 않으면 None(추측 금지)."""
     key = re.sub(r"[\s\-_()]", "", name or "").lower()

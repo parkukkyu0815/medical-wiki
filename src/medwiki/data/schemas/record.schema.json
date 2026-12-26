@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "medwiki-record",
+  "title": "medwiki 의료 사건과 원본 자료",
+  "$defs": {
+    "pid": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,30}$"},
+    "eid": {"type": "string", "pattern": "^evt-[0-9a-f]{12}$"},
+    "sid": {"type": "string", "pattern": "^src-[a-z0-9][a-z0-9-]{2,40}$"},
+    "date": {"type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?(Z|[+-]\\d{2}:\\d{2})?)?)?)?$"},
+    "text": {"type": "string", "minLength": 1, "maxLength": 4000},
+    "num": {"type": "string", "pattern": "^-?\\d+(\\.\\d+)?$"},
+    "source": {
+      "type": "object",
+      "required": ["id", "patient_id", "kind", "title", "patient_check"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/sid"},
+        "patient_id": {"$ref": "#/$defs/pid"},
+        "kind": {"enum": ["document", "image", "conversation", "device_export", "self_report"]},
+        "title": {"$ref": "#/$defs/text"},
+        "institution": {"type": "string", "maxLength": 100},
+        "document_date": {"$ref": "#/$defs/date"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "ext": {"type": "string", "pattern": "^[a-z0-9]{1,6}$"},
+        "pages": {"type": "integer", "minimum": 1},
+        "text": {"$ref": "#/$defs/text"},
+        "storage_hint": {"type": "string", "maxLength": 200},
+        "patient_check": {
+          "type": "object", "required": ["result"], "additionalProperties": false,
+          "properties": {"result": {"enum": ["matched", "mismatched", "unchecked"]}, "basis": {"type": "string", "maxLength": 200}}
+        }
+      }
+    },
+    "device": {
+      "type": "object", "required": ["status"], "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["confirmed", "uncertain", "unknown"]},
+        "manufacturer": {"type": "string"}, "name": {"type": "string"}, "model": {"type": "string"},
+        "software": {"type": "string"}, "device_id": {"type": "string"}, "note": {"type": "string"}
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": ["patient_id", "type", "title", "assertion", "dates", "source", "data"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/eid"},
+        "patient_id": {"$ref": "#/$defs/pid"},
+        "type": {"enum": ["profile", "family_history", "condition", "procedure", "hospitalization", "allergy", "adverse_reaction", "lifestyle", "checkup", "test_result", "imaging_report", "test_order", "encounter", "clinician_statement", "prescription", "medication", "supplement", "immunization", "symptom", "symptom_episode", "appointment", "open_issue", "visit_outcome", "wearable_summary"]},
+        "title": {"$ref": "#/$defs/text"},
+        "assertion": {"enum": ["patient_experience", "patient_recall_of_clinician", "clinician_record", "device_measurement", "report_reading", "unconfirmed"]},
+        "dates": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "occurred": {"$ref": "#/$defs/date"}, "onset": {"$ref": "#/$defs/date"}, "ended": {"$ref": "#/$defs/date"},
+            "performed": {"$ref": "#/$defs/date"}, "collected": {"$ref": "#/$defs/date"}, "reported": {"$ref": "#/$defs/date"},
+            "visit": {"$ref": "#/$defs/date"}, "scheduled": {"$ref": "#/$defs/date"},
+            "unknown": {"const": true}, "as_stated": {"$ref": "#/$defs/text"}
+          }
+        },
+        "source": {
+          "type": "object", "required": ["id"], "additionalProperties": false,
+          "properties": {
+            "id": {"$ref": "#/$defs/sid"}, "page": {"type": "integer", "minimum": 1},
+            "location": {"type": "string", "maxLength": 200},
+            "quote": {"$ref": "#/$defs/text"}, "unit_quote": {"type": "string", "maxLength": 300}
+          }
+        },
+        "institution": {"type": "string", "maxLength": 100},
+        "note": {"$ref": "#/$defs/text"},
+        "uncertainty": {"$ref": "#/$defs/text"},
+        "supersedes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/eid"}},
+        "change_reason": {"$ref": "#/$defs/text"},
+        "conflicts_with": {"type": "array", "items": {"$ref": "#/$defs/eid"}},
+        "related": {"type": "array", "items": {"$ref": "#/$defs/eid"}},
+        "data": {"type": "object"}
+      },
+      "allOf": [
+        {"if": {"properties": {"type": {"const": "test_result"}}}, "then": {"properties": {"data": {
+          "required": ["name"], "additionalProperties": false,
+          "properties": {
+            "name": {"$ref": "#/$defs/text"}, "name_en": {"type": "string"}, "abbr": {"type": "string"},
+            "test_key": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+            "value": {"$ref": "#/$defs/num"}, "comparator": {"enum": ["<", "<=", ">", ">="]},
+            "unit": {"type": "string", "maxLength": 40}, "value_text": {"$ref": "#/$defs/text"},
+            "ref": {"type": "object", "additionalProperties": false, "properties": {"low": {"$ref": "#/$defs/num"}, "high": {"$ref": "#/$defs/num"}, "unit": {"type": "string"}, "text": {"type": "string"}}},
+            "flag": {"type": "string", "maxLength": 20}, "specimen": {"type": "string"}, "method": {"type": "string"},
+            "principle": {"type": "string"}, "protocol": {"type": "string"}, "posture": {"type": "string"},
+            "setting": {"enum": ["hospital", "home", "ambulatory", "other"]}, "environment": {"type": "string"},
+            "duration": {"type": "string"}, "fasting": {"enum": ["yes", "no", "unknown"]},
+            "medications_at_test": {"type": "string"}, "reading": {"type": "string"},
+            "device": {"$ref": "#/$defs/device"}, "order_id": {"$ref": "#/$defs/eid"}
+          }}}}},
+        {"if": {"properties": {"type": {"const": "test_order"}}}, "then": {"properties": {"data": {
+          "required": ["name", "status"], "additionalProperties": false,
+          "properties": {"name": {"$ref": "#/$defs/text"}, "status": {"enum": ["planned", "completed", "cancelled"]}, "reason": {"type": "string"}, "order_id": {"$ref": "#/$defs/eid"}}}}}},
+        {"if": {"properties": {"type": {"const": "imaging_report"}}}, "then": {"properties": {"data": {
+          "required": ["name"], "additionalProperties": false,
+          "properties": {"name": {"$ref": "#/$defs/text"}, "modality": {"type": "string"}, "body_part": {"type": "string"}, "findings": {"$ref": "#/$defs/text"}, "impression": {"$ref": "#/$defs/text"}, "contrast": {"type": "string"}, "posture": {"type": "string"}, "protocol": {"type": "string"}, "device": {"$ref": "#/$defs/device"}, "order_id": {"$ref": "#/$defs/eid"}}}}}},
+        {"if": {"properties": {"type": {"enum": ["medication", "supplement"]}}}, "then": {"properties": {"data": {
+          "required": ["name", "action"], "additionalProperties": false,
+          "properties": {"name": {"$ref": "#/$defs/text"}, "ingredient": {"type": "string"}, "action": {"enum": ["start", "stop", "resume", "change", "taking"]}, "dose": {"type": "string"}, "frequency": {"type": "string"}, "route": {"type": "string"}, "reason": {"type": "string"}, "effect": {"type": "string"}}}}}},
+        {"if": {"properties": {"type": {"const": "condition"}}}, "then": {"properties": {"data": {
+          "required": ["name", "clinical_status"], "additionalProperties": false,
+          "properties": {"name": {"$ref": "#/$defs/text"}, "clinical_status": {"enum": ["confirmed", "suspected", "ruled_out", "resolved"]},
+            "codes": {"type": "array", "items": {"type": "object", "required": ["system", "code", "verified_by"], "additionalProperties": false, "properties": {"system": {"enum": ["KCD", "ICD-10", "ICD-11", "HPO", "SNOMED-CT"]}, "code": {"type": "string"}, "display": {"type": "string"}, "verified_by": {"$ref": "#/$defs/text"}}}}, "basis": {"type": "string"}}}}}},
+        {"if": {"properties": {"type": {"const": "allergy"}}}, "then": {"properties": {"data": {
+          "required": ["substance", "status"], "additionalProperties": false,
+          "properties": {"substance": {"$ref": "#/$defs/text"}, "status": {"enum": ["present", "absent", "suspected"]}, "reaction": {"type": "string"}, "severity": {"type": "string"}}}}}},
+        {"if": {"properties": {"type": {"enum": ["symptom", "symptom_episode"]}}}, "then": {"properties": {"data": {
+          "required": ["name"], "additionalProperties": false,
+          "properties": {"name": {"$ref": "#/$defs/text"}, "status": {"enum": ["present", "absent", "improved", "worsened", "resolved"]}, "severity_0_10": {"type": "integer", "minimum": 0, "maximum": 10}, "duration": {"type": "string"}, "frequency": {"type": "string"}, "triggers": {"type": "string"}, "relief": {"type": "string"}, "posture": {"type": "string"}, "associated": {"type": "array", "items": {"type": "string"}}, "site": {"type": "string"}, "hpo": {"type": "string", "pattern": "^HP:\\d{7}$"}}}}}},
+        {"if": {"properties": {"type": {"const": "clinician_statement"}}}, "then": {"properties": {"data": {
+          "required": ["statement"], "additionalProperties": false,
+          "properties": {"statement": {"$ref": "#/$defs/text"}, "department": {"type": "string"}, "topic": {"type": "string"}, "stance": {"enum": ["supports", "opposes", "uncertain"]}}}}}},
+        {"if": {"properties": {"type": {"const": "open_issue"}}}, "then": {"properties": {"data": {
+          "required": ["question", "status"], "additionalProperties": false,
+          "properties": {"question": {"$ref": "#/$defs/text"}, "status": {"enum": ["open", "resolved"]}, "resolution": {"type": "string"}, "topics": {"type": "array", "items": {"type": "string"}}}}}}},
+        {"if": {"properties": {"type": {"const": "profile"}}}, "then": {"properties": {"data": {
+          "additionalProperties": false,
+          "properties": {"birth_year": {"type": "integer", "minimum": 1880}, "sex": {"enum": ["female", "male", "other", "unknown"]}, "height_cm": {"$ref": "#/$defs/num"}, "blood_type": {"type": "string"}, "region": {"type": "string"}}}}}},
+        {"if": {"required": ["supersedes"]}, "then": {"required": ["change_reason"]}}
+      ]
+    }
+  }
+}

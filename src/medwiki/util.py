@@ -119,6 +119,14 @@ def precision_of(value: str) -> str:
     return {4: "year", 7: "month", 10: "day"}.get(len(value), "minute")
 
 
+def rounded_or_none(d, places: int = 4):
+    """표시용 반올림. 계산은 항상 Decimal 원값으로 한다."""
+    if d is None:
+        return None
+    from decimal import Decimal
+    return format(d.quantize(Decimal(1).scaleb(-places)).normalize(), "f")
+
+
 def norm_text(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip()
 

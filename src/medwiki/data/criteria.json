@@ -1,0 +1,335 @@
+{
+ "note": "진단 기준 문장을 그대로 옮긴 조건식이다. 결과는 기준과의 대조이며 진단이 아니다. 의료진 검토를 받지 않았다.",
+ "criteria": [
+  {
+   "id": "diabetes-ada-2025",
+   "name": "당뇨병 진단 기준(ADA 2025)",
+   "version": "1",
+   "condition": "diabetes-mellitus",
+   "expr": {
+    "any": [
+     {
+      "at_least": 2,
+      "of": [
+       {
+        "test": "hba1c",
+        "op": ">=",
+        "value": "6.5",
+        "unit": "%",
+        "label": "당화혈색소 6.5% 이상"
+       },
+       {
+        "test": "glucose_fasting",
+        "op": ">=",
+        "value": "126",
+        "unit": "mg/dL",
+        "label": "공복혈당 126 mg/dL 이상"
+       },
+       {
+        "fact": "ogtt_2h_ge_200",
+        "label": "경구당부하 2시간 혈당 200 mg/dL 이상"
+       },
+       {
+        "fact": "same_test_repeated_abnormal",
+        "label": "같은 검사를 다른 시점에 반복해 다시 기준 이상"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "test": "glucose_random",
+        "op": ">=",
+        "value": "200",
+        "unit": "mg/dL",
+        "label": "임의혈당 200 mg/dL 이상"
+       },
+       {
+        "fact": "classic_hyperglycemia_symptoms",
+        "label": "고혈당의 전형적 증상 또는 고혈당 위기"
+       }
+      ]
+     }
+    ]
+   },
+   "source": {
+    "title": "Standards of Care in Diabetes-2025, section 2",
+    "level": "guideline",
+    "quotes": [
+     {
+      "pmid": "39651986",
+      "where": "full_text",
+      "quote": "*In the absence of unequivocal hyperglycemia, diagnosis requires two abnormal results from different tests which may be obtained at the same time (e.g., A1C and FPG), or the same test at two different time points.",
+      "via": "dismech references_cache@800e4a3f"
+     },
+     {
+      "pmid": "39651986",
+      "where": "full_text",
+      "quote": "For example, if an individual meets the diabetes criterion of A1C (two results ≥6.5% [≥48 mmol/mol]) but not FPG (<126 mg/dL [<7.0 mmol/L]), that person should nevertheless be considered to have diabetes.",
+      "via": "dismech references_cache@800e4a3f"
+     },
+     {
+      "pmid": "39651986",
+      "where": "full_text",
+      "quote": "symptoms of hyperglycemia or hyperglycemic crisis plus random plasma glucose ≥200 mg/dL [≥11.1 mmol/L]",
+      "via": "dismech references_cache@800e4a3f"
+     }
+    ]
+   },
+   "unverified_parts": [
+    "경구당부하 2시간 200 mg/dL 기준은 표 안의 값이라 문장으로 대조하지 못함"
+   ],
+   "limits": [
+    "적혈구 수명이 달라지는 상태(빈혈, 수혈, 임신 등)에서는 당화혈색소가 맞지 않을 수 있다",
+    "'같은 검사 반복'은 사람이 두 결과를 보고 판단해 넣는다"
+   ]
+  },
+  {
+   "id": "pots-hrs-2015",
+   "name": "체위기립빈맥증후군(POTS) 특징(HRS 2015, 성인)",
+   "version": "1",
+   "condition": "postural-tachycardia-syndrome",
+   "expr": {
+    "all": [
+     {
+      "fact": "frequent_orthostatic_symptoms",
+      "label": "서 있을 때 자주 나타나는 증상"
+     },
+     {
+      "test": "orthostatic_hr_increase",
+      "op": ">=",
+      "value": "30",
+      "unit": "/min",
+      "label": "기립 시 심박수 30회/분 이상 증가"
+     },
+     {
+      "not": {
+       "test": "orthostatic_sbp_drop",
+       "op": ">",
+       "value": "20",
+       "unit": "mm[Hg]",
+       "label": "기립 시 수축기혈압 20 mmHg 초과 감소"
+      }
+     }
+    ]
+   },
+   "source": {
+    "title": "2015 Heart Rhythm Society expert consensus statement",
+    "level": "consensus",
+    "quotes": [
+     {
+      "pmid": "25980576",
+      "where": "full_text",
+      "quote": "(2) an increase in heart rate of ≥30 bpm when moving from a recumbent to a standing position held for more than 30 seconds (or ≥40 bpm in individuals 12 to 19 years of age); and (3) the absence of orthostatic hypotension (>20 mm Hg drop in systolic blood pressure).",
+      "via": "dismech references_cache@800e4a3f"
+     }
+    ]
+   },
+   "unverified_parts": [],
+   "limits": [
+    "12~19세는 40회/분 이상이라 이 식을 쓰면 안 된다",
+    "누웠다 일어나 30초 넘게 선 상태의 측정값이어야 한다",
+    "탈수, 빈혈, 갑상선 이상, 약물 등 다른 원인을 먼저 살펴야 하며 이 식은 그것을 확인하지 않는다"
+   ]
+  },
+  {
+   "id": "orthostatic-hypotension",
+   "name": "기립성 저혈압 정의",
+   "version": "1",
+   "condition": "orthostatic-hypotension",
+   "expr": {
+    "any": [
+     {
+      "test": "orthostatic_sbp_drop",
+      "op": ">=",
+      "value": "20",
+      "unit": "mm[Hg]",
+      "label": "기립 시 수축기혈압 20 mmHg 이상 감소"
+     },
+     {
+      "test": "orthostatic_dbp_drop",
+      "op": ">=",
+      "value": "10",
+      "unit": "mm[Hg]",
+      "label": "기립 시 이완기혈압 10 mmHg 이상 감소"
+     }
+    ]
+   },
+   "source": {
+    "title": "Pharmacological Interventions for Orthostatic Hypotension: A Systematic Review",
+    "level": "systematic_review",
+    "quotes": [
+     {
+      "pmid": "40951129",
+      "where": "full_text",
+      "quote": "Orthostatic hypotension (OH), defined as a sustained drop in systolic (≥20 mmHg) or diastolic (≥10 mmHg) blood pressure upon standing",
+      "via": "dismech references_cache@800e4a3f"
+     }
+    ]
+   },
+   "unverified_parts": [],
+   "limits": [
+    "기립 후 3분 안에 지속되는 감소여야 한다. 한 번의 측정으로 지속 여부를 알 수 없다",
+    "정상이라고 해서 지연성 기립성 저혈압이 배제되지는 않는다"
+   ]
+  },
+  {
+   "id": "metabolic-syndrome",
+   "name": "대사증후군 구성 요소(5개 중 3개)",
+   "version": "1",
+   "condition": "metabolic-syndrome",
+   "expr": {
+    "at_least": 3,
+    "of": [
+     {
+      "fact": "waist_above_regional_cutoff",
+      "label": "허리둘레가 해당 인구집단 기준 이상"
+     },
+     {
+      "test": "triglyceride",
+      "op": ">=",
+      "value": "150",
+      "unit": "mg/dL",
+      "label": "중성지방 150 mg/dL 이상"
+     },
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "fact": "female",
+          "label": "여성"
+         },
+         {
+          "test": "hdl_cholesterol",
+          "op": "<",
+          "value": "50",
+          "unit": "mg/dL",
+          "label": "HDL 50 mg/dL 미만(여성)"
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "fact": "male",
+          "label": "남성"
+         },
+         {
+          "test": "hdl_cholesterol",
+          "op": "<",
+          "value": "40",
+          "unit": "mg/dL",
+          "label": "HDL 40 mg/dL 미만(남성)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "test": "sbp",
+        "op": ">=",
+        "value": "130",
+        "unit": "mm[Hg]",
+        "label": "수축기혈압 130 mmHg 이상"
+       },
+       {
+        "test": "dbp",
+        "op": ">=",
+        "value": "85",
+        "unit": "mm[Hg]",
+        "label": "이완기혈압 85 mmHg 이상"
+       }
+      ]
+     },
+     {
+      "test": "glucose_fasting",
+      "op": ">=",
+      "value": "100",
+      "unit": "mg/dL",
+      "label": "공복혈당 100 mg/dL 이상"
+     }
+    ]
+   },
+   "source": {
+    "title": "Harmonizing the metabolic syndrome (2009) 및 NCEP ATP III 기준을 인용한 연구",
+    "level": "consensus",
+    "quotes": [
+     {
+      "pmid": "19805654",
+      "where": "abstract",
+      "quote": "Three abnormal findings out of 5 would qualify a person for the metabolic syndrome.",
+      "via": "dismech references_cache@800e4a3f"
+     },
+     {
+      "pmid": "19805654",
+      "where": "abstract",
+      "quote": "In the interim, national or regional cut points for waist circumference can be used.",
+      "via": "dismech references_cache@800e4a3f"
+     },
+     {
+      "pmid": "34223261",
+      "where": "full_text",
+      "quote": "[2] hypertension (systolic blood pressure ≥130 mmHg and/or diastolic blood pressure ≥85 mmHg); [3] elevated fasting triglycerides (≥150 mg/dL); [4] elevated fasting glucose (≥100 mg/dL); and [5] low fasting HDL-C (<50 mg/dL)",
+      "via": "dismech references_cache@800e4a3f"
+     }
+    ]
+   },
+   "unverified_parts": [
+    "남성 HDL 40 mg/dL 미만 기준의 원문 문장",
+    "한국인 허리둘레 기준의 원문 문장",
+    "약물 치료 중인 경우를 이상 소견으로 세는 규칙"
+   ],
+   "limits": [
+    "혈압·혈당·지질 약을 먹고 있으면 이 식의 결과가 실제보다 낮게 나올 수 있다"
+   ]
+  },
+  {
+   "id": "restless-legs-core",
+   "name": "하지불안증후군의 핵심 특징",
+   "version": "1",
+   "condition": "restless-legs-syndrome",
+   "expr": {
+    "all": [
+     {
+      "fact": "urge_to_move",
+      "label": "다리를 움직이고 싶은 충동"
+     },
+     {
+      "fact": "worse_at_rest",
+      "label": "쉴 때 나타나거나 심해짐"
+     },
+     {
+      "fact": "evening_or_night",
+      "label": "저녁이나 밤에 나타남"
+     },
+     {
+      "fact": "relieved_by_movement",
+      "label": "움직이면 사라지거나 나아짐"
+     }
+    ]
+   },
+   "source": {
+    "title": "Restless legs syndrome, Nat Rev Dis Primers 2021",
+    "level": "review",
+    "quotes": [
+     {
+      "pmid": "34732752",
+      "where": "abstract",
+      "quote": "characterized by an urge to move that appears during rest or is exacerbated by rest, that occurs in the evening or night and that disappears during movement or is improved by movement",
+      "via": "dismech references_cache@800e4a3f"
+     }
+    ]
+   },
+   "unverified_parts": [
+    "다른 질환으로 설명되지 않아야 한다는 조건의 원문 문장"
+   ],
+   "limits": [
+    "다리 경련, 정맥 질환, 말초신경병증 등 비슷한 증상을 구별하는 조건은 이 식에 없다",
+    "철 결핍 여부는 따로 확인해야 한다"
+   ]
+  }
+ ]
+}
