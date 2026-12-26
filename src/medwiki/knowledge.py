@@ -55,6 +55,8 @@ class GithubSource:
     def __init__(self, repository, ref="main", timeout=20):
         if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository or ""):
             raise MedwikiError("patient.json의 medical_wiki.repository를 '소유자/저장소' 형식으로 적어 주세요")
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_./-]*", ref or ""):
+            raise MedwikiError("patient.json의 medical_wiki.ref에 브랜치나 태그 이름을 적어 주세요")
         self.repository, self.ref, self.timeout = repository, ref, timeout
 
     def _open(self, url):
@@ -62,12 +64,15 @@ class GithubSource:
         try:
             with urllib.request.urlopen(req, timeout=self.timeout) as f:
                 return f.read(20_000_000)
+        except urllib.error.HTTPError as e:
+            why = f"'{self.ref}' 판에 그 파일이 없거나 저장소가 공개가 아님(404)" if e.code == 404 else f"HTTP {e.code}"
+            raise Offline(f"공용 저장소에서 받지 못함: {why}") from e
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             raise Offline(f"공용 저장소에 접근하지 못함: {getattr(e, 'reason', e)}") from e
 
     def commit(self):
         try:
-            r = subprocess.run(["git", "ls-remote", f"https://github.com/{self.repository}", self.ref, f"refs/heads/{self.ref}"], capture_output=True, text=True, timeout=self.timeout, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+            r = subprocess.run(["git", "ls-remote", f"https://github.com/{self.repository}", f"refs/heads/{self.ref}", f"refs/tags/{self.ref}"], capture_output=True, text=True, timeout=self.timeout, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
             if r.returncode == 0 and r.stdout.strip():
                 return r.stdout.split()[0]
         except (OSError, subprocess.TimeoutExpired):
@@ -312,7 +317,27 @@ def status(r: Repo) -> dict:
 
 
 def cached_docs(r: Repo) -> list[dict]:
-    return [read_json(p) for p in sorted((r.root / "knowledge-cache").glob("*.json")) if not p.name.startswith("_")]
+    """잠금 파일에 있고 해시가 맞는 사본만 쓴다. 공용 저장소에서 사라졌거나 손상된 문서는 폴더에 남아 있어도 쓰지 않는다."""
+    out = []
+    for d in read_json(r.root / "knowledge.lock.json", {}).get("docs", []):
+        p = r.root / f"knowledge-cache/{d['id']}.json"
+        if SAFE_ID.match(d["id"]) and p.exists():
+            raw = p.read_bytes()
+            if sha256(raw) == d["sha256"]:
+                out.append(json.loads(raw))
+    return out
+
+
+def find_device(registry: dict, device: dict) -> list[dict]:
+    """기록의 장비 이름과 공용 장비 목록을 잇는다. 모델이 맞는지 이름만 비슷한지 구분해서 알린다."""
+    model, text = norm(device.get("model")), " ".join(device.get(k) or "" for k in ("manufacturer", "name", "model"))
+    out = []
+    for x in registry.get("devices", []):
+        exact = bool(model) and any(norm(m).replace(" ", "") == model.replace(" ", "") for m in x.get("models", []))
+        if exact or any(term_hit(t, text) for t in [x["name"], *x.get("aliases", []), *x.get("models", [])]):
+            out.append({"id": x["id"], "name": x["name"], "match": "모델 일치" if exact else "이름만 비슷함(모델 확인 필요)", "doc": x.get("doc"), "verification": x["verification"]["status"], "checked_on": x["verification"].get("checked_on"),
+                        "limits": x.get("limits", []), "urls": x["verification"].get("evidence_urls", [])})
+    return sorted(out, key=lambda d: d["match"] != "모델 일치")
 
 
 def candidate(r: Repo, topic: str) -> dict:

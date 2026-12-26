@@ -144,7 +144,21 @@ def ask(r: Repo, q: str, budget: int = 30) -> dict:
             "conflicts": [b for b in _conflicts(r)], "hypotheses": [{"id": h["id"], "title": h["title"], "status": h["status"]} for h in hypotheses(r) if h["status"] != "closed"],
             "pending_tests": [brief(r.all_events[i]) for i, s in order_status(r).items() if s == "planned" and i in r.all_events and r.state(i) == "active"],
             "needs": need, "external_query": {"text": query, "removed": removed, "rule": "외부 검색에는 이 문구만 쓰고, 기록의 내용이나 증상 조합을 덧붙이지 말 것"},
+            "devices": devices(r, [x for i in items if (x := r.all_events[i["id"]])["type"] in ("test_result", "imaging_report")]) if "comparability" in intents else [],
             "knowledge_commit": lock.get("commit"), "ledger_head": r.head}
+
+
+def devices(r: Repo, evs: list[dict], registry: dict | None = None) -> list[dict]:
+    """검사에 쓰인 장비마다 공용 장비 정보를 붙인다. 적혀 있지 않으면 '장비 미상'으로 남긴다."""
+    reg = registry if registry is not None else read_json(r.root / "knowledge-cache/_registry.json", {"devices": []})
+    out: dict = {}
+    for e in evs:
+        d = e["data"].get("device") or {"status": "unknown"}
+        name = " ".join(d[k] for k in ("manufacturer", "name", "model") if d.get(k)) if d["status"] != "unknown" else ""
+        x = out.setdefault((d["status"], name), {"device": name or "장비 미상", "status": {"confirmed": "확인됨", "uncertain": "불확실", "unknown": "미확인"}[d["status"]], "events": [],
+                                                  "public_info": knowledge.find_device(reg, d) if name else []})
+        x["events"].append(e["id"])
+    return list(out.values())
 
 
 def _conflicts(r: Repo):

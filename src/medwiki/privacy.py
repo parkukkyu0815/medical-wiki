@@ -46,20 +46,21 @@ def scan_text(text: str, terms=()) -> list[tuple[int, str]]:
 
 
 def scan_tree(root: Path) -> list[Finding]:
-    terms, out, count = private_terms(), [], 0
+    terms, out, count, unread = private_terms(), [], 0, 0
     for p in sorted(Path(root).rglob("*")):
         rel = p.relative_to(root)
         if not p.is_file() or SKIP_DIR & set(rel.parts):
             continue
+        out += [Finding("13-privacy", FAIL, "비공개 단어가 파일 이름에 있음", str(rel)) for t in terms if t.lower() in str(rel).lower()]
         try:
             text = p.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError):
+            unread += 1
             continue
         count += 1
         out += [Finding("13-privacy", FAIL, f"{kind} 의심", f"{rel}:{n}") for n, kind in scan_text(text, terms)]
-        out += [Finding("13-privacy", FAIL, "비공개 단어가 파일 이름에 있음", str(rel)) for t in terms if t.lower() in str(rel).lower()]
     out += structure_findings(root)
-    return out or [Finding("13-privacy", PASS, f"파일 {count}개에서 민감정보 형식을 찾지 못함(비공개 단어 {len(terms)}개 포함 검사)")]
+    return out or [Finding("13-privacy", PASS, f"파일 {count}개에서 민감정보 형식을 찾지 못함(비공개 단어 {len(terms)}개 포함 검사, 글자가 아닌 파일 {unread}개는 이름만 확인)")]
 
 
 def structure_findings(root: Path) -> list[Finding]:
@@ -91,6 +92,7 @@ def scan_history(root: Path) -> list[Finding]:
     for n, kind in scan_text(git("log", "--all", "--format=%H%n%an%n%ae%n%cn%n%ce%n%B").stdout.decode("utf-8", "replace"), terms):
         out.append(Finding("13-privacy", FAIL, f"커밋 정보에 {kind} 의심", f"git log 출력 {n}번째 줄"))
     objs = dict(l.split(" ", 1) for l in git("rev-list", "--all", "--objects").stdout.decode("utf-8", "replace").splitlines() if " " in l)
+    out += [Finding("13-privacy", FAIL, "이력의 파일 이름에 비공개 단어가 있음", oid[:10]) for oid, name in objs.items() for t in terms if t.lower() in name.lower()]
     raw = git("cat-file", "--batch", inp="\n".join(objs).encode()).stdout
     i = blobs = skipped = 0
     while i < len(raw):

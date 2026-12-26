@@ -51,8 +51,12 @@ def esearch(http, term: str, start: str, end: str, cap=500) -> list[str]:
         if not r["idlist"]:
             break
         ids += r["idlist"]
-    if total and total > cap:
-        raise MedwikiError(f"결과 {total}건이 한도 {cap}건을 넘음. 검색식을 좁히거나 기간을 나누세요")
+    if total and total > cap:  # 오래 멈췄다가 다시 돌 때도 빠진 기간을 메울 수 있게 기간을 반으로 나눈다
+        a, b = date.fromisoformat(start), date.fromisoformat(end)
+        if a >= b:
+            raise MedwikiError(f"하루 결과 {total}건이 한도 {cap}건을 넘음. 검색식을 좁히세요")
+        mid = a + (b - a) // 2
+        return list(dict.fromkeys(esearch(http, term, start, mid.isoformat(), cap) + esearch(http, term, (mid + timedelta(days=1)).isoformat(), end, cap)))
     return ids
 
 
@@ -144,7 +148,11 @@ class Library:
             st = self.state["topics"].setdefault(t["id"], {})
             start = (date.fromisoformat(st["last_success"]) - timedelta(days=OVERLAP) if st.get("last_success") else date.fromisoformat(today()) - timedelta(days=first_days)).isoformat()
             try:
-                ids = [i for i in esearch(http, t["query"], start, today()) if i not in known]
+                hits = esearch(http, t["query"], start, today())
+                for i in set(hits) & set(known):
+                    if t["id"] not in known[i].setdefault("topics", []):
+                        known[i]["topics"].append(t["id"])
+                ids = [i for i in hits if i not in known]
                 arts = efetch(http, ids) if ids else []
             except (MedwikiError, ET.ParseError, ValueError, KeyError) as e:
                 st["last_error"] = {"at": now_iso(), "error": str(e)[:200]}

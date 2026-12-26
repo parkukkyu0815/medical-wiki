@@ -4,8 +4,8 @@ import re
 import shutil
 from pathlib import Path
 
-from . import textsource, units, validate
-from .store import Repo, normalize_event, source_id
+from . import minischema, textsource, units, validate
+from .store import SCHEMA, Repo, normalize_event, source_id
 from .util import FAIL, MedwikiError, sha256
 
 
@@ -62,7 +62,8 @@ def prepare(r: Repo, batch: dict) -> tuple[list, dict]:
         ev = normalize_event(ev)
         if ev["id"] in known_ev:
             state = r.state(ev["id"]) if ev["id"] in r.all_events else "이 묶음 안"
-            skipped.append({"what": "event", "id": ev["id"], "why": f"같은 내용이 이미 있음({state})"})
+            hint = {"retracted": ". 철회된 기록이다. 되살리려면 supersedes에 이 번호를 적은 새 사건을 넣는다", "superseded": ". 이미 정정된 기록이다. 되돌리려면 supersedes에 지금 유효한 사건 번호를 적는다"}.get(state, "")
+            skipped.append({"what": "event", "id": ev["id"], "why": f"같은 내용이 이미 있음({state}){hint}"})
             continue
         known_ev.add(ev["id"])
         items.append(("event", ev))
@@ -81,6 +82,8 @@ def commit_items(r: Repo, items, info, by, dry_run=False) -> dict:
     # 아직 복사하지 않은 원본도 대조할 수 있게 먼저 복사하되, 거부되면 되돌린다.
     placed = []
     for file, s in info["copies"]:
+        if minischema.errors(s, minischema.subschema(SCHEMA, "source")):
+            continue  # 형식이 틀린 출처는 복사하지 않는다(번호가 폴더 밖을 가리킬 수 있다). 아래 구조 검증에서 거부된다
         dst = r.originals_dir() / f"{s['id']}.{s['ext']}"
         if not dst.exists():
             dst.parent.mkdir(parents=True, exist_ok=True)
@@ -106,8 +109,9 @@ def commit_items(r: Repo, items, info, by, dry_run=False) -> dict:
                 p.unlink(missing_ok=True)
 
 
-ROW = re.compile(r"^\s*(?P<name>[^\d\s][^\n]*?)\s{1,}(?P<cmp>[<>≤≥]=?)?\s*(?P<val>-?\d[\d,]*(?:\.\d+)?)\s*(?P<flag>[HL▲▼↑↓])?\s+(?P<rest>.*)$")
+ROW = re.compile(r"^\s*(?:\d{1,3}[.)]?\s+)?(?P<name>(?=[^\s]*[^\W\d_])\S[^\n]*?)\s{1,}(?P<cmp>[<>≤≥]=?)?\s*(?P<val>-?\d[\d,]*(?:\.\d+)?)\s*(?P<flag>[HL▲▼↑↓])?\s+(?P<rest>.*)$")
 RANGE = re.compile(r"(?P<low>\d+(?:\.\d+)?)\s*[-~–]\s*(?P<high>\d+(?:\.\d+)?)|(?P<op>[<>≤≥]|미만|이하)\s*(?P<bound>\d+(?:\.\d+)?)")
+HAS_RESULT = re.compile(r"\d\s*(?:%|㎎|[a-zA-Zμµ]{1,5}/|mmHg)|음성|양성|검출|\b(?:negative|positive|trace|reactive)\b|[(\s][+±-][)\s]*$", re.I)
 CMP = {"≤": "<=", "≥": ">="}
 
 
@@ -118,6 +122,8 @@ def draft_from_text(pages: list[str]) -> tuple[list[dict], list[str]]:
         for line in page.splitlines():
             m = ROW.match(line)
             if not m:
+                if HAS_RESULT.search(line):  # 숫자 결과로 읽지 못했지만 결과로 보이는 줄. 말없이 버리지 않는다
+                    unsure.append(f"{pno}쪽(직접 옮겨야 함): {line.strip()}")
                 continue
             name = re.sub(r"\s{2,}.*", "", m["name"]).strip(" :|")
             key = units.find_test(name)

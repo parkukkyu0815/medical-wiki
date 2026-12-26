@@ -47,8 +47,14 @@ def summarize(path) -> dict:
     if b"<!ENTITY" in head:  # 내보내기 파일의 DTD에는 ENTITY가 없다
         raise MedwikiError("XML에 ENTITY 선언이 있어 읽지 않습니다")
     with _open(Path(path)) as f:
-        for _, el in ET.iterparse(f, events=("end",)):
-            if el.tag == "Record":
+        depth, root = 0, None
+        for ev, el in ET.iterparse(f, events=("start", "end")):
+            root = el if root is None else root
+            if el.tag == "Correlation":  # 혈압 묶음 안의 기록은 바깥에 한 번 더 나온다. 두 번 세지 않는다
+                depth += 1 if ev == "start" else -1
+            if ev == "start":
+                continue
+            if el.tag == "Record" and not depth:
                 k = KINDS.get(el.get("type"))
                 if k:
                     name, _, _ = k
@@ -63,7 +69,7 @@ def summarize(path) -> dict:
                             if name == "spo2" and v <= 1:
                                 v *= 100
                             days[(el.get("startDate", "")[:10], name, el.get("sourceName", "?"))].append(v)
-                el.clear()
+                root.clear()  # 큰 내보내기 파일에서도 메모리가 늘지 않게 읽은 항목을 버린다
             elif el.tag == "Electrocardiogram":
                 ecg += 1
     rows, label = [], _device_names({k[2] for k in days})

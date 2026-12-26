@@ -82,6 +82,7 @@ def build_parser():
     c("summary", "전체·기간·증상 요약", o("--from", dest="start"), o("--to", dest="end"), o("--word"))
     c("compare", "검사 비교", o("--test"), o("--date"), o("--json", action="store_true"))
     c("chart", "검사 추세 그림(SVG)", o("--test", required=True), o("--out", required=True))
+    c("device", "기록의 장비를 공용 장비 정보와 잇기", o("text", nargs="?", help="장비 이름. 비우면 기록에 있는 장비 모두"), o("--knowledge"))
     c("med-effect", "약 복용 전후 나란히 보기", o("name"), o("--days", type=int, default=90))
     c("ask", "질문에 필요한 기록과 지식 찾기", o("question"), o("--budget", type=int, default=30))
     c("missing", "비어 있거나 끝나지 않은 것")
@@ -155,8 +156,17 @@ def run(a) -> int:
         except MedwikiError:
             r = None
         reg, idx = load_registry(r, a)
+        if not reg["hospitals"]:
+            raise MedwikiError("병원·의료진 목록을 아직 받지 않았습니다. 먼저 knowledge sync를 실행하거나 --knowledge로 공용 저장소 폴더를 지정하세요")
         m = match.match(reg, idx, a.question, a.hospital, a.region, limit=a.limit)
         out(m if a.json else match.to_markdown(m)); return 0
+    if a.cmd == "device" and a.text:
+        try:
+            r = find_repo(a.repo)
+        except MedwikiError:
+            r = None
+        found = knowledge.find_device(load_registry(r, a)[0], {"name": a.text})
+        out(found or {"found": False, "message": "공용 장비 목록에 없습니다. 미확인으로 두고 병원이나 제조사에 확인하세요"}); return 0
     if a.cmd == "knowledge" and a.sub == "search" and a.knowledge:
         out(knowledge.search(read_json(Path(a.knowledge) / "dist/index.json"), a.text)); return 0
     if a.cmd == "criteria" and not a.id:
@@ -204,6 +214,8 @@ def run(a) -> int:
             print("\n차이는 프로그램이 계산했습니다. '직접 비교 부적절'은 조건이 달라 몸의 변화로 보기 어렵다는 뜻입니다.")
     elif a.cmd == "chart":
         write_text(a.out, compare.svg(r, a.test)); out({"file": a.out})
+    elif a.cmd == "device":
+        out(retrieve.devices(r, r.events("test_result", "imaging_report"), load_registry(r, a)[0]))
     elif a.cmd == "med-effect":
         out(reports.med_effect(r, a.name, a.days))
     elif a.cmd == "ask":

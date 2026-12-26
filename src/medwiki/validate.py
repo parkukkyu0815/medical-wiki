@@ -412,9 +412,9 @@ def _evidence(r: Repo):
 
 
 def _cached_claims(r: Repo) -> dict:
+    from .knowledge import cached_docs
     out = {}
-    for p in sorted((r.root / "knowledge-cache").glob("*.json")):
-        d = read_json(p)
+    for d in cached_docs(r):
         for c in d.get("claims", []):
             if c.get("pmid"):
                 out[(d["id"], c["id"])] = c
@@ -513,6 +513,8 @@ def privacy_layer(r: Repo):
         out.append(_f("13-privacy", UNVERIFIED, "Git 저장소가 아니어서 원본의 커밋 여부를 확인하지 못함"))
     else:
         out += [_f("13-privacy", FAIL, "원본 의료 문서가 Git에 올라가 있음", f) for f in g.stdout.splitlines() if not f.endswith(("README.md", ".gitkeep"))]
+    if r.entries and not (r.config.get("consent") or {}).get("confirmed"):
+        out.append(_f("13-privacy", WARNING, "당사자 동의를 확인한 기록이 없음. 동의를 받은 뒤 patient.json의 consent를 채울 것", "patient.json"))
     if not out:
         out.append(_f("13-privacy", PASS, "원장과 Git 추적 파일에서 식별정보를 찾지 못함"))
     return out

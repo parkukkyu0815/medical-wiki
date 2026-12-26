@@ -27,6 +27,9 @@ class Box:
     def __init__(self, base, pid):
         self.root = base / pid
         subprocess.run([sys.executable, str(ROOT / "scripts/new_personal_repo.py"), "--patient-id", pid, "--out", str(self.root), "--wiki-repository", "example/medical-wiki"], check=True, capture_output=True)
+        cfg = json.loads((self.root / "patient.json").read_text(encoding="utf-8"))
+        cfg["consent"] = {"confirmed": True, "confirmed_on": "2026-01-02", "note": "합성 환자"}
+        (self.root / "patient.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
         self.git("init", "-q")
         self.commit("저장소 시작")
 

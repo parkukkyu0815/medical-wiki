@@ -24,6 +24,9 @@ def git(root, *a):
 def make_repo(root: Path, pid: str) -> Repo:
     """생성 스크립트를 실제로 실행해 만든다."""
     subprocess.run([sys.executable, str(ROOT / "scripts/new_personal_repo.py"), "--patient-id", pid, "--out", str(root), "--wiki-repository", "example/medical-wiki"], check=True, capture_output=True)
+    cfg = json.loads((root / "patient.json").read_text(encoding="utf-8"))
+    cfg["consent"] = {"confirmed": True, "confirmed_on": "2026-01-02", "note": "합성 환자"}
+    (root / "patient.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
     git(root, "init", "-q")
     commit(root)
     return Repo(root)
