@@ -1,0 +1,10 @@
+name = "medwiki_formal"
+version = "0.1.0"
+defaultTargets = ["MedWiki", "truthtable"]
+
+[[lean_lib]]
+name = "MedWiki"
+
+[[lean_exe]]
+name = "truthtable"
+root = "Main"

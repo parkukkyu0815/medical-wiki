@@ -246,6 +246,16 @@ def _nkey(s: str) -> str:
     return re.sub(r"[\s\-_()]", "", s or "").lower()
 
 
+def exclusive_ok(statuses) -> bool:
+    """확진과 배제는 함께 유효할 수 없다. formal/MedWiki/Record.lean의 consistent와 같다."""
+    return not {"confirmed", "ruled_out"} <= set(statuses)
+
+
+def accepts_result(order_state: str) -> bool:
+    """취소된 검사에는 결과를 붙일 수 없다. formal/MedWiki/Record.lean의 acceptsResult와 같다."""
+    return order_state != "cancelled"
+
+
 def logic(r: Repo):
     out, evs = [], r.events()
     all_ev, gone = r.all_events, r.superseded
@@ -269,7 +279,7 @@ def logic(r: Repo):
             same[(d.get("test_key") or _nkey(d["name"]), event_date(ev), ev.get("institution", ""), d.get("posture", ""), d.get("specimen", ""))].append(ev)
     for name, xs in cond.items():
         st = {x["data"]["clinical_status"] for x in xs}
-        if {"confirmed", "ruled_out"} <= st or {"confirmed", "suspected"} <= st and len({event_date(x) for x in xs}) == 1:
+        if not exclusive_ok(st) or {"confirmed", "suspected"} <= st and len({event_date(x) for x in xs}) == 1:
             out.append(_f("07-logic", HUMAN, f"'{xs[0]['data']['name']}'에 서로 배타적인 상태({', '.join(sorted(st))})가 함께 유효함", xs[-1]["id"]))
         for x in xs:
             if x["data"]["clinical_status"] == "confirmed" and x["assertion"] in ("patient_experience", "unconfirmed"):
@@ -327,7 +337,7 @@ def relations(r: Repo):
             continue
         if oid not in evs or evs[oid]["type"] != "test_order":
             out.append(_f("08-relations", FAIL, "연결된 검사 일정이 없음", ev["id"]))
-        elif orders.get(oid) == "cancelled":
+        elif not accepts_result(orders.get(oid, "planned")):
             out.append(_f("08-relations", FAIL, "취소된 검사에 결과가 연결됨", ev["id"]))
         else:
             out.append(_f("08-relations", PASS, "검사 일정과 결과 연결 확인", ev["id"]))
