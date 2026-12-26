@@ -1,0 +1,151 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Heart Rhythm",
+    "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+    "year": "2015"
+   },
+   "id": "c1",
+   "level": "consensus",
+   "pmid": "25980576",
+   "quote": "Syncope is defined as a transient loss of consciousness, associated with an inability to maintain postural tone, rapid and spontaneous recovery",
+   "section": "정의와 진단 기준",
+   "status": "verified",
+   "text": "실신은 자세를 유지하지 못하며 잠시 의식을 잃었다가 저절로 빠르게 회복되고, 뇌전증 발작 같은 다른 원인의 특징이 없는 상태다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Heart Rhythm",
+    "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+    "year": "2015"
+   },
+   "id": "c2",
+   "level": "consensus",
+   "pmid": "25980576",
+   "quote": "Vasovagal syncope is a syncope syndrome that usually (1) occurs with an upright posture held for more than 30 seconds or with exposure to emotional stress, pain, or medical settings; (2) features diaphoresis, warmth, nausea, and pallor",
+   "section": "정의와 진단 기준",
+   "status": "verified",
+   "text": "미주신경성 실신은 대개 30초 넘게 서 있거나 감정적 스트레스, 통증, 의료 환경에 놓였을 때 생기고 식은땀, 열감, 메스꺼움, 창백이 함께 온다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "id": "c3",
+   "section": "기록하면 도움이 되는 것",
+   "status": "unverified",
+   "text": "쓰러지기 전 자세와 상황, 전조 증상, 의식을 잃은 시간, 목격자가 본 모습(떨림, 안색, 맥박), 회복 뒤 상태."
+  },
+  {
+   "id": "c4",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "심전도와 기립 혈압이 기본이며, 상황에 따라 심초음파, 장시간 심전도, 기립경사검사를 고려한다."
+  },
+  {
+   "id": "c5",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "검사 당시 증상이 없으면 심전도가 정상이어도 부정맥이 배제되지 않는다."
+  },
+  {
+   "id": "c6",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "운동 중이거나 누워 있을 때의 실신, 두근거림이나 가슴 통증 뒤의 실신, 가족 중 젊은 나이의 돌연사가 있으면 심장 원인을 먼저 확인해야 한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [
+  "HP:0012668"
+ ],
+ "id": "vasovagal-syncope",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "postural-tachycardia-syndrome",
+  "orthostatic-hypotension",
+  "atrial-fibrillation"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "심전도와 기립 혈압이 기본이며, 상황에 따라 심초음파, 장시간 심전도, 기립경사검사를 고려한다."
+   },
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "검사 당시 증상이 없으면 심전도가 정상이어도 부정맥이 배제되지 않는다."
+   }
+  ],
+  "기록하면 도움이 되는 것": [
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "쓰러지기 전 자세와 상황, 전조 증상, 의식을 잃은 시간, 목격자가 본 모습(떨림, 안색, 맥박), 회복 뒤 상태."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "운동 중이거나 누워 있을 때의 실신, 두근거림이나 가슴 통증 뒤의 실신, 가족 중 젊은 나이의 돌연사가 있으면 심장 원인을 먼저 확인해야 한다."
+   }
+  ],
+  "정의와 진단 기준": [
+   {
+    "id": "c1",
+    "level": "consensus",
+    "pmid": "25980576",
+    "status": "verified",
+    "text": "실신은 자세를 유지하지 못하며 잠시 의식을 잃었다가 저절로 빠르게 회복되고, 뇌전증 발작 같은 다른 원인의 특징이 없는 상태다.",
+    "where": "full_text"
+   },
+   {
+    "id": "c2",
+    "level": "consensus",
+    "pmid": "25980576",
+    "status": "verified",
+    "text": "미주신경성 실신은 대개 30초 넘게 서 있거나 감정적 스트레스, 통증, 의료 환경에 놓였을 때 생기고 식은땀, 열감, 메스꺼움, 창백이 함께 온다.",
+    "where": "full_text"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "부정맥"
+  },
+  {
+   "dept": "신경과"
+  }
+ ],
+ "terms": [
+  "실신",
+  "기절",
+  "미주신경성 실신",
+  "혈관미주신경성 실신",
+  "syncope",
+  "vasovagal syncope",
+  "의식 소실"
+ ],
+ "test_keys": [
+  "heart_rate",
+  "sbp"
+ ],
+ "title": "실신과 미주신경성 실신",
+ "title_en": "Syncope and vasovagal syncope",
+ "version": "1"
+}

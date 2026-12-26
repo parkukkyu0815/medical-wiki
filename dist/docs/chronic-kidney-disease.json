@@ -1,0 +1,99 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "정의와 진단 기준",
+   "status": "unverified",
+   "text": "신장 손상이나 추정사구체여과율 60 미만이 3개월 이상 이어질 때를 말한다. 한 번의 검사로는 급성 변화와 구별할 수 없다."
+  },
+  {
+   "id": "c2",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "크레아티닌은 근육량, 고기 섭취, 일부 약물의 영향을 받는다."
+  },
+  {
+   "id": "c3",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "추정사구체여과율은 계산식이 다르면 값이 달라지므로 다른 병원 결과와 비교할 때 계산식을 확인한다."
+  },
+  {
+   "id": "c4",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "소변이 거의 나오지 않거나, 심한 부종·숨참, 근력 저하와 맥박 이상이 함께 있으면 바로 진료받는다."
+  }
+ ],
+ "criteria": [],
+ "domain": "신장",
+ "hpo": [],
+ "id": "chronic-kidney-disease",
+ "kind": "disease",
+ "links": [
+  {
+   "title": "KDIGO 2024 만성콩팥병 진료지침(원문 링크)",
+   "url": "https://doi.org/10.1016/j.kint.2023.10.018"
+  }
+ ],
+ "related": [
+  "hypertension",
+  "diabetes-mellitus"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "draft"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c2",
+    "status": "unverified",
+    "text": "크레아티닌은 근육량, 고기 섭취, 일부 약물의 영향을 받는다."
+   },
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "추정사구체여과율은 계산식이 다르면 값이 달라지므로 다른 병원 결과와 비교할 때 계산식을 확인한다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "소변이 거의 나오지 않거나, 심한 부종·숨참, 근력 저하와 맥박 이상이 함께 있으면 바로 진료받는다."
+   }
+  ],
+  "정의와 진단 기준": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "신장 손상이나 추정사구체여과율 60 미만이 3개월 이상 이어질 때를 말한다. 한 번의 검사로는 급성 변화와 구별할 수 없다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "신장내과"
+  }
+ ],
+ "terms": [
+  "만성 신장질환",
+  "만성신부전",
+  "신기능 저하",
+  "단백뇨",
+  "알부민뇨",
+  "CKD"
+ ],
+ "test_keys": [
+  "creatinine",
+  "egfr",
+  "urine_acr",
+  "bun",
+  "potassium"
+ ],
+ "title": "만성콩팥병",
+ "title_en": "Chronic kidney disease",
+ "version": "1"
+}

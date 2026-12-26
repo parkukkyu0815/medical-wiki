@@ -1,0 +1,181 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Cardiovasc Diagn Ther",
+    "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+    "year": "2017"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "29399531",
+   "quote": "Venous thromboembolism (VTE), which includes DVT and pulmonary embolism (PE), affects an estimated 1 per 1,000 people",
+   "section": "역학",
+   "status": "verified",
+   "text": "정맥혈전색전증은 한 해에 약 1,000명 가운데 1명꼴로 생긴다고 추정된다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Cardiovasc Diagn Ther",
+    "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+    "year": "2017"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "29399531",
+   "quote": "Virchow's Triad distills the multitude of risk factors for DVT into three basic elements favoring thrombus formation: venous stasis, vascular injury, and hypercoagulability.",
+   "section": "위험 요인과 병태생리",
+   "status": "verified",
+   "text": "정맥 정체, 혈관 손상, 응고 항진의 세 가지가 혈전을 만들기 쉬운 조건이다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Cardiovasc Diagn Ther",
+    "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+    "year": "2017"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "29399531",
+   "quote": "Clinical, biochemical, and radiological tests are used to increase the sensitivity and specificity for diagnosing DVT.",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "임상 소견, 혈액검사, 영상검사를 함께 써서 진단의 정확도를 높인다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "D-이합체는 염증, 수술, 임신, 나이로도 올라가므로 높다고 혈전이라는 뜻은 아니다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Cardiovasc Diagn Ther",
+    "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+    "year": "2017"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "29399531",
+   "quote": "Anticoagulation therapy is essential for the treatment of DVT.",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "항응고 치료가 핵심이다.",
+   "via": "dismech@800e4a3f",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "한쪽 다리가 갑자기 붓고 아프면 그날 진료받고, 숨참·가슴 통증·객혈·실신이 겹치면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "혈관",
+ "hpo": [],
+ "id": "deep-vein-thrombosis",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "chronic-venous-disease"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "29399531",
+    "status": "verified",
+    "text": "임상 소견, 혈액검사, 영상검사를 함께 써서 진단의 정확도를 높인다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "D-이합체는 염증, 수술, 임신, 나이로도 올라가므로 높다고 혈전이라는 뜻은 아니다."
+   }
+  ],
+  "역학": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "29399531",
+    "status": "verified",
+    "text": "정맥혈전색전증은 한 해에 약 1,000명 가운데 1명꼴로 생긴다고 추정된다.",
+    "where": "abstract"
+   }
+  ],
+  "위험 요인과 병태생리": [
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "29399531",
+    "status": "verified",
+    "text": "정맥 정체, 혈관 손상, 응고 항진의 세 가지가 혈전을 만들기 쉬운 조건이다.",
+    "where": "abstract"
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "한쪽 다리가 갑자기 붓고 아프면 그날 진료받고, 숨참·가슴 통증·객혈·실신이 겹치면 119에 연락한다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "29399531",
+    "status": "verified",
+    "text": "항응고 치료가 핵심이다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "혈관외과"
+  },
+  {
+   "dept": "순환기내과"
+  },
+  {
+   "dept": "호흡기내과",
+   "focus": "폐색전증"
+  }
+ ],
+ "terms": [
+  "심부정맥 혈전",
+  "다리 혈전",
+  "폐색전증",
+  "정맥혈전색전증",
+  "DVT",
+  "VTE",
+  "pulmonary embolism",
+  "한쪽 다리 부종"
+ ],
+ "test_keys": [
+  "d_dimer",
+  "spo2"
+ ],
+ "title": "심부정맥혈전증과 폐색전증",
+ "title_en": "Deep vein thrombosis",
+ "version": "1"
+}

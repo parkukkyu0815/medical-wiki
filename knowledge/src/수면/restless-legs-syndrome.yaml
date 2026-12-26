@@ -1,0 +1,33 @@
+id: restless-legs-syndrome
+title: 하지불안증후군
+title_en: Restless legs syndrome
+kind: disease
+domain: 수면
+terms: [다리 불편감, 밤에 다리, 다리를 움직이고 싶은, RLS, Willis-Ekbom disease]
+test_keys: [ferritin, creatinine, egfr]
+specialties:
+  - {dept: 신경과, focus: 수면}
+  - {dept: 정신건강의학과, focus: 수면}
+version: 1
+last_checked: 2026-12-26
+related: [iron-deficiency, chronic-venous-disease]
+sections:
+  정의와 핵심 특징:
+    - t: 쉴 때 나타나거나 심해지는 움직이고 싶은 충동이 저녁이나 밤에 생기고, 움직이면 사라지거나 나아진다.
+      p: "34732752"
+      q: "characterized by an urge to move that appears during rest or is exacerbated by rest, that occurs in the evening or night and that disappears during movement or is improved by movement"
+      l: review
+  동반 질환:
+    - t: 단독으로 생기기도 하고 철 결핍, 신장질환 등과 함께 나타나기도 한다.
+      p: "34732752"
+      q: "RLS occurs alone or with comorbidities, for example, iron deficiency and kidney disease"
+      l: review
+  병태생리:
+    - t: 원인은 아직 분명하지 않으며 뇌의 철 부족과 도파민 체계 이상이 가설로 연구되고 있다.
+      p: "34732752"
+      q: "The pathophysiology is still unclear, with the involvement of brain iron deficiency, dysfunction in the dopaminergic and nociceptive systems and altered adenosine and glutamatergic pathways as hypotheses being investigated."
+      l: review
+  감별할 것:
+    - 다리 쥐, 정맥 질환, 말초신경병증, 관절염, 일부 약물로 인한 안절부절못함과 구별한다.
+  검사와 한계:
+    - 진단은 증상으로 하며, 혈액검사는 철 결핍 같은 관련 상태를 찾기 위한 것이다.

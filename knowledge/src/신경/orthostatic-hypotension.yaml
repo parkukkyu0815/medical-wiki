@@ -1,0 +1,41 @@
+id: orthostatic-hypotension
+title: 기립성 저혈압
+title_en: Orthostatic hypotension
+kind: disease
+domain: 신경
+terms: [기립저혈압, 체위성 저혈압, 신경인성 기립성 저혈압, 기립성 어지럼, 일어날 때 어지럼, 일어설 때 어지럼]
+test_keys: [orthostatic_sbp_drop, orthostatic_dbp_drop, sbp, dbp]
+specialties:
+  - {dept: 신경과, focus: 자율신경}
+  - {dept: 순환기내과}
+version: 1
+last_checked: 2026-12-26
+related: [postural-tachycardia-syndrome, vasovagal-syncope, hypertension]
+sections:
+  정의와 진단 기준:
+    - t: 일어선 뒤 수축기혈압이 20 mmHg 이상 또는 이완기혈압이 10 mmHg 이상 지속해서 떨어지는 상태다.
+      p: "40951129"
+      q: "Orthostatic hypotension (OH), defined as a sustained drop in systolic (≥20 mmHg) or diastolic (≥10 mmHg) blood pressure upon standing"
+      l: systematic_review
+  주요 증상과 영향:
+    - t: 어지럼, 낙상, 실신으로 이어질 수 있다.
+      p: "40951129"
+      q: "It significantly impacts quality of life, leading to dizziness, falls, and syncope"
+      l: systematic_review
+    - t: 신경인성에서는 어지럼, 실신 직전 느낌 등이 일어설 때의 지속적인 혈압 저하와 함께 나타난다.
+      p: "33687577"
+      q: "nOH results in a sustained BP drop upon standing, which can lead to symptoms that include lightheadedness, orthostatic dizziness"
+      l: review
+  원인과 위험 요인:
+    - 탈수, 출혈, 혈압약·이뇨제·전립선약·항우울제 등 약물, 당뇨병성 자율신경병증, 파킨슨병과 관련 질환이 원인이 될 수 있다.
+  검사와 한계:
+    - 누워서 충분히 쉰 뒤 재고, 일어선 뒤 1분과 3분에 다시 재는 방식이 널리 쓰인다.
+    - 앉았다 일어난 값, 자동혈압계의 측정 간격, 하루 중 시간에 따라 결과가 달라질 수 있다.
+    - 3분 안에 떨어지지 않아도 더 늦게 떨어지는 경우가 있어 한 번 정상이라고 배제되지는 않는다.
+  치료 원칙:
+    - t: 누웠을 때 혈압이 높은 상태가 함께 있을 수 있어 치료할 때 둘을 같이 살핀다.
+      p: "33687577"
+      q: "neurogenic orthostatic hypotension (nOH) and neurogenic supine hypertension (nSH) are interrelated conditions characterized by postural blood pressure (BP) dysregulation"
+      l: review
+  응급 위험 신호:
+    - 검은 변이나 출혈, 가슴 통증, 심한 두통, 새로 생긴 마비와 함께 온 어지럼·실신은 바로 진료가 필요하다.

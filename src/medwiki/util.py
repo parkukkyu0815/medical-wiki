@@ -7,7 +7,7 @@ import os
 import re
 import tempfile
 from dataclasses import asdict, dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 PASS, FAIL, WARNING = "PASS", "FAIL", "WARNING"
@@ -43,7 +43,9 @@ def now_iso() -> str:
 
 
 def today() -> str:
-    return now_iso()[:10]
+    """한국 날짜. UTC로 계산하면 오전 9시 전에 넣은 '오늘' 기록이 미래로 잘못 걸린다."""
+    t = datetime.fromisoformat(now_iso().replace("Z", "+00:00"))
+    return t.astimezone(timezone(timedelta(hours=9))).date().isoformat()
 
 
 def canonical(obj) -> str:

@@ -1,0 +1,270 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Atrial Fibrillation: A Review.",
+    "year": "2025"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "39680399",
+   "quote": "Symptoms of AF include palpitations, dyspnea, chest pain, presyncope, exertional intolerance, and fatigue, although approximately 10% to 40% of people with AF are asymptomatic.",
+   "section": "주요 증상",
+   "status": "verified",
+   "text": "두근거림, 숨참, 가슴 통증, 실신 직전 느낌, 운동 능력 저하, 피로가 나타나지만 10~40%는 증상이 없다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Atrial Fibrillation: A Review.",
+    "year": "2025"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "39680399",
+   "quote": "paroxysmal (recurrent AF episodes lasting ≤7 days) or persistent (continuous AF episode lasting >7 days) AF subtypes",
+   "section": "분류",
+   "status": "verified",
+   "text": "발작성은 7일 이하로 반복되는 경우, 지속성은 7일 넘게 이어지는 경우를 말한다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Atrial Fibrillation: A Review.",
+    "year": "2025"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "39680399",
+   "quote": "Additional factors associated with increased AF risk include more than moderate alcohol use (defined as >1 standard alcoholic drink per day or binge drinking), sleep apnea, and hyperthyroidism.",
+   "section": "위험 요인",
+   "status": "verified",
+   "text": "과음, 수면무호흡, 갑상선기능항진이 위험 증가와 관련된다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Atrial Fibrillation: A Review.",
+    "year": "2025"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "39680399",
+   "quote": "The probability of AF detection increases with electrocardiogram (ECG) monitoring duration.",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "심전도를 오래 기록할수록 발견될 가능성이 커진다. 짧은 심전도가 정상이라고 배제되지 않는다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Atrial Fibrillation: A Review.",
+    "year": "2025"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "39680399",
+   "quote": "Basic laboratory testing, including complete blood count, metabolic panel, and thyroid function, is appropriate.",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "혈액검사로 혈구, 대사 항목, 갑상선 기능을 확인한다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Atrial Fibrillation: A Review.",
+    "year": "2025"
+   },
+   "id": "c6",
+   "level": "review",
+   "pmid": "39680399",
+   "quote": "AF can be detected incidentally during clinical encounters, with wearable devices, or through interrogation of cardiac implanted electronic devices.",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "웨어러블 기기로 우연히 발견되기도 한다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "id": "c7",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "웨어러블의 알림은 진단이 아니므로 의료용 심전도로 확인해야 한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Atrial Fibrillation: A Review.",
+    "year": "2025"
+   },
+   "id": "c8",
+   "level": "review",
+   "pmid": "39680399",
+   "quote": "In patients with estimated risk of stroke and thromboembolic events of 2% or greater per year, anticoagulation with a vitamin K antagonist or direct oral anticoagulant reduces stroke risk by 60% to 80% compared with placebo.",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "뇌졸중·색전 위험이 연 2% 이상으로 추정되면 항응고제가 위험을 크게 줄인다.",
+   "via": "dismech@800e4a3f",
+   "where": "full_text"
+  },
+  {
+   "id": "c9",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "항응고제를 임의로 끊거나 시작하면 위험하다. 변경은 처방한 의료진과 정한다."
+  },
+  {
+   "id": "c10",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "가슴 통증, 심한 호흡곤란, 실신, 한쪽 마비나 말 어눌함이 있으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [
+  "HP:0001962"
+ ],
+ "id": "atrial-fibrillation",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "hypertension",
+  "vasovagal-syncope",
+  "obstructive-sleep-apnea"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "39680399",
+    "status": "verified",
+    "text": "심전도를 오래 기록할수록 발견될 가능성이 커진다. 짧은 심전도가 정상이라고 배제되지 않는다.",
+    "where": "full_text"
+   },
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "39680399",
+    "status": "verified",
+    "text": "혈액검사로 혈구, 대사 항목, 갑상선 기능을 확인한다.",
+    "where": "full_text"
+   },
+   {
+    "id": "c6",
+    "level": "review",
+    "pmid": "39680399",
+    "status": "verified",
+    "text": "웨어러블 기기로 우연히 발견되기도 한다.",
+    "where": "full_text"
+   },
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "웨어러블의 알림은 진단이 아니므로 의료용 심전도로 확인해야 한다."
+   }
+  ],
+  "분류": [
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "39680399",
+    "status": "verified",
+    "text": "발작성은 7일 이하로 반복되는 경우, 지속성은 7일 넘게 이어지는 경우를 말한다.",
+    "where": "full_text"
+   }
+  ],
+  "위험 요인": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "39680399",
+    "status": "verified",
+    "text": "과음, 수면무호흡, 갑상선기능항진이 위험 증가와 관련된다.",
+    "where": "full_text"
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c10",
+    "status": "unverified",
+    "text": "가슴 통증, 심한 호흡곤란, 실신, 한쪽 마비나 말 어눌함이 있으면 119에 연락한다."
+   }
+  ],
+  "주요 증상": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "39680399",
+    "status": "verified",
+    "text": "두근거림, 숨참, 가슴 통증, 실신 직전 느낌, 운동 능력 저하, 피로가 나타나지만 10~40%는 증상이 없다.",
+    "where": "full_text"
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c8",
+    "level": "review",
+    "pmid": "39680399",
+    "status": "verified",
+    "text": "뇌졸중·색전 위험이 연 2% 이상으로 추정되면 항응고제가 위험을 크게 줄인다.",
+    "where": "full_text"
+   },
+   {
+    "id": "c9",
+    "status": "unverified",
+    "text": "항응고제를 임의로 끊거나 시작하면 위험하다. 변경은 처방한 의료진과 정한다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "부정맥"
+  }
+ ],
+ "terms": [
+  "심방 세동",
+  "AF",
+  "AFib",
+  "부정맥",
+  "불규칙한 맥박",
+  "두근거림",
+  "심계항진",
+  "palpitation",
+  "palpitations"
+ ],
+ "test_keys": [
+  "heart_rate",
+  "tsh",
+  "lvef",
+  "potassium"
+ ],
+ "title": "심방세동",
+ "title_en": "Atrial fibrillation",
+ "version": "1"
+}

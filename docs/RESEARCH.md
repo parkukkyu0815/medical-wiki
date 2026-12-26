@@ -21,9 +21,3 @@
 - Astro-Han/karpathy-llm-wiki, SamurAIGPT/llm-wiki-agent (MIT)
 - Aperivue/medsci-skills, aipoch/medical-research-skills (MIT)
 - MedLean (arXiv 2612.06157): Lean 4 의료 검증 커널. GuidelineForge: 3값 논리로 미정의 조건을 거짓으로 채우지 않음
-
-## 초록을 직접 읽은 문헌 (DisMech references_cache, 위 커밋)
-
-POTS/IST/미주신경성 실신 25980576 · 심방세동 39680399, 40276326, 39674741 · 기립성 저혈압 40951129, 33687577 ·
-Nutcracker 39362632, 36007798 · 당뇨병 39651986 · CKD 38490803 · 고혈압 40811497 · 요통 28192789 ·
-마미증후군 34581849 · 대사증후군 19805654 · 페리틴 34028001, 41033542 · 하지불안 34732752 · 수면무호흡 42534659, 41820035

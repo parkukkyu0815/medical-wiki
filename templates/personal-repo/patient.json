@@ -1,0 +1,13 @@
+{
+  "format": "medwiki-personal/1",
+  "patient_id": "{{PATIENT_ID}}",
+  "consent": {
+    "confirmed": false,
+    "confirmed_on": null,
+    "note": "본인 또는 당사자가 AI 서비스에 자료를 올리는 데 동의한 날을 적습니다. 이름은 적지 않습니다."
+  },
+  "medical_wiki": {
+    "repository": "{{WIKI_REPOSITORY}}",
+    "ref": "main"
+  }
+}

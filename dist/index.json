@@ -1,0 +1,738 @@
+{
+ "format": "medwiki-index/1",
+ "notice": "일반 의학 정보. 의료진 검토를 받지 않은 문서가 있으므로 review_status를 확인할 것.",
+ "docs": [
+  {
+   "id": "cauda-equina-syndrome",
+   "title": "마미증후군",
+   "title_en": "Cauda equina syndrome",
+   "kind": "disease",
+   "domain": "근골격",
+   "terms": [
+    "말총증후군",
+    "안장 감각 저하",
+    "회음부 감각 저하",
+    "소변 장애",
+    "대소변 장애",
+    "CES"
+   ],
+   "test_keys": [],
+   "specialties": [
+    {
+     "dept": "신경외과",
+     "focus": "척추"
+    },
+    {
+     "dept": "정형외과",
+     "focus": "척추"
+    }
+   ],
+   "related": [
+    "low-back-pain"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/cauda-equina-syndrome.json",
+   "markdown": "knowledge/wiki/cauda-equina-syndrome.md",
+   "sha256": "7403bf5f1a6f4122bcba5a8f93308946e38cb58d02780d56284dba562c0055c1",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 4,
+   "pmids": [
+    "34862914"
+   ]
+  },
+  {
+   "id": "low-back-pain",
+   "title": "허리통증",
+   "title_en": "Low back pain",
+   "kind": "symptom",
+   "domain": "근골격",
+   "terms": [
+    "요통",
+    "허리 통증",
+    "허리가 아픔",
+    "허리 아픔",
+    "좌골신경통",
+    "방사통",
+    "다리 저림",
+    "추간판탈출증",
+    "허리디스크",
+    "sciatica",
+    "back pain"
+   ],
+   "test_keys": [],
+   "specialties": [
+    {
+     "dept": "재활의학과",
+     "focus": "척추"
+    },
+    {
+     "dept": "정형외과",
+     "focus": "척추"
+    },
+    {
+     "dept": "신경외과",
+     "focus": "척추"
+    }
+   ],
+   "related": [
+    "cauda-equina-syndrome"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/low-back-pain.json",
+   "markdown": "knowledge/wiki/low-back-pain.md",
+   "sha256": "a3821935891662f6be3774dd56a353c0ce12a6f885e4fcc1cced0a1ccde66578",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "28192789"
+   ]
+  },
+  {
+   "id": "diabetes-mellitus",
+   "title": "당뇨병",
+   "title_en": "Diabetes mellitus",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "당뇨",
+    "제2형 당뇨병",
+    "혈당 상승",
+    "고혈당",
+    "당뇨병 전단계",
+    "prediabetes",
+    "type 2 diabetes"
+   ],
+   "test_keys": [
+    "glucose_fasting",
+    "glucose_random",
+    "hba1c",
+    "urine_acr",
+    "egfr"
+   ],
+   "specialties": [
+    {
+     "dept": "내분비내과",
+     "focus": "당뇨병"
+    },
+    {
+     "dept": "가정의학과"
+    }
+   ],
+   "related": [
+    "chronic-kidney-disease",
+    "metabolic-syndrome"
+   ],
+   "version": "1",
+   "criteria": [
+    "diabetes-ada-2025"
+   ],
+   "path": "dist/docs/diabetes-mellitus.json",
+   "markdown": "knowledge/wiki/diabetes-mellitus.md",
+   "sha256": "c5d381af6f37bc41c49e3dbd66e32c39cb0fbdb82421e80ede988a92e0545914",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 8,
+   "claims_verified": 5,
+   "pmids": [
+    "39651986"
+   ]
+  },
+  {
+   "id": "metabolic-syndrome",
+   "title": "대사증후군",
+   "title_en": "Metabolic syndrome",
+   "kind": "disease",
+   "domain": "내분비대사",
+   "terms": [
+    "복부비만",
+    "인슐린저항성",
+    "metabolic syndrome"
+   ],
+   "test_keys": [
+    "waist",
+    "triglyceride",
+    "hdl_cholesterol",
+    "sbp",
+    "dbp",
+    "glucose_fasting"
+   ],
+   "specialties": [
+    {
+     "dept": "가정의학과"
+    },
+    {
+     "dept": "내분비내과"
+    }
+   ],
+   "related": [
+    "diabetes-mellitus",
+    "hypertension"
+   ],
+   "version": "1",
+   "criteria": [
+    "metabolic-syndrome"
+   ],
+   "path": "dist/docs/metabolic-syndrome.json",
+   "markdown": "knowledge/wiki/metabolic-syndrome.md",
+   "sha256": "d157e863aaaa971b4cec8f904a11f828179d22152d41619a8b5a799eeff7650a",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 3,
+   "pmids": [
+    "19805654"
+   ]
+  },
+  {
+   "id": "obstructive-sleep-apnea",
+   "title": "폐쇄성 수면무호흡",
+   "title_en": "Obstructive sleep apnea",
+   "kind": "disease",
+   "domain": "수면",
+   "terms": [
+    "수면무호흡",
+    "수면무호흡증",
+    "코골이",
+    "주간 졸림",
+    "낮에 졸림",
+    "OSA"
+   ],
+   "test_keys": [
+    "ahi",
+    "spo2",
+    "bmi"
+   ],
+   "specialties": [
+    {
+     "dept": "이비인후과",
+     "focus": "수면"
+    },
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    },
+    {
+     "dept": "호흡기내과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "atrial-fibrillation"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/obstructive-sleep-apnea.json",
+   "markdown": "knowledge/wiki/obstructive-sleep-apnea.md",
+   "sha256": "a644dd5a4977166582cbd701d0684d6959eefc15f91324418dc1d7c121882419",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 2,
+   "pmids": [
+    "26615596",
+    "42534659"
+   ]
+  },
+  {
+   "id": "restless-legs-syndrome",
+   "title": "하지불안증후군",
+   "title_en": "Restless legs syndrome",
+   "kind": "disease",
+   "domain": "수면",
+   "terms": [
+    "다리 불편감",
+    "밤에 다리",
+    "다리를 움직이고 싶은",
+    "RLS",
+    "Willis-Ekbom disease"
+   ],
+   "test_keys": [
+    "ferritin",
+    "creatinine",
+    "egfr"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "수면"
+    },
+    {
+     "dept": "정신건강의학과",
+     "focus": "수면"
+    }
+   ],
+   "related": [
+    "iron-deficiency",
+    "chronic-venous-disease"
+   ],
+   "version": "1",
+   "criteria": [
+    "restless-legs-core"
+   ],
+   "path": "dist/docs/restless-legs-syndrome.json",
+   "markdown": "knowledge/wiki/restless-legs-syndrome.md",
+   "sha256": "f2221f5bd9ae9f955bcb2af6329a3e30d765e53c2bb116547efb7235c7557c92",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 5,
+   "claims_verified": 3,
+   "pmids": [
+    "34732752"
+   ]
+  },
+  {
+   "id": "atrial-fibrillation",
+   "title": "심방세동",
+   "title_en": "Atrial fibrillation",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "심방 세동",
+    "AF",
+    "AFib",
+    "부정맥",
+    "불규칙한 맥박",
+    "두근거림",
+    "심계항진",
+    "palpitation",
+    "palpitations"
+   ],
+   "test_keys": [
+    "heart_rate",
+    "tsh",
+    "lvef",
+    "potassium"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "vasovagal-syncope",
+    "obstructive-sleep-apnea"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/atrial-fibrillation.json",
+   "markdown": "knowledge/wiki/atrial-fibrillation.md",
+   "sha256": "22e92ada846d36e43c56908465b5d4086ef240a5eb3d1ec3910591722a14be69",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 10,
+   "claims_verified": 7,
+   "pmids": [
+    "39680399"
+   ]
+  },
+  {
+   "id": "hypertension",
+   "title": "고혈압",
+   "title_en": "Hypertension",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "높은 혈압",
+    "혈압 상승",
+    "본태성 고혈압",
+    "high blood pressure",
+    "HTN"
+   ],
+   "test_keys": [
+    "sbp",
+    "dbp",
+    "creatinine",
+    "potassium",
+    "urine_acr",
+    "egfr"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과"
+    },
+    {
+     "dept": "가정의학과"
+    },
+    {
+     "dept": "신장내과"
+    }
+   ],
+   "related": [
+    "chronic-kidney-disease",
+    "atrial-fibrillation"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/hypertension.json",
+   "markdown": "knowledge/wiki/hypertension.md",
+   "sha256": "882754216cd5bfd455850b4d72eec402709c3107816b3fe5932e28372f0fdee3",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 9,
+   "claims_verified": 4,
+   "pmids": [
+    "36346411",
+    "39729595"
+   ]
+  },
+  {
+   "id": "postural-tachycardia-syndrome",
+   "title": "체위기립빈맥증후군",
+   "title_en": "Postural tachycardia syndrome",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "기립빈맥",
+    "기립성 빈맥",
+    "자세기립빈맥증후군",
+    "POTS",
+    "postural orthostatic tachycardia syndrome",
+    "기립불내증",
+    "기립성 어지럼"
+   ],
+   "test_keys": [
+    "orthostatic_hr_increase",
+    "orthostatic_sbp_drop",
+    "heart_rate",
+    "tsh",
+    "hematocrit",
+    "hemoglobin"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    },
+    {
+     "dept": "신경과",
+     "focus": "자율신경"
+    }
+   ],
+   "related": [
+    "orthostatic-hypotension",
+    "vasovagal-syncope"
+   ],
+   "version": "1",
+   "criteria": [
+    "pots-hrs-2015"
+   ],
+   "path": "dist/docs/postural-tachycardia-syndrome.json",
+   "markdown": "knowledge/wiki/postural-tachycardia-syndrome.md",
+   "sha256": "4577214baaa54c9cf14b15e49cbab7018c932d8f79d5fd1e253ec7e3e81c6a28",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 12,
+   "claims_verified": 8,
+   "pmids": [
+    "25980576"
+   ]
+  },
+  {
+   "id": "vasovagal-syncope",
+   "title": "실신과 미주신경성 실신",
+   "title_en": "Syncope and vasovagal syncope",
+   "kind": "disease",
+   "domain": "순환기",
+   "terms": [
+    "실신",
+    "기절",
+    "미주신경성 실신",
+    "혈관미주신경성 실신",
+    "syncope",
+    "vasovagal syncope",
+    "의식 소실"
+   ],
+   "test_keys": [
+    "heart_rate",
+    "sbp"
+   ],
+   "specialties": [
+    {
+     "dept": "순환기내과",
+     "focus": "부정맥"
+    },
+    {
+     "dept": "신경과"
+    }
+   ],
+   "related": [
+    "postural-tachycardia-syndrome",
+    "orthostatic-hypotension",
+    "atrial-fibrillation"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/vasovagal-syncope.json",
+   "markdown": "knowledge/wiki/vasovagal-syncope.md",
+   "sha256": "9bbd9f02b452c49f83d4a579aa65487979033bbeb2847695f0b72ba94827f2a3",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 2,
+   "pmids": [
+    "25980576"
+   ]
+  },
+  {
+   "id": "orthostatic-hypotension",
+   "title": "기립성 저혈압",
+   "title_en": "Orthostatic hypotension",
+   "kind": "disease",
+   "domain": "신경",
+   "terms": [
+    "기립저혈압",
+    "체위성 저혈압",
+    "신경인성 기립성 저혈압",
+    "기립성 어지럼",
+    "일어날 때 어지럼",
+    "일어설 때 어지럼"
+   ],
+   "test_keys": [
+    "orthostatic_sbp_drop",
+    "orthostatic_dbp_drop",
+    "sbp",
+    "dbp"
+   ],
+   "specialties": [
+    {
+     "dept": "신경과",
+     "focus": "자율신경"
+    },
+    {
+     "dept": "순환기내과"
+    }
+   ],
+   "related": [
+    "postural-tachycardia-syndrome",
+    "vasovagal-syncope",
+    "hypertension"
+   ],
+   "version": "1",
+   "criteria": [
+    "orthostatic-hypotension"
+   ],
+   "path": "dist/docs/orthostatic-hypotension.json",
+   "markdown": "knowledge/wiki/orthostatic-hypotension.md",
+   "sha256": "617ff0db52ba4554f3254857b94b69a9f9261b8e9586eb27f9bf501be2ef39cc",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 9,
+   "claims_verified": 4,
+   "pmids": [
+    "33687577",
+    "40951129"
+   ]
+  },
+  {
+   "id": "chronic-kidney-disease",
+   "title": "만성콩팥병",
+   "title_en": "Chronic kidney disease",
+   "kind": "disease",
+   "domain": "신장",
+   "terms": [
+    "만성 신장질환",
+    "만성신부전",
+    "신기능 저하",
+    "단백뇨",
+    "알부민뇨",
+    "CKD"
+   ],
+   "test_keys": [
+    "creatinine",
+    "egfr",
+    "urine_acr",
+    "bun",
+    "potassium"
+   ],
+   "specialties": [
+    {
+     "dept": "신장내과"
+    }
+   ],
+   "related": [
+    "hypertension",
+    "diabetes-mellitus"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/chronic-kidney-disease.json",
+   "markdown": "knowledge/wiki/chronic-kidney-disease.md",
+   "sha256": "04175480f9054892b0ecad15ce289a471bf25be74b30ea54d4c688459e8edf53",
+   "review_status": "draft",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 0,
+   "pmids": []
+  },
+  {
+   "id": "chronic-venous-disease",
+   "title": "만성 정맥질환과 하지정맥류",
+   "title_en": "Chronic venous disease",
+   "kind": "disease",
+   "domain": "혈관",
+   "terms": [
+    "하지정맥류",
+    "정맥류",
+    "정맥부전",
+    "정맥 역류",
+    "다리 부종",
+    "다리 무거움",
+    "varicose veins",
+    "chronic venous insufficiency",
+    "CVI"
+   ],
+   "test_keys": [
+    "reflux_time"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과",
+     "focus": "정맥질환"
+    },
+    {
+     "dept": "흉부외과",
+     "focus": "정맥질환"
+    }
+   ],
+   "related": [
+    "deep-vein-thrombosis"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/chronic-venous-disease.json",
+   "markdown": "knowledge/wiki/chronic-venous-disease.md",
+   "sha256": "a883d02b2cf31d4b7f5cd3623db3e61d6b5138aadd32be79fe7f1a17699bdb8d",
+   "review_status": "draft",
+   "last_checked": "2026-12-26",
+   "claims": 4,
+   "claims_verified": 0,
+   "pmids": []
+  },
+  {
+   "id": "deep-vein-thrombosis",
+   "title": "심부정맥혈전증과 폐색전증",
+   "title_en": "Deep vein thrombosis",
+   "kind": "disease",
+   "domain": "혈관",
+   "terms": [
+    "심부정맥 혈전",
+    "다리 혈전",
+    "폐색전증",
+    "정맥혈전색전증",
+    "DVT",
+    "VTE",
+    "pulmonary embolism",
+    "한쪽 다리 부종"
+   ],
+   "test_keys": [
+    "d_dimer",
+    "spo2"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과"
+    },
+    {
+     "dept": "순환기내과"
+    },
+    {
+     "dept": "호흡기내과",
+     "focus": "폐색전증"
+    }
+   ],
+   "related": [
+    "chronic-venous-disease"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/deep-vein-thrombosis.json",
+   "markdown": "knowledge/wiki/deep-vein-thrombosis.md",
+   "sha256": "7e7d2e7d815421f28e57ad4642e04ecb2df42f5cd18d333ab05eb82487129e60",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "29399531"
+   ]
+  },
+  {
+   "id": "iron-deficiency",
+   "title": "철 결핍과 철결핍빈혈",
+   "title_en": "Iron deficiency",
+   "kind": "disease",
+   "domain": "혈액",
+   "terms": [
+    "철분 부족",
+    "철결핍성 빈혈",
+    "저장철 부족",
+    "빈혈",
+    "iron deficiency anemia",
+    "IDA"
+   ],
+   "test_keys": [
+    "ferritin",
+    "hemoglobin",
+    "hematocrit",
+    "crp"
+   ],
+   "specialties": [
+    {
+     "dept": "혈액내과"
+    },
+    {
+     "dept": "가정의학과"
+    },
+    {
+     "dept": "소화기내과",
+     "focus": "위장관 출혈"
+    }
+   ],
+   "related": [
+    "restless-legs-syndrome"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/iron-deficiency.json",
+   "markdown": "knowledge/wiki/iron-deficiency.md",
+   "sha256": "7e12317888914219dd8cfcb42f34c7b10e937a2193e4452e6bf5b7f0f38ae2fd",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-26",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "34028001",
+    "39941219",
+    "41033542"
+   ]
+  }
+ ],
+ "files": {
+  "registry": {
+   "path": "dist/registry.json",
+   "sha256": "58398acc71b0f9cd9d12fcca767f0105dde8a347cc0fa86f5bd51fcbbe4ea51c"
+  }
+ },
+ "retracted_pmids": [],
+ "corrected_pmids": [],
+ "counts": {
+  "docs": 15,
+  "claims": 98,
+  "claims_verified": 52,
+  "hospitals": 0,
+  "doctors": 0,
+  "devices": 0,
+  "hospitals_verified": 0,
+  "doctors_verified": 0
+ },
+ "content_sha256": "ac3d1f4127da9ed37afebab8c28d446487cb235051c2705b8fa984b4a883e08d"
+}

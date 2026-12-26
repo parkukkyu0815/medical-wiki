@@ -1,0 +1,21 @@
+id: chronic-venous-disease
+title: 만성 정맥질환과 하지정맥류
+title_en: Chronic venous disease
+kind: disease
+domain: 혈관
+terms: [하지정맥류, 정맥류, 정맥부전, 정맥 역류, 다리 부종, 다리 무거움, varicose veins, chronic venous insufficiency, CVI]
+test_keys: [reflux_time]
+specialties:
+  - {dept: 혈관외과, focus: 정맥질환}
+  - {dept: 흉부외과, focus: 정맥질환}
+version: 1
+last_checked: 2026-12-26
+related: [deep-vein-thrombosis]
+sections:
+  정의:
+    - 다리 정맥의 판막이나 벽에 문제가 생겨 피가 거꾸로 흐르거나 고이는 상태를 통틀어 말한다.
+  주요 증상:
+    - 다리 무거움, 붓기, 저녁에 심해지는 통증, 쥐, 튀어나온 정맥, 피부색 변화, 궤양이 나타날 수 있다.
+  검사와 한계:
+    - 혈관 초음파로 역류를 본다. 서 있는 자세인지 누운 자세인지, 어떤 방법으로 역류를 일으켰는지에 따라 역류 시간이 달라진다.
+    - 다른 병원의 역류 시간을 비교할 때는 자세와 유발 방법이 같은지 먼저 확인한다.

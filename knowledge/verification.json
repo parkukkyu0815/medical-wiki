@@ -1,0 +1,773 @@
+{
+  "note": "근거 문장이 원문에 글자 그대로 있는지만 확인한 기록이다. 주장이 의학적으로 옳은지 검토한 기록이 아니다.",
+  "quotes": {
+    "01f7d66414d84b76dab5af42": {
+      "pmid": "40951129",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "a69024183b4ea93c6d3cdd5dc9809f17d2c443071bd4723bc5a0effe8ad3c5da",
+      "title": "Pharmacological Interventions for Orthostatic Hypotension: A Systematic Review.",
+      "year": "2025",
+      "journal": "Cureus",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "06456654546606d4f2ec6421": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "067e415611bfc7ca8d9205d5": {
+      "pmid": "39941219",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "ca3f32ac85c2b5b779064979d8a4172c96e7526805c9abf36e405cbf91e139af",
+      "title": "Defining Global Thresholds for Serum Ferritin: A Challenging Mission in Establishing the Iron Deficiency Diagnosis in This Era of Striving for Health Equity.",
+      "year": "2025",
+      "journal": "Diagnostics (Basel)",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "075e307f9b1ea8fcb5f7e06c": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "08131399c0be1b29941c8ce9": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "086db0d40c4528b75d2ef156": {
+      "pmid": "28192789",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "d9b9e2d27992d85c264122bc3b0aae336d7d1b21cc7abbff98871f77a7cf3aca",
+      "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+      "year": "2017",
+      "journal": "Ann Intern Med",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "0a68b60483dd8fcc1cfb64de": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "1781e9c4ff12589552e9a0b1": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "2110d5e8d7067bda5535b807": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "239d91e348b976b0d4db69c7": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "26f5ed2467b15078507a985b": {
+      "pmid": "34732752",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "e3b27bb19295d8fdf5705f79d21423b0d9e07bb519da02588991ab6add24d117",
+      "title": "Restless legs syndrome.",
+      "year": "2021",
+      "journal": "Nat Rev Dis Primers",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "285720092a8d3d0f37bf849a": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "2b74959558b24c145fc397da": {
+      "pmid": "34028001",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "6c8cd383606aa3afbe085e884ad66dd6733a4e1d63bd0e5c3a50529492050313",
+      "title": "Serum or plasma ferritin concentration as an index of iron deficiency and overload.",
+      "year": "2021",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "2e2419c5140bc06a8d5a163a": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "33e94847f9a0fdf969ada10e": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "3a81058bc9b34fd0f67b6c98": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "3e0c21365527b11739184369": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "415fc28c53ff7207f8c6cbef": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "4a800b27237cb20d6664de3d": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "4d8415a068d0625f8d3ce0fc": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "5bb2c430d08323af117709ee": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "5c16d889532548ff2e198251": {
+      "pmid": "19805654",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "dbe39271d9bd4cecb76bbdceb43133419ef167cd09b7e37f716a8cd9d8b9baaa",
+      "title": "Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity.",
+      "year": "2009",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6715b5187bdb23ed243d32b6": {
+      "pmid": "19805654",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "dbe39271d9bd4cecb76bbdceb43133419ef167cd09b7e37f716a8cd9d8b9baaa",
+      "title": "Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity.",
+      "year": "2009",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6da73ad2ba713908f52b9c2d": {
+      "pmid": "39729595",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "c159c85f4598733b26ab929daa0876aa4966d5af741793cb22f2c0b145ea6fae",
+      "title": "Diagnostic and Therapeutic Approach to the Major Secondary Causes of Arterial Hypertension in Young Adults: A Narrative Review.",
+      "year": "2024",
+      "journal": "Cardiol Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "6f0acf905ea4edf42dea5c97": {
+      "pmid": "34732752",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "e3b27bb19295d8fdf5705f79d21423b0d9e07bb519da02588991ab6add24d117",
+      "title": "Restless legs syndrome.",
+      "year": "2021",
+      "journal": "Nat Rev Dis Primers",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "73c4ffaac763abc76c610f81": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "7529113c92fd37bf3ed0e3ed": {
+      "pmid": "34732752",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "e3b27bb19295d8fdf5705f79d21423b0d9e07bb519da02588991ab6add24d117",
+      "title": "Restless legs syndrome.",
+      "year": "2021",
+      "journal": "Nat Rev Dis Primers",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "7916edd6d190b19a4f2b0d99": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "7ca02f1601391436d387ebd3": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "8076c20ff55288d9bc5f6e93": {
+      "pmid": "26615596",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "0927c7f4d9b48d82a1958b2026e5aa38d0d0a2a43c50e3c4f499ef2fda49b115",
+      "title": "Correlation Between Flexible Fiberoptic Laryngoscopic and Polysomnographic Findings in Patients with Mucopolysaccharidosis Type VI.",
+      "year": "2016",
+      "journal": "JIMD Rep",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "87d476dee7e797e2d00fdb38": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "8ee9fb4ef4fe445e7f1ed2b1": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "95f403567ef2286a7de06e87": {
+      "pmid": "36346411",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "acb6c1e91ed30ab5401beb74a69b31168c6dd65727c59e494df2eb9c7b8e43cd",
+      "title": "Treatment of Hypertension: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "98770a5e89da4ba4738781f1": {
+      "pmid": "41033542",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "a6fa54b2b994058d2997b53199f0a513a04b2f70334fd623d55e996928ce9b68",
+      "title": "Re-evaluating ferritin thresholds to diagnose iron deficiency.",
+      "year": "2025",
+      "journal": "Clin Biochem",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "9b8f9b5674eef5f904d118d4": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "9c75330b4b80d4097772ab90": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "9dbcaf62ffb90f87fa6a212d": {
+      "pmid": "42534659",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "c606fb56e3eeaa5e30f1323ab09734971a14d5ccb18441a2da8a2177cadeb822",
+      "title": "Obstructive Sleep Apnea: Epidemiology, Pathophysiology, Complications, Diagnosis, Management, and Emerging Fibrosis-Linked Remodeling.",
+      "year": "2026",
+      "journal": "MedComm (2020)",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "a82f8f72c42cc826b99bbcf4": {
+      "pmid": "36346411",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "acb6c1e91ed30ab5401beb74a69b31168c6dd65727c59e494df2eb9c7b8e43cd",
+      "title": "Treatment of Hypertension: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "ac8a918b1fe1fe35848fc33c": {
+      "pmid": "28192789",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "d9b9e2d27992d85c264122bc3b0aae336d7d1b21cc7abbff98871f77a7cf3aca",
+      "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+      "year": "2017",
+      "journal": "Ann Intern Med",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "b1e1b58e1b7fe7aec7a66c88": {
+      "pmid": "33687577",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "25371345b8afb5f644d574693fc61a3a08bab16b4dae23b9ac376f8eae8fdb9e",
+      "title": "Management Strategies for Comorbid Supine Hypertension in Patients with Neurogenic Orthostatic Hypotension.",
+      "year": "2021",
+      "journal": "Curr Neurol Neurosci Rep",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "b5ce600f67a879d8938314d7": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d0de866733036d0da032fa75": {
+      "pmid": "39680399",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "585ab7dbc54bcfd1b8064404e84b2b7c9ad30c6499152f98b2250d9b0def34ca",
+      "title": "Atrial Fibrillation: A Review.",
+      "year": "2025",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d4e71cb0ad4bde81b263b687": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d6d9954970f3604b325397c5": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d762ff5c59583af627ff9c68": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "d85877b1430bd0c94345e634": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "de4ee490bd657d54e86afa50": {
+      "pmid": "34028001",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "6c8cd383606aa3afbe085e884ad66dd6733a4e1d63bd0e5c3a50529492050313",
+      "title": "Serum or plasma ferritin concentration as an index of iron deficiency and overload.",
+      "year": "2021",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "dedfc2c42f59bd7666bbe074": {
+      "pmid": "40951129",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "a69024183b4ea93c6d3cdd5dc9809f17d2c443071bd4723bc5a0effe8ad3c5da",
+      "title": "Pharmacological Interventions for Orthostatic Hypotension: A Systematic Review.",
+      "year": "2025",
+      "journal": "Cureus",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "e4d6ab67df89e77d704d973b": {
+      "pmid": "39651986",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "cdfee79eeb4d7fc61ac5939668156e2e977760a3ae1e74306a688af678328c84",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025.",
+      "year": "2025",
+      "journal": "Diabetes Care",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "ee8326f29f4b3d143db8573a": {
+      "pmid": "19805654",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "dbe39271d9bd4cecb76bbdceb43133419ef167cd09b7e37f716a8cd9d8b9baaa",
+      "title": "Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity.",
+      "year": "2009",
+      "journal": "Circulation",
+      "publication_types": [],
+      "checked_on": "2026-12-26"
+    },
+    "f30631b0d2c90fdaded33bcc": {
+      "pmid": "34223261",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "b78d5c0b17329954d817094ed5c51a69e63ee59b2b5e7a36c78ac414c6b8d374",
+      "title": "Comparison of metabolic syndrome elements in White and Asian women with polycystic ovary syndrome: results of a regional, American cross-sectional study.",
+      "year": "2020",
+      "journal": "F S Rep",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f43cebf99cdf526f8ce84a4e": {
+      "pmid": "33687577",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "25371345b8afb5f644d574693fc61a3a08bab16b4dae23b9ac376f8eae8fdb9e",
+      "title": "Management Strategies for Comorbid Supine Hypertension in Patients with Neurogenic Orthostatic Hypotension.",
+      "year": "2021",
+      "journal": "Curr Neurol Neurosci Rep",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f6f99669c62d72115c1306a5": {
+      "pmid": "34862914",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "05baf1e8d87273b993057a44c6689f104ea8784b351e480fb35e8ab55ab23734",
+      "title": "Cauda equina syndrome-a practical guide to definition and classification.",
+      "year": "2022",
+      "journal": "Int Orthop",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f71ae4e19bbfa777a27db992": {
+      "pmid": "29399531",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "44259869fa48630f5019f61f1407dcf83e86f26d5ea0261b5a4861da123a2dce",
+      "title": "Deep vein thrombosis: pathogenesis, diagnosis, and medical management.",
+      "year": "2017",
+      "journal": "Cardiovasc Diagn Ther",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "f91b6b1fbe5327b5a01715bc": {
+      "pmid": "25980576",
+      "where": "full_text",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "76860a409eb6d09ebad14046483374b10dc697f4a18ff38f0a6bdf251bd2a243",
+      "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
+      "year": "2015",
+      "journal": "Heart Rhythm",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-26"
+    },
+    "ff5867af1cf055df0e4965ca": {
+      "pmid": "36346411",
+      "where": "abstract",
+      "via": "dismech@800e4a3f",
+      "source_sha256": "acb6c1e91ed30ab5401beb74a69b31168c6dd65727c59e494df2eb9c7b8e43cd",
+      "title": "Treatment of Hypertension: A Review.",
+      "year": "2022",
+      "journal": "JAMA",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Review"
+      ],
+      "checked_on": "2026-12-26"
+    }
+  }
+}

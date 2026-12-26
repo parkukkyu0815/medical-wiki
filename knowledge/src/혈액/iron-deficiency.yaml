@@ -1,0 +1,37 @@
+id: iron-deficiency
+title: 철 결핍과 철결핍빈혈
+title_en: Iron deficiency
+kind: disease
+domain: 혈액
+terms: [철분 부족, 철결핍성 빈혈, 저장철 부족, 빈혈, iron deficiency anemia, IDA]
+test_keys: [ferritin, hemoglobin, hematocrit, crp]
+specialties:
+  - {dept: 혈액내과}
+  - {dept: 가정의학과}
+  - {dept: 소화기내과, focus: 위장관 출혈}
+version: 1
+last_checked: 2026-12-26
+related: [restless-legs-syndrome]
+sections:
+  검사 결과 해석:
+    - t: 페리틴은 몸에 저장된 철을 반영하며, 낮으면 철 결핍을 뜻한다.
+      p: "34028001"
+      q: "Ferritin is an iron storage protein and its concentration in the plasma or serum reflects iron stores; low ferritin indicates iron deficiency"
+      l: systematic_review
+    - t: 페리틴은 염증이나 감염이 있으면 올라가므로, 이때 정상으로 보여도 철 결핍이 숨어 있을 수 있다.
+      p: "34028001"
+      q: "ferritin is also an acute-phase protein and its levels are elevated in inflammation and infection"
+      l: systematic_review
+  검사의 한계:
+    - t: 결과지의 성별 참고 범위가 근거 기반 권고보다 낮은 경우가 많다. 참고 범위 안이라는 이유만으로 배제하기 어렵다.
+      p: "41033542"
+      q: "its utility in clinical decision making is limited by sex-specific reference intervals (RIs) that are frequently lower than evidence-based recommendations"
+      l: cross_sectional
+    - t: 세계보건기구의 15 ng/mL 기준은 낮다는 지적이 있어 어느 값을 기준으로 할지 논의가 이어지고 있다.
+      p: "39941219"
+      q: "The serum ferritin (SF) threshold of <15 ng/mL proposed by the World Health Organization (WHO) has been questioned over the last decade."
+      l: review
+  원인:
+    - 월경 과다, 위장관 출혈, 흡수 장애, 임신·성장기의 수요 증가가 흔한 원인이며 원인을 찾는 것이 중요하다.
+  응급 위험 신호:
+    - 검은 변, 피를 토함, 쉬어도 숨참, 가슴 통증, 실신이 있으면 바로 진료받는다.

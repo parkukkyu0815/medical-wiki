@@ -1,0 +1,30 @@
+id: low-back-pain
+title: 허리통증
+title_en: Low back pain
+kind: symptom
+domain: 근골격
+terms: [요통, 허리 통증, 허리가 아픔, 허리 아픔, 좌골신경통, 방사통, 다리 저림, 추간판탈출증, 허리디스크, sciatica, back pain]
+specialties:
+  - {dept: 재활의학과, focus: 척추}
+  - {dept: 정형외과, focus: 척추}
+  - {dept: 신경외과, focus: 척추}
+version: 1
+last_checked: 2026-12-26
+related: [cauda-equina-syndrome]
+sections:
+  경과:
+    - t: 급성·아급성 허리통증은 치료와 관계없이 시간이 지나면 대부분 나아진다.
+      p: "28192789"
+      q: "most patients with acute or subacute low back pain improve over time regardless of treatment"
+      l: guideline
+  치료 원칙:
+    - t: 만성 허리통증은 운동, 다학제 재활 같은 약이 아닌 방법을 먼저 고른다.
+      p: "28192789"
+      q: "For patients with chronic low back pain, clinicians and patients should initially select nonpharmacologic treatment with exercise, multidisciplinary rehabilitation"
+      l: guideline
+  영상검사의 한계:
+    - 증상이 없는 사람에게서도 디스크 퇴행이나 돌출이 흔히 보이므로, 영상 소견만으로 통증의 원인이라고 단정하지 않는다.
+    - MRI는 누워서 찍는 경우가 많아 서거나 앉을 때만 생기는 변화는 보이지 않을 수 있다.
+  응급 위험 신호:
+    - 소변이 나오지 않거나 대변이 새고, 회음부 감각이 둔해지거나, 다리 힘이 빠르게 빠지면 바로 응급실로 간다.
+    - 발열, 암 병력, 설명되지 않는 체중 감소, 큰 외상이 있으면 일찍 진료받는다.
