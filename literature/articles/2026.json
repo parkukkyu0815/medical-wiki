@@ -1,0 +1,4628 @@
+{
+  "articles": [
+    {
+      "pmid": "42660880",
+      "doi": "10.1038/s41413-026-00572-y",
+      "title": "Multidisciplinary expert consensus on clinical diagnosis and therapies for low back pain.",
+      "journal": "Bone Res",
+      "published": "2026-Aug-27",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42660880/",
+      "topics": [
+        "guideline-low-back-pain"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "low-back-pain"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42660977",
+      "doi": "10.1038/s41440-026-02765-8",
+      "title": "Blood pressure management for stroke patients beyond the JSH 2025 guidelines.",
+      "journal": "Hypertens Res",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42660977/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42663019",
+      "doi": "10.3760/cma.j.cn511374-20260202-00061",
+      "title": "[Expert consensus on the diagnosis, exclusion, and follow-up for newborns with positive genetic screening results by next-generation sequencing (2026 Edition)].",
+      "journal": "Zhonghua Yi Xue Yi Chuan Xue Za Zhi",
+      "published": "2026-Sep-10",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42663019/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42663770",
+      "doi": "10.1007/s10741-026-10670-y",
+      "title": "Why guideline-directed medical therapy depends on more than guidelines: microeconomics of medication use in heart failure.",
+      "journal": "Heart Fail Rev",
+      "published": "2026-Aug-28",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42663770/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42664604",
+      "doi": "10.1016/j.trre.2026.101050",
+      "title": "Joint British Transplantation Society and British Cardiovascular Society guidelines on risk stratification and non-invasive cardiac investigation of asymptomatic adults being assessed for kidney transplantation.",
+      "journal": "Transplant Rev (Orlando)",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42664604/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42664627",
+      "doi": "10.1016/j.midw.2026.104959",
+      "title": "Anaemia in pregnancy in rural new South Wales: a retrospective study of prevalence, risk factors, and guideline adherence.",
+      "journal": "Midwifery",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Pregnancy",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42664627/",
+      "topics": [
+        "guideline-iron-deficiency"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "iron-deficiency"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42665152",
+      "doi": "10.1016/j.amjmed.2026.08.012",
+      "title": "Postural orthostatic tachycardia syndrome (POTS) and dysautonomia: International multidisciplinary expert consensus.",
+      "journal": "Am J Med",
+      "published": "2027-Jan",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42665152/",
+      "topics": [
+        "guideline-orthostatic"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "postural-tachycardia-syndrome"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42669762",
+      "doi": "10.1007/s10741-026-10667-7",
+      "title": "Bidirectional impact between cardiovascular comorbidities and heart failure: an updated position paper from the Italian society of cardiology (SIC) working group on heart failure.",
+      "journal": "Heart Fail Rev",
+      "published": "2026-Aug-31",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42669762/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation",
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42670004",
+      "doi": "10.1002/clc.70452",
+      "title": "Comparison of Guideline-Directed Medical Therapy in Black versus White Patients With Heart Failure With Reduced Ejection Fraction in a Large, Integrated Health Care System.",
+      "journal": "Clin Cardiol",
+      "published": "2026-Sep",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Aged",
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42670004/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42673559",
+      "doi": "10.1212/WNL.0000000000218112",
+      "title": "Systematic Review of Pharmacologic Treatment for Migraine Prevention in Adults: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "journal": "Neurology",
+      "published": "2026-Oct-13",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673559/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42673560",
+      "doi": "10.1212/WNL.0000000000214881",
+      "title": "Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "journal": "Neurology",
+      "published": "2026-Oct-13",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans",
+        "Adult",
+        "Female"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673560/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42673583",
+      "doi": "10.1111/head.70200",
+      "title": "Systematic Review of Pharmacologic Treatment for Migraine Prevention in Adults: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "journal": "Headache",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673583/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42673606",
+      "doi": "10.1111/head.70199",
+      "title": "Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "journal": "Headache",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673606/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42679682",
+      "doi": "10.1016/j.jocn.2026.112258",
+      "title": "Venous thromboembolism (VTE) in neurosurgery, a literature review. Assessing the evidence for a venous thromboembolism prophylaxis guideline.",
+      "journal": "J Clin Neurosci",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42679682/",
+      "topics": [
+        "guideline-venous-thromboembolism"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42683539",
+      "doi": "10.1161/CIRCHEARTFAILURE.126.014414",
+      "title": "Get With The Guidelines-Heart Failure Hospital Participation and Its Association With Guideline-Directed Medical Therapy and Outcomes.",
+      "journal": "Circ Heart Fail",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Aged",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42683539/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42684218",
+      "doi": "10.1016/j.jcmg.2026.07.014",
+      "title": "Coronary Artery Calcium in ACC/AHA Prevention Guidelines: Evolution From 2007 to 2026.",
+      "journal": "JACC Cardiovasc Imaging",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Editorial"
+      ],
+      "level": "expert_opinion",
+      "population_mesh": [
+        "Humans",
+        "Female"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684218/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42684397",
+      "doi": "10.1681/ASN.0000001231",
+      "title": "ASN Kidney Health Guidance on the Cardiovascular-Kidney-Metabolic Syndrome.",
+      "journal": "J Am Soc Nephrol",
+      "published": "2026-Oct-01",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684397/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "metabolic-syndrome",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42684404",
+      "doi": "10.1681/ASN.0000001230",
+      "title": "Executive Summary of the ASN Kidney Health Guidance on the Cardiovascular‑Kidney‑Metabolic Syndrome.",
+      "journal": "J Am Soc Nephrol",
+      "published": "2026-Oct-01",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684404/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "metabolic-syndrome",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42684865",
+      "doi": "10.1097/IOP.0000000000003277",
+      "title": "WSOPRAS and ITEDS Consensus Statement on the Assessment and Management of Thyroid Eye Disease.",
+      "journal": "Ophthalmic Plast Reconstr Surg",
+      "published": "2026 Nov-Dec 01",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684865/",
+      "topics": [
+        "guideline-thyroid"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42687463",
+      "doi": "10.1016/j.jchf.2026.103310",
+      "title": "Defining Clinically Meaningful Within-Patient Changes in Heart Failure: JACC: Heart Failure Position Statement.",
+      "journal": "JACC Heart Fail",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "Review"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42687463/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42687846",
+      "doi": "10.5414/CP205008",
+      "title": "Pharmacotherapy of heart failure: Impact of the 2021 guideline update on guideline-directed medical therapy assessed using a Japanese employee health insurance claims database.",
+      "journal": "Int J Clin Pharmacol Ther",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Aged",
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42687846/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42688778",
+      "doi": "10.3389/fpubh.2026.1900281",
+      "title": "Evaluating large language models using the Type 2 Diabetes Health Education guideline: a comparative analysis of ChatGPT-4.1, Claude-4.0, DeepSeek-V3, and ERNIE Bot 4.5 Turbo.",
+      "journal": "Front Public Health",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42688778/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42692159",
+      "doi": "10.1016/j.echo.2026.08.026",
+      "title": "Prognostic Implications of the 2025 American Society of Echocardiography Guidelines for the Evaluation of Left Ventricular Diastolic Function in Heart Failure with Preserved Ejection Fraction and Atrial Fibrillation.",
+      "journal": "J Am Soc Echocardiogr",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42692159/",
+      "topics": [
+        "guideline-atrial-fibrillation"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42693626",
+      "doi": "10.1177/1098612X261466553",
+      "title": "2026 iCatCare consensus guidelines on the diagnosis and management of chronic kidney disease in cats.",
+      "journal": "J Feline Med Surg",
+      "published": "2026-Sep",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Animals"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693626/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42693929",
+      "doi": "10.1093/ajh/hpag109",
+      "title": "Implementation of clinical hypertension guidelines and single pill combinations: a qualitative study in Australian general practice.",
+      "journal": "Am J Hypertens",
+      "published": "2026-Dec-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693929/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42695459",
+      "doi": "10.1097/HJH.0000000000004389",
+      "title": "Hypertensive disorders of pregnancy and the risk of hypertension, cardiovascular and kidney disease: An International Society of Hypertension position paper endorsed by the World Hypertension League and the European Society of Hypertension.",
+      "journal": "J Hypertens",
+      "published": "2026-Nov-01",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Female",
+        "Humans",
+        "Pregnancy"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42695459/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42702264",
+      "doi": "10.1016/j.ahj.2026.107595",
+      "title": "Incidence, medical therapy, and outcomes in heart failure with improved ejection fraction across guideline definitions.",
+      "journal": "Am Heart J",
+      "published": "2027-Jan",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42702264/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42703764",
+      "doi": "10.4244/EIJ-D-25-01372",
+      "title": "Multimodality imaging for pre-, intra-, and postprocedural guidance of left atrial appendage closure: a European Left Atrial Appendage Closure Club (ELAACC) expert consensus statement.",
+      "journal": "EuroIntervention",
+      "published": "2026-Sep-07",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42703764/",
+      "topics": [
+        "guideline-atrial-fibrillation"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42704524",
+      "doi": "10.1007/s11886-026-02413-0",
+      "title": "The 2025 AHA/ACC Hypertension Guidelines: Key Updates, Historical Context, and Clinical Implications.",
+      "journal": "Curr Cardiol Rep",
+      "published": "2026-Sep-07",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42704524/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42705705",
+      "doi": "10.1183/13993003.01178-2026",
+      "title": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension.",
+      "journal": "Eur Respir J",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42705705/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42705842",
+      "doi": "10.1136/openhrt-2026-004265",
+      "title": "Nationwide LDL-C goal attainment in high-risk and very-high-risk patients in Denmark: real-world lipid management and simulated impact of guideline implementation.",
+      "journal": "Open Heart",
+      "published": "2026-Sep-07",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Aged",
+        "Male",
+        "Female",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42705842/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42706204",
+      "doi": "10.3760/cma.j.cn112147-20260519-00285",
+      "title": "[Expert consensus on standardized ultrasound screening for lower extremity deep vein thrombosis in prevention and management of venous thromboembolism].",
+      "journal": "Zhonghua Jie He He Hu Xi Za Zhi",
+      "published": "2026-Sep-12",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42706204/",
+      "topics": [
+        "guideline-venous-thromboembolism"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42706896",
+      "doi": "10.1093/ejhf/xuag294",
+      "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial.",
+      "journal": "Eur J Heart Fail",
+      "published": "2026-Dec-18",
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Aged",
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42706896/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42708198",
+      "doi": "10.23785/PRAXIS.2026.08.002",
+      "title": "[Dyslipidaemia guideline issued by the Department of Internal Medicine (DIM) at the University Hospital Zurich (USZ)].",
+      "journal": "Praxis (Bern 1994)",
+      "published": "2026-Aug",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42708198/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42709184",
+      "doi": "10.1007/s00198-026-08178-0",
+      "title": "Clinical guidance on evaluation and management of bone fragility in patients with monoclonal gammopathy of undetermined significance (MGUS): an IOF position statement.",
+      "journal": "Osteoporos Int",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Practice Guideline",
+        "Consensus Statement"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709184/",
+      "topics": [
+        "guideline-osteoporosis"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42709273",
+      "doi": "10.1007/s11883-026-01465-5",
+      "title": "Top 10 Concepts in Secondary ASCVD Prevention From the 2026 ACC/AHA Dyslipidemia Guideline: What Is New and Why It Matters.",
+      "journal": "Curr Atheroscler Rep",
+      "published": "2026-Sep-08",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709273/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42709956",
+      "doi": "10.1111/jep.70591",
+      "title": "Health System Integration and Equity in Type 2 Diabetes Prevention: A Comparative Policy Analysis of Seven National Guidelines.",
+      "journal": "J Eval Clin Pract",
+      "published": "2026-Sep",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709956/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42711516",
+      "doi": "10.1007/s11606-026-10791-y",
+      "title": "Translating Guidelines into Practice: Implementation of NT-proBNP Testing for Early Heart Failure Detection in Diabetes, a Narrative Review.",
+      "journal": "J Gen Intern Med",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [
+        {
+          "type": "ErratumIn",
+          "pmid": "42993460"
+        }
+      ],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42711516/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42720139",
+      "doi": "10.1080/25787489.2026.2728496",
+      "title": "Heart failure among people with HIV: prescription of guideline-directed medical therapy.",
+      "journal": "HIV Res Clin Pract",
+      "published": "2026-Dec-31",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42720139/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42723131",
+      "doi": "10.1097/JCMA.0000000000001427",
+      "title": "2026 Taiwan guidelines for the acute pharmacologic treatment of migraine in adults.",
+      "journal": "J Chin Med Assoc",
+      "published": "2026-Nov-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42723131/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42733258",
+      "doi": "10.3760/cma.j.cn112138-20260228-00113",
+      "title": "[Expert consensus on initial combination lipid-lowering therapy in patients with type 2 diabetes mellitus and hypertension (2026)].",
+      "journal": "Zhonghua Nei Ke Za Zhi",
+      "published": "2026-Sep-01",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42733258/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42735406",
+      "doi": "10.7326/ANNALS-26-01374",
+      "title": "A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction.",
+      "journal": "Ann Intern Med",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735406/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42735412",
+      "doi": "10.7326/ANNALS-26-02326",
+      "title": "Evaluation and Management of Anemia in Chronic Kidney Disease: Synopsis of the Kidney Disease: Improving Global Outcomes 2026 Clinical Practice Guideline.",
+      "journal": "Ann Intern Med",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735412/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42736570",
+      "doi": "10.1186/s13054-026-06200-9",
+      "title": "Use of landiolol in septic shock patients with new onset of atrial fibrillation: a European Delphi consensus.",
+      "journal": "Crit Care",
+      "published": "2026-Aug-07",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42736570/",
+      "topics": [
+        "guideline-atrial-fibrillation"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42740758",
+      "doi": "10.36416/1806-3756/e20250528",
+      "title": "Brazilian guidelines for the pharmacological treatment of pulmonary hypertension. Official document of the Brazilian Thoracic Society based on the Grading of Recommendations Assessment, Development, and Evaluation methodology.",
+      "journal": "Respir Res Clin Pract",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42740758/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42744915",
+      "doi": "10.1007/s00125-026-06840-0",
+      "title": "2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes.",
+      "journal": "Diabetologia",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42744915/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42747316",
+      "doi": "10.1182/bloodadvances.2025015950",
+      "title": "American Society of Hematology 2026 guidelines for diagnosis of iron deficiency.",
+      "journal": "Blood Adv",
+      "published": "2026-Nov-10",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42747316/",
+      "topics": [
+        "guideline-iron-deficiency"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "iron-deficiency"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42749319",
+      "doi": "10.7507/1002-1892.202607056",
+      "title": "[Expert consensus on clinical pathway for high-conformity total knee arthroplasty through a minimally invasive surgical approach].",
+      "journal": "Zhongguo Xiu Fu Chong Jian Wai Ke Za Zhi",
+      "published": "2026-Sep-15",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42749319/",
+      "topics": [
+        "guideline-osteoarthritis"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42749602",
+      "doi": "10.1016/j.bulcan.2026.06.004",
+      "title": "[Management of venous thromboembolism in children with acute lymphoblastic leukemia: Recommendations from the harmonization workshops of the Leukemia Committee of the French Society for Childhood Cancer (SFCE)].",
+      "journal": "Bull Cancer",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract",
+        "Consensus Statement",
+        "Review"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans",
+        "Child",
+        "Adolescent"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42749602/",
+      "topics": [
+        "guideline-venous-thromboembolism"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42754239",
+      "doi": "10.1016/j.hrthm.2026.08.046",
+      "title": "Heart Rhythm Society and Heart Rhythm Advocates position statement: Prior authorization in cardiac electrophysiology: Evidence, policy, and reform.",
+      "journal": "Heart Rhythm",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42754239/",
+      "topics": [
+        "guideline-atrial-fibrillation"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42758313",
+      "doi": "10.1007/s00508-026-02813-w",
+      "title": "[Implementation of a national lung cancer screening in Austria : Position paper of the Austrian Radiological Society (ÖRG), the Austrian Society of Pneumology (ÖGP), the Austrian Society of General Practice and Family Medicine (ÖGAM) and the Austrian Society of Thoracic Surgery (ÖGTC)].",
+      "journal": "Wien Klin Wochenschr",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42758313/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42766227",
+      "doi": "10.1007/s10792-026-04229-x",
+      "title": "Unit-based evaluation of retinopathy of prematurity screening practices in Turkiye within the framework of current guidelines.",
+      "journal": "Int Ophthalmol",
+      "published": "2026-Sep-21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42766227/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42766240",
+      "doi": "10.1007/s10286-026-01238-9",
+      "title": "Utility and best practices for clinical diagnostic testing of the autonomic nervous system: A Consensus Statement Endorsed by the American Autonomic Society and the American Association of Neuromuscular & Electrodiagnostic Medicine.",
+      "journal": "Clin Auton Res",
+      "published": "2026-Sep-21",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42766240/",
+      "topics": [
+        "guideline-orthostatic"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42768962",
+      "doi": "10.1177/0272989X261484970",
+      "title": "Women's Attitudes toward the 2024 US Preventive Services Task Force Mammography Screening Guideline.",
+      "journal": "Med Decis Making",
+      "published": "2027-Jan",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Adult",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42768962/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42772884",
+      "doi": "10.1136/bmjopen-2026-122364",
+      "title": "Differential uptake of SGLT2 inhibitors in England following heart failure guideline expansion: a controlled interrupted time series analysis.",
+      "journal": "BMJ Open",
+      "published": "2026-Sep-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42772884/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42778524",
+      "doi": "10.1071/SH26121",
+      "title": "Sexually transmitted infection testing among U.S. adolescents in relation to U.S. Preventive Services Task Force screening guidelines.",
+      "journal": "Sex Health",
+      "published": "2026-Oct-20",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Adolescent",
+        "Female",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42778524/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42785202",
+      "doi": "10.1016/j.jvir.2026.109020",
+      "title": "Interventions in Acute Venous Thrombosis: Proceedings from the Society of Interventional Radiology Foundation Research Consensus Panel.",
+      "journal": "J Vasc Interv Radiol",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Consensus Statement",
+        "Editorial"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42785202/",
+      "topics": [
+        "guideline-venous-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42786624",
+      "doi": "10.1161/JAHA.126.050448",
+      "title": "Social Determinants of Guideline-Directed Oral Anticoagulation Prescription in Patients With Atrial Fibrillation Without Contraindications: Findings From the American Heart Association Get With the Guidelines-Atrial Fibrillation Registry.",
+      "journal": "J Am Heart Assoc",
+      "published": "2026-Oct-06",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42786624/",
+      "topics": [
+        "guideline-atrial-fibrillation"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42786897",
+      "doi": "10.1177/08968608261458140",
+      "title": "Joint International Society of Renal Nutrition and Metabolism (ISRNM) and International Society for Peritoneal Dialysis (ISPD) practice recommendation on nutrition management in peritoneal dialysis.",
+      "journal": "Perit Dial Int",
+      "published": "2026-Sep",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42786897/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42804305",
+      "doi": null,
+      "title": "Regenerative Therapies in the Management of Chronic Low Back Pain from Evidence to Practice: An Analytical Summary of the 2025 Comprehensive Evidence-Based Guidelines.",
+      "journal": "Pain Physician",
+      "published": "2026-Sep",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42804305/",
+      "topics": [
+        "guideline-low-back-pain"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "low-back-pain"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42806274",
+      "doi": "10.1002/dta.70158",
+      "title": "2026 Consensus for the Use of Alcohol Markers in Hair for Supporting the Assessment of Abstinence and Chronic Alcohol Consumption.",
+      "journal": "Drug Test Anal",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42806274/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42808058",
+      "doi": "10.36416/1806-3756/e20250391",
+      "title": "Sociodemographic profile of individuals eligible for lung cancer screening according to Brazilian guidelines: a national analysis.",
+      "journal": "Respir Res Clin Pract",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Male",
+        "Female",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42808058/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42809786",
+      "doi": "10.4067/s0034-98872026000701070",
+      "title": "Chilean Multidisciplinary Consensus on the Use of GLP-1 Receptor Agonists: Recommendations Based on the GRADE Methodology.",
+      "journal": "Rev Med Chil",
+      "published": "2026-Jul",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42809786/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "metabolic-syndrome",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42812097",
+      "doi": "10.31083/BJHM55548",
+      "title": "An Algorithm for Inferior Vena Cava Filter Placement in Severely Injured Patients: A Systematic Review-Based Consensus and Guidelines by SMA-VS.",
+      "journal": "Br J Hosp Med (Lond)",
+      "published": "2026-Sep-10",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42812097/",
+      "topics": [
+        "guideline-venous-thromboembolism"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42814157",
+      "doi": "10.1007/s00592-026-02798-y",
+      "title": "Bridging the gap in early cardio-renal risk prevention in type 2 diabetes: evidence, guidelines, and real-world insights from the PRECARE NO LiMITS initiative.",
+      "journal": "Acta Diabetol",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42814157/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42819356",
+      "doi": "10.29063/ajrh2026/v30i18.3",
+      "title": "Factors influencing compliance with cervical cancer screening guidelines among women aged 30 to 49 years in Morocco.",
+      "journal": "Afr J Reprod Health",
+      "published": "2026-Oct-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42819356/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42825450",
+      "doi": "10.2337/dci26-0141",
+      "title": "Management of Type 2 Diabetes, 2026. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
+      "journal": "Diabetes Care",
+      "published": "2026-Dec-01",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "Review"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42825450/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42825923",
+      "doi": "10.1007/s00125-026-06855-7",
+      "title": "Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
+      "journal": "Diabetologia",
+      "published": "2027-Jan",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [
+        {
+          "type": "ErratumIn",
+          "pmid": "42955083"
+        }
+      ],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42825923/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42828563",
+      "doi": "10.1007/s00198-026-08247-4",
+      "title": "OsteoCHAT: real-world patient evaluation and benchmarking of a guideline-grounded osteoporosis chatbot.",
+      "journal": "Osteoporos Int",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42828563/",
+      "topics": [
+        "guideline-osteoporosis"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42830034",
+      "doi": null,
+      "title": "IMPACT OF STEM CELL THERAPY ADDED TO GUIDELINE-DIRECTED MEDICAL THERAPY ON QUALITY OF LIFE IN PATIENTS WITH ISCHEMIC CARDIOMYOPATHY.",
+      "journal": "Georgian Med News",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42830034/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42832700",
+      "doi": "10.1590/2175-8239-JBN-2026-0093en",
+      "title": "Recommendations of the Brazilian Society of Nephrology for the management of chronic kidney disease in primary health care.",
+      "journal": "J Bras Nefrol",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42832700/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42834368",
+      "doi": "10.1186/s12875-026-03553-6",
+      "title": "Reclassification of office blood pressure categories according to the 2024 European Society of Cardiology guidelines and its implications for clinical practice in primary care: a cross-sectional study.",
+      "journal": "BMC Prim Care",
+      "published": "2026-Sep-11",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42834368/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42836327",
+      "doi": "10.1093/eschf/xvag223",
+      "title": "Nurse led titration of guideline-directed medical therapy for heart failure: an operative flow chart.",
+      "journal": "ESC Heart Fail",
+      "published": "2026-Aug-27",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42836327/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42836823",
+      "doi": "10.1111/jep.70630",
+      "title": "Guideline Adherence and Variability in AI-Assisted Surgical Decision-Making for Low Back Pain.",
+      "journal": "J Eval Clin Pract",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42836823/",
+      "topics": [
+        "guideline-low-back-pain"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "low-back-pain"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42837114",
+      "doi": "10.1590/2175-8239-JBN-2026-0161en",
+      "title": "Recommendations of the Brazilian Society of Nephrology for hemodiafiltration in maintenance dialysis therapy.",
+      "journal": "J Bras Nefrol",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42837114/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42838004",
+      "doi": "10.1016/j.preghy.2026.101528",
+      "title": "Preconception and first trimester blood pressure: risks of hypertensive disorders in pregnancy using AHA guidelines.",
+      "journal": "Pregnancy Hypertens",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Pregnancy",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42838004/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42844660",
+      "doi": "10.1097/JCMA.0000000000001432",
+      "title": "Temporal and institutional differences in heart failure guideline adherence in Taiwan.",
+      "journal": "J Chin Med Assoc",
+      "published": "2026-Nov-01",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "level": "cohort",
+      "population_mesh": [
+        "Aged",
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42844660/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42855768",
+      "doi": "10.3760/cma.j.cn112137-20260507-01214",
+      "title": "[Chinese guideline for the laboratory diagnosis of venous thromboembolism (2026 edition)].",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "published": "2026-Oct-13",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855768/",
+      "topics": [
+        "guideline-venous-thromboembolism"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42855941",
+      "doi": "10.1080/14779072.2026.2748165",
+      "title": "Left ventricular ejection fraction recovery under contemporary quadruple guideline-directed therapy and the need for ICD/CRT-D implantation in HFrEF: a retrospective single-center cohort study.",
+      "journal": "Expert Rev Cardiovasc Ther",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855941/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42857934",
+      "doi": "10.12740/PP/224831",
+      "title": "Reducing the risk of obesity, diabetes, and metabolic disorders in patients treated with antipsychotics - recommendations of the Polish Psychiatric Association Part II: diagnostics and pharmacological treatment.",
+      "journal": "Psychiatr Pol",
+      "published": "2026-Aug-30",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42857934/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42858041",
+      "doi": "10.1161/JAHA.125.049525",
+      "title": "Guideline-Directed Treatment Eligibility and Burden of Untreated Stage-1 Hypertension Under the 2025 American College of Cardiology/American Heart Association Hypertension Guideline: Insights From NHANES 2015 to 2020.",
+      "journal": "J Am Heart Assoc",
+      "published": "2026-Oct-20",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Male",
+        "Adult",
+        "Female",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42858041/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42860272",
+      "doi": "10.1183/13993003.01186-2026",
+      "title": "ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea.",
+      "journal": "Eur Respir J",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Systematic Review"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42860272/",
+      "topics": [
+        "guideline-sleep-apnea"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "obstructive-sleep-apnea",
+        "atrial-fibrillation",
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42864065",
+      "doi": "10.1253/circj.CJ-26-0356",
+      "title": "Phenotyping Heart Failure With Preserved Ejection Fraction in Japan - Position Paper on Current Evidence and Future Directions.",
+      "journal": "Circ J",
+      "published": "2026-Oct-23",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42864065/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42891733",
+      "doi": "10.1007/s10072-026-09487-2",
+      "title": "Italian adaptation of international recommendations for the management of restless legs syndrome: A consensus statement by the scientific committee of RLS-Italia.",
+      "journal": "Neurol Sci",
+      "published": "2026-Oct-17",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42891733/",
+      "topics": [
+        "guideline-restless-legs"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "restless-legs-syndrome"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42906949",
+      "doi": "10.1093/eurheartj/ehag744",
+      "title": "Acute heart failure in emergency settings.",
+      "journal": "Eur Heart J",
+      "published": "2026-Dec-09",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42906949/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42907045",
+      "doi": "10.1053/j.ajkd.2026.07.006",
+      "title": "KDOQI Commentary on the 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults.",
+      "journal": "Am J Kidney Dis",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42907045/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42907218",
+      "doi": "10.3760/cma.j.cn112148-20260104-00006",
+      "title": "[Expert consensus on non-invasive cardiac imaging for the evaluation of heart failure].",
+      "journal": "Zhonghua Xin Xue Guan Bing Za Zhi",
+      "published": "2026-Oct-24",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42907218/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42909506",
+      "doi": "10.1097/HJH.0000000000004451",
+      "title": "2026 International Society of Hypertension Global Hypertension Practice Guidelines.",
+      "journal": "J Hypertens",
+      "published": "2026-Dec-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42909506/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42922129",
+      "doi": "10.53738/REVMED.2026.22.980.49129",
+      "title": "[Non-pharmacological management of chronic heart failure].",
+      "journal": "Rev Med Suisse",
+      "published": "2026-Oct-21",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42922129/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42925367",
+      "doi": "10.1007/s11883-026-01477-1",
+      "title": "Using Implementation Science to Improve Guidelines-Based Care to Lower Atherosclerosis Risk Due to Familial Hypercholesterolemia.",
+      "journal": "Curr Atheroscler Rep",
+      "published": "2026-Oct-24",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42925367/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42925661",
+      "doi": "10.1016/j.msksp.2026.103674",
+      "title": "Assessing physicians' knowledge, attitudes, beliefs, and guideline adherence in the management of low back pain: A multidimensional evaluation.",
+      "journal": "Musculoskelet Sci Pract",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Male",
+        "Female",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42925661/",
+      "topics": [
+        "guideline-low-back-pain"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "low-back-pain"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42927957",
+      "doi": "10.3760/cma.j.cn112137-20260313-00700",
+      "title": "[Expert consensus on practice of echocardiography in adult pulmonary hypertension (2026 edition)].",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "published": "2026-Oct-27",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42927957/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42929743",
+      "doi": "10.1111/jep.70703",
+      "title": "Quality Disparities and Recommendation Consistency of Cervical Cancer Screening Guidelines: A Systematic Appraisal With the AGREE II Instrument.",
+      "journal": "J Eval Clin Pract",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans",
+        "Female"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42929743/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42932934",
+      "doi": "10.1097/MOL.0000000000001063",
+      "title": "Bridging the Atlantic: converging paths, diverging approaches: a comparative review of the 2025 European Society of Cardiology/European Atherosclerosis Society focused update and the 2026 American College of Cardiology/American Heart Association guideline on dyslipidaemia management.",
+      "journal": "Curr Opin Lipidol",
+      "published": "2026-Dec-01",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Comparative Study"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42932934/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42934266",
+      "doi": "10.1038/s41440-026-02790-7",
+      "title": "Key highlights of the 2026 Taiwan Hypertension Society guidelines for the management of hypertension in older adults.",
+      "journal": "Hypertens Res",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Aged",
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42934266/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation",
+        "hypertension",
+        "vasovagal-syncope",
+        "orthostatic-hypotension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42944684",
+      "doi": "10.1001/jamanetworkopen.2026.40858",
+      "title": "Prescribing SGLTis and GLP-1 RAs for Patients With Type 2 Diabetes, Guideline Updates, and Longitudinal Knowledge Assessment Scores.",
+      "journal": "JAMA Netw Open",
+      "published": "2026-Oct-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42944684/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42944772",
+      "doi": "10.1007/s00508-026-02822-9",
+      "title": "[Iodinated and gadolinium-based contrast agents and kidney disease: consensus statement of the Austrian Society for Radiology (OERG) and the Austrian Society of Nephrology (ÖGN)].",
+      "journal": "Wien Klin Wochenschr",
+      "published": "2026-Nov",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42944772/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42955303",
+      "doi": "10.1007/s00115-026-02026-6",
+      "title": "[Update of the S3 guidelines \"Screening, diagnosis, and treatment of alcohol-use disorders\"].",
+      "journal": "Nervenarzt",
+      "published": "2026-Nov",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Female",
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42955303/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42959053",
+      "doi": "10.3389/fendo.2026.1907308",
+      "title": "Quality of osteoporosis management guidelines produced in China: a systematic review.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42959053/",
+      "topics": [
+        "guideline-osteoporosis"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42959116",
+      "doi": "10.3389/fendo.2026.1943964",
+      "title": "Clinical guidelines for the management of osteoporosis in China: a systematic review.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42959116/",
+      "topics": [
+        "guideline-osteoporosis"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42960735",
+      "doi": "10.1161/JAHA.126.049902",
+      "title": "Rationale and Design of a Parallel Randomized Trial of a DASH-Enhanced Portfolio Diet With or Without Ultra-Processed Plant Proteins for Blood Pressure and Other Cardiometabolic Risk Factors in Adults With Hypertension and Obesity: The Substitution of High With Low Ultra-Processed Soy Protein Foods in a Guideline-Based Diet Intervention on Cardiometabolic Health Trial.",
+      "journal": "J Am Heart Assoc",
+      "published": "2026-Nov-03",
+      "publication_types": [
+        "Clinical Trial Protocol",
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Adult",
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42960735/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42961023",
+      "doi": "10.14744/AnatolJCardiol.2026.6648",
+      "title": "Joint Expert Consensus Report on the Diagnosis and Management of Pulmonary Arterial Hypertension in Türkiye In collaboration with Turkish Society of Cardiology, Turkish Thoracic Society and Pulmonary Vascular Disease Research Association (ADHAD).",
+      "journal": "Anatol J Cardiol",
+      "published": "2026-Oct",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961023/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42961969",
+      "doi": "10.1371/journal.pone.0361302",
+      "title": "Reporting of research priorities in migraine clinical practice guidelines still need improvement-A methodological analysis.",
+      "journal": "PLoS One",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961969/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42962955",
+      "doi": "10.1016/j.amjmed.2026.10.028",
+      "title": "Guideline-directed medical therapy implementation and its association with cardiac adverse events across cardiac and noncardiac risk domains.",
+      "journal": "Am J Med",
+      "published": "2027-Feb",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Aged",
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42962955/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42963239",
+      "doi": "10.1016/j.numecd.2026.105004",
+      "title": "The 2025-2030 dietary guidelines for Americans through the lens of diabetes: what the Mediterranean diet can teach. Perspective from the nutrition and diabetes study group of Italian diabetes societies AMD-SID and the Italian society of dietetics and clinical nutrition (ADI).",
+      "journal": "Nutr Metab Cardiovasc Dis",
+      "published": "2027-Jan",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42963239/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42965135",
+      "doi": "10.5334/gh.1596",
+      "title": "Barriers and Enablers to Guideline-Directed Prescribing for Heart Failure with Reduced Ejection Fraction: A Multi-Stakeholder Qualitative Study.",
+      "journal": "Glob Heart",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Male",
+        "Female"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42965135/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42970834",
+      "doi": "10.1177/21501319261505033",
+      "title": "Hyperlipidemia Management in Primary Care: A Practical Review of Risk Stratification, Guideline Directed Therapy and Emerging Lipid Lowering Treatment.",
+      "journal": "J Prim Care Community Health",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970834/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42972504",
+      "doi": "10.1186/s12891-026-10221-4",
+      "title": "Why are there so many different guidelines? A qualitative study of the low back pain policy landscape in Australia.",
+      "journal": "BMC Musculoskelet Disord",
+      "published": "2026-Aug-05",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42972504/",
+      "topics": [
+        "guideline-low-back-pain"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "low-back-pain"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42986795",
+      "doi": "10.5888/pcd23.260139",
+      "title": "Clinical Protocols and Guidelines for Hypertension and Diabetes in Incarcerated Populations: A Scoping Review.",
+      "journal": "Prev Chronic Dis",
+      "published": "2026-Nov-05",
+      "publication_types": [
+        "Journal Article",
+        "Scoping Review"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42986795/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42987129",
+      "doi": "10.1177/21501319261504781",
+      "title": "Global Trends in Guideline-Directed Medical Therapy for Patients With Heart Failure: A Bibliometric and Thematic Analysis of Articles Indexed in Scopus (2013-2025).",
+      "journal": "J Prim Care Community Health",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987129/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "42998980",
+      "doi": "10.1007/s40266-026-01345-2",
+      "title": "Healthcare Professionals' Priorities for Guidelines on Deprescribing Antihyperglycemics: A Mixed-Methods Study.",
+      "journal": "Drugs Aging",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42998980/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43006793",
+      "doi": "10.1093/eschf/xvag279",
+      "title": "Adoption of ESC guideline-directed heart failure pharmacotherapy and post-discharge outcomes: a nationwide German claims-based cohort study.",
+      "journal": "ESC Heart Fail",
+      "published": "2026-Nov-06",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43006793/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43008539",
+      "doi": "10.1016/j.autneu.2026.103504",
+      "title": "Autonomic syncope admissions: Evaluation of current practice and application of the ESC guideline on syncope.",
+      "journal": "Auton Neurosci",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008539/",
+      "topics": [
+        "guideline-syncope"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "vasovagal-syncope",
+        "orthostatic-hypotension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43010753",
+      "doi": "10.3760/cma.j.cn112137-20260602-01440",
+      "title": "[Expert consensus on light therapy for the treatment of insomnia disorder (2026 edition)].",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "published": "2026-Nov-10",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43010753/",
+      "topics": [
+        "guideline-insomnia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43015148",
+      "doi": "10.1016/j.hlc.2026.10.001",
+      "title": "2026 iCARDIO Alliance Global Implementation Guidelines on Heart Failure.",
+      "journal": "Heart Lung Circ",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43015148/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43018043",
+      "doi": "10.1161/JAHA.126.053443",
+      "title": "Population Impact of the 2026 American College of Cardiology/American Heart Association Dyslipidemia Guideline on Lipid-Lowering Therapy Eligibility Among US Adults.",
+      "journal": "J Am Heart Assoc",
+      "published": "2026-Nov-17",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43018043/",
+      "topics": [
+        "guideline-dyslipidemia"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43021464",
+      "doi": "10.1097/JCMA.0000000000001446",
+      "title": "2026 Taiwan Headache Society guidelines of CGRP-targeted therapies for migraine prevention.",
+      "journal": "J Chin Med Assoc",
+      "published": "2026-Dec-01",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43021464/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43026102",
+      "doi": "10.1016/j.vasdi.2026.10.008",
+      "title": "Duplex ultrasound examination of superficial venous insufficiency of the lower limbs: A methodology proposal from the French Society of Vascular Medicine and the French Society of Phlebology.",
+      "journal": "Vasc Dis (Paris)",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43026102/",
+      "topics": [
+        "guideline-venous-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43031919",
+      "doi": "10.3389/fendo.2026.1998518",
+      "title": "Quality-recommendation paradox in adult hypothyroidism guidelines: a systematic appraisal of methodological quality, recommendation consistency, and citation impact.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43031919/",
+      "topics": [
+        "guideline-thyroid"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43035558",
+      "doi": "10.1007/s10072-026-09538-8",
+      "title": "Recommendations on key aspects of migraine prevention: A Delphi consensus among experts of the headache study group of the Spanish society of neurology (GECSEN).",
+      "journal": "Neurol Sci",
+      "published": "2026-Nov-16",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035558/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43035656",
+      "doi": "10.1186/s12882-026-05270-9",
+      "title": "Anticoagulation for atrial fibrillation in adults with advanced kidney disease: UK kidney association clinical practice guideline.",
+      "journal": "BMC Nephrol",
+      "published": "2026-Aug-19",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035656/",
+      "topics": [
+        "guideline-atrial-fibrillation"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43039209",
+      "doi": "10.1016/j.amjcard.2026.11.006",
+      "title": "Beyond the Guidelines: Successful CRT-D Rescue in Patients Unable to Tolerate Guideline-Directed Medical Therapy.",
+      "journal": "Am J Cardiol",
+      "published": "2027-Jan-15",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "level": "case_report",
+      "population_mesh": [
+        "Humans",
+        "Male",
+        "Female",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039209/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43046868",
+      "doi": "10.1093/europace/euag331",
+      "title": "Evaluation of the European Society of Cardiology guideline-based risk stratification of syncope patients in the emergency department: a post hoc analysis of the SYNERGY trial.",
+      "journal": "Europace",
+      "published": "2026-Dec-02",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43046868/",
+      "topics": [
+        "guideline-syncope"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation",
+        "vasovagal-syncope"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43058720",
+      "doi": "10.1186/s12978-026-02440-8",
+      "title": "Contraceptive decision-making in women with migraine: integrating guidelines, vascular risk, and clinical practice.",
+      "journal": "Reprod Health",
+      "published": "2026-Aug-26",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans",
+        "Female"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43058720/",
+      "topics": [
+        "guideline-migraine"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43064604",
+      "doi": "10.1016/j.endien.2026.501829",
+      "title": "Consensus document SED-SEEN-SEMERGEN-SEMFyC-SEMG on the use of continuous glucose monitoring in people with type 2 diabetes mellitus on basal insulin therapy.",
+      "journal": "Endocrinol Diabetes Nutr (Engl Ed)",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "Practice Guideline"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43064604/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43075854",
+      "doi": "10.1002/jor.70330",
+      "title": "2026 International Consensus Meeting on Preclinical Models of Osteoarthritis: Summary From the Workgroup on Post-Traumatic Osteoarthritis.",
+      "journal": "J Orthop Res",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Animals",
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43075854/",
+      "topics": [
+        "guideline-osteoarthritis"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43079828",
+      "doi": "10.3760/cma.j.cn112137-20260612-01527",
+      "title": "[Expert consensus on blood pressure and vascular assessment and multidisciplinary management of adult Takayasu arteritis (2026 edition)].",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "published": "2026-Nov-24",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079828/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43081679",
+      "doi": "10.1093/ndt/gfag214",
+      "title": "Learning points for nephrologists from the 2026 European Society of Cardiology (ESC) Guidelines for the management of cardiovascular disease and chronic kidney disease, developed in collaboration with the ERA.",
+      "journal": "Nephrol Dial Transplant",
+      "published": "2026-Dec-23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43081679/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43084531",
+      "doi": "10.1371/journal.pone.0363674",
+      "title": "Discontinuation or downtitration of guideline-directed medical therapy for heart failure after changes in kidney function.",
+      "journal": "PLoS One",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Aged",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084531/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43094123",
+      "doi": "10.1111/jep.70753",
+      "title": "Quality and Implementability of Recent Hypertension Clinical Practice Guidelines: A Systematic Review.",
+      "journal": "J Eval Clin Pract",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094123/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43095859",
+      "doi": "10.1714/4813.48421",
+      "title": "[Antithrombotic therapy in chronic kidney disease: new evidence, the 2026 ESC guidelines and future directions].",
+      "journal": "G Ital Cardiol (Rome)",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "English Abstract"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095859/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43095861",
+      "doi": "10.1714/4813.48423",
+      "title": "[ANMCO Position paper in collaboration with ITACARE-P: Cardiac contractility modulation in the care and rehabilitation pathway of patients with heart failure: from mechanisms of action to clinical evidence].",
+      "journal": "G Ital Cardiol (Rome)",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Consensus Statement",
+        "English Abstract",
+        "Journal Article"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095861/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43098631",
+      "doi": "10.1053/j.semvascsurg.2026.09.007",
+      "title": "AAA Screening Gaps and Comparison of US and International Guidelines.",
+      "journal": "Semin Vasc Surg",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098631/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43099939",
+      "doi": "10.1002/clc.70541",
+      "title": "A Heart Failure Guideline-Directed Medical Therapy Program: Lessons for Clinical Translation and Future Implementation.",
+      "journal": "Clin Cardiol",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099939/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43104332",
+      "doi": "10.1186/s12872-026-06584-0",
+      "title": "Application of guideline-directed medical therapy in women with chronic heart failure.",
+      "journal": "BMC Cardiovasc Disord",
+      "published": "2026-Sep-07",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104332/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43105721",
+      "doi": "10.5334/aogh.5540",
+      "title": "Consensus Conference Series on Dysglycemia-Based Chronic Disease in Latin America: The Mexican Transculturalization.",
+      "journal": "Ann Glob Health",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105721/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43105756",
+      "doi": "10.5334/gh.1606",
+      "title": "Guideline-Directed Medical Therapy and Ejection Fraction Recovery in a Specialised Heart Failure Programme in Colombia: A Registry-Based Cohort Study.",
+      "journal": "Glob Heart",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Male",
+        "Female",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105756/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43114790",
+      "doi": "10.18553/jmcp.2026.32.12.1529",
+      "title": "Expert consensus on best practice for prior authorization in pulmonary arterial hypertension using a modified Delphi method.",
+      "journal": "J Manag Care Spec Pharm",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114790/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43114963",
+      "doi": "10.1002/clc.70533",
+      "title": "Association of Isolated Diastolic Hypertension With Acute Myocardial Infarction, Cerebrovascular Events, and All-Cause Mortality: A Comparison of ACC/AHA and ESC/NICE Guideline Definitions.",
+      "journal": "Clin Cardiol",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study",
+        "Multicenter Study"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114963/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43116421",
+      "doi": "10.1002/clc.70542",
+      "title": "Worsening Heart Failure Events Associated With Higher Morbidity and Mortality in Patients Despite Guideline-Directed Medical Therapy.",
+      "journal": "Clin Cardiol",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Aged",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116421/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43118321",
+      "doi": "10.1080/08037051.2026.2721071",
+      "title": "Target blood pressure achievement in a structured guideline-based multidisciplinary care pathway for uncomplicated hypertension: a prospective single-centre evaluation.",
+      "journal": "Blood Press",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118321/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43119449",
+      "doi": "10.3949/ccjm.93a.26064",
+      "title": "2025 AHA/ACC high blood pressure guideline update: What matters in practice.",
+      "journal": "Cleve Clin J Med",
+      "published": "2026-Dec-01",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119449/",
+      "topics": [
+        "guideline-hypertension"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43137049",
+      "doi": "10.1093/joneph/aajag093",
+      "title": "The translation of interventional study findings for adults requiring maintenance dialysis into clinical practice guidelines: a systematic review.",
+      "journal": "J Nephrol",
+      "published": "2026-Dec-04",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137049/",
+      "topics": [
+        "guideline-chronic-kidney-disease"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43138088",
+      "doi": "10.4067/s0034-98872026000901412",
+      "title": "Assessment and Management of Hepatic Steatosis in People with Type 2 Diabetes Mellitus in Primary Care: A Proposal by SOCHIDIAB and ACHHEP.",
+      "journal": "Rev Med Chil",
+      "published": "2026-Sep",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138088/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43139710",
+      "doi": "10.1016/j.semperi.2026.152339",
+      "title": "Pre-discharge neonatal G6PD status assessment and management in the United States: Implementation considerations for AAP hyperbilirubinemia guidelines.",
+      "journal": "Semin Perinatol",
+      "published": "2027-Feb",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139710/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43174991",
+      "doi": "10.3390/nu18234025",
+      "title": "Recommendations for the Screening, Diagnosis, and Management of Sarcopenia in Older Adults: A Systematic Review of Clinical Practice Guidelines.",
+      "journal": "Nutrients",
+      "published": "2026-Nov-30",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Aged",
+        "Female",
+        "Humans",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174991/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43199910",
+      "doi": "10.1186/s12882-026-05394-y",
+      "title": "Anticoagulation for venous thromboembolism in adults with advanced kidney disease: UK Kidney Association clinical practice guideline.",
+      "journal": "BMC Nephrol",
+      "published": "2026-Sep-25",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199910/",
+      "topics": [
+        "guideline-venous-thromboembolism"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "chronic-kidney-disease",
+        "deep-vein-thrombosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43200551",
+      "doi": "10.1111/1753-0407.70313",
+      "title": "Diabetic Panvascular Disease: Pathological Mechanisms, Guideline-Directed Pharmacotherapy, and Emerging Drug Targets.",
+      "journal": "J Diabetes",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "level": "review",
+      "population_mesh": [
+        "Humans",
+        "Animals"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200551/",
+      "topics": [
+        "guideline-diabetes"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43212639",
+      "doi": "10.1186/s42358-026-00582-8",
+      "title": "2025 Recommendations of the Brazilian society of Rheumatology for the non-pharmacological treatment of knee osteoarthritis.",
+      "journal": "Adv Rheumatol",
+      "published": "2026-Sep-25",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ],
+      "level": "guideline",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212639/",
+      "topics": [
+        "guideline-osteoarthritis"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43234471",
+      "doi": "10.1136/bjsports-2026-112563",
+      "title": "Recommendations for cardiac screening and management of cardiovascular conditions in adult professional football players: a FIFA consensus statement.",
+      "journal": "Br J Sports Med",
+      "published": "2026-Dec-23",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234471/",
+      "topics": [
+        "guideline-screening"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43235709",
+      "doi": "10.3760/cma.j.cn112148-20260625-00417",
+      "title": "[Expert consensus on the management of hypertension in patients with atrial fibrillation].",
+      "journal": "Zhonghua Xin Xue Guan Bing Za Zhi",
+      "published": "2026-Dec-24",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "level": "consensus",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235709/",
+      "topics": [
+        "guideline-atrial-fibrillation"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [
+        "atrial-fibrillation",
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43235721",
+      "doi": "10.3760/cma.j.cn112148-20260921-00609",
+      "title": "[Interpretation and commentary on the update highlights of the 2026 European Society of Cardiology guidelines for the management of heart failure].",
+      "journal": "Zhonghua Xin Xue Guan Bing Za Zhi",
+      "published": "2026-Dec-24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235721/",
+      "topics": [
+        "guideline-heart-failure"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43240972",
+      "doi": "10.1136/bmjopen-2026-120176",
+      "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol.",
+      "journal": "BMJ Open",
+      "published": "2026-Dec-24",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "level": "unknown",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240972/",
+      "topics": [
+        "guideline-thyroid"
+      ],
+      "first_seen": "2026-12-26",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    }
+  ]
+}

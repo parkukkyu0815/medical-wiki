@@ -1,3 +1,2021 @@
 {
-  "items": []
+  "items": [
+    {
+      "key": "42766240:새 근거",
+      "pmid": "42766240",
+      "title": "Utility and best practices for clinical diagnostic testing of the autonomic nervous system: A Consensus Statement Endorsed by the American Autonomic Society and the American Association of Neuromuscular & Electrodiagnostic Medicine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42766240/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42665152:새 진료지침·합의문",
+      "pmid": "42665152",
+      "title": "Postural orthostatic tachycardia syndrome (POTS) and dysautonomia: International multidisciplinary expert consensus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42665152/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "postural-tachycardia-syndrome"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43046868:새 근거",
+      "pmid": "43046868",
+      "title": "Evaluation of the European Society of Cardiology guideline-based risk stratification of syncope patients in the emergency department: a post hoc analysis of the SYNERGY trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43046868/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "vasovagal-syncope"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43008539:새 근거",
+      "pmid": "43008539",
+      "title": "Autonomic syncope admissions: Evaluation of current practice and application of the ESC guideline on syncope.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008539/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "vasovagal-syncope",
+        "orthostatic-hypotension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43235709:새 진료지침·합의문",
+      "pmid": "43235709",
+      "title": "[Expert consensus on the management of hypertension in patients with atrial fibrillation].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235709/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation",
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43035656:새 진료지침·합의문",
+      "pmid": "43035656",
+      "title": "Anticoagulation for atrial fibrillation in adults with advanced kidney disease: UK kidney association clinical practice guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035656/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation",
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42786624:새 근거",
+      "pmid": "42786624",
+      "title": "Social Determinants of Guideline-Directed Oral Anticoagulation Prescription in Patients With Atrial Fibrillation Without Contraindications: Findings From the American Heart Association Get With the Guidelines-Atrial Fibrillation Registry.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42786624/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42754239:새 진료지침·합의문",
+      "pmid": "42754239",
+      "title": "Heart Rhythm Society and Heart Rhythm Advocates position statement: Prior authorization in cardiac electrophysiology: Evidence, policy, and reform.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42754239/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42736570:새 진료지침·합의문",
+      "pmid": "42736570",
+      "title": "Use of landiolol in septic shock patients with new onset of atrial fibrillation: a European Delphi consensus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42736570/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42703764:새 진료지침·합의문",
+      "pmid": "42703764",
+      "title": "Multimodality imaging for pre-, intra-, and postprocedural guidance of left atrial appendage closure: a European Left Atrial Appendage Closure Club (ELAACC) expert consensus statement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42703764/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42692159:새 근거",
+      "pmid": "42692159",
+      "title": "Prognostic Implications of the 2025 American Society of Echocardiography Guidelines for the Evaluation of Left Ventricular Diastolic Function in Heart Failure with Preserved Ejection Fraction and Atrial Fibrillation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42692159/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43119449:새 근거",
+      "pmid": "43119449",
+      "title": "2025 AHA/ACC high blood pressure guideline update: What matters in practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119449/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43118321:새 근거",
+      "pmid": "43118321",
+      "title": "Target blood pressure achievement in a structured guideline-based multidisciplinary care pathway for uncomplicated hypertension: a prospective single-centre evaluation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118321/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43114963:새 근거",
+      "pmid": "43114963",
+      "title": "Association of Isolated Diastolic Hypertension With Acute Myocardial Infarction, Cerebrovascular Events, and All-Cause Mortality: A Comparison of ACC/AHA and ESC/NICE Guideline Definitions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114963/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43114790:새 진료지침·합의문",
+      "pmid": "43114790",
+      "title": "Expert consensus on best practice for prior authorization in pulmonary arterial hypertension using a modified Delphi method.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114790/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43094123:새 근거",
+      "pmid": "43094123",
+      "title": "Quality and Implementability of Recent Hypertension Clinical Practice Guidelines: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094123/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43079828:새 진료지침·합의문",
+      "pmid": "43079828",
+      "title": "[Expert consensus on blood pressure and vascular assessment and multidisciplinary management of adult Takayasu arteritis (2026 edition)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079828/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42986795:새 근거",
+      "pmid": "42986795",
+      "title": "Clinical Protocols and Guidelines for Hypertension and Diabetes in Incarcerated Populations: A Scoping Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42986795/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42961023:새 진료지침·합의문",
+      "pmid": "42961023",
+      "title": "Joint Expert Consensus Report on the Diagnosis and Management of Pulmonary Arterial Hypertension in Türkiye In collaboration with Turkish Society of Cardiology, Turkish Thoracic Society and Pulmonary Vascular Disease Research Association (ADHAD).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961023/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42960735:새 근거",
+      "pmid": "42960735",
+      "title": "Rationale and Design of a Parallel Randomized Trial of a DASH-Enhanced Portfolio Diet With or Without Ultra-Processed Plant Proteins for Blood Pressure and Other Cardiometabolic Risk Factors in Adults With Hypertension and Obesity: The Substitution of High With Low Ultra-Processed Soy Protein Foods in a Guideline-Based Diet Intervention on Cardiometabolic Health Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42960735/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42934266:새 진료지침·합의문",
+      "pmid": "42934266",
+      "title": "Key highlights of the 2026 Taiwan Hypertension Society guidelines for the management of hypertension in older adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42934266/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation",
+        "hypertension",
+        "vasovagal-syncope",
+        "orthostatic-hypotension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42927957:새 진료지침·합의문",
+      "pmid": "42927957",
+      "title": "[Expert consensus on practice of echocardiography in adult pulmonary hypertension (2026 edition)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42927957/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42909506:새 근거",
+      "pmid": "42909506",
+      "title": "2026 International Society of Hypertension Global Hypertension Practice Guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42909506/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42907045:새 근거",
+      "pmid": "42907045",
+      "title": "KDOQI Commentary on the 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42907045/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42858041:새 근거",
+      "pmid": "42858041",
+      "title": "Guideline-Directed Treatment Eligibility and Burden of Untreated Stage-1 Hypertension Under the 2025 American College of Cardiology/American Heart Association Hypertension Guideline: Insights From NHANES 2015 to 2020.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42858041/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42838004:새 근거",
+      "pmid": "42838004",
+      "title": "Preconception and first trimester blood pressure: risks of hypertensive disorders in pregnancy using AHA guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42838004/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42834368:새 근거",
+      "pmid": "42834368",
+      "title": "Reclassification of office blood pressure categories according to the 2024 European Society of Cardiology guidelines and its implications for clinical practice in primary care: a cross-sectional study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42834368/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42740758:새 진료지침·합의문",
+      "pmid": "42740758",
+      "title": "Brazilian guidelines for the pharmacological treatment of pulmonary hypertension. Official document of the Brazilian Thoracic Society based on the Grading of Recommendations Assessment, Development, and Evaluation methodology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42740758/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42733258:새 진료지침·합의문",
+      "pmid": "42733258",
+      "title": "[Expert consensus on initial combination lipid-lowering therapy in patients with type 2 diabetes mellitus and hypertension (2026)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42733258/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus",
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42705705:새 진료지침·합의문",
+      "pmid": "42705705",
+      "title": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42705705/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42704524:새 근거",
+      "pmid": "42704524",
+      "title": "The 2025 AHA/ACC Hypertension Guidelines: Key Updates, Historical Context, and Clinical Implications.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42704524/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42695459:새 진료지침·합의문",
+      "pmid": "42695459",
+      "title": "Hypertensive disorders of pregnancy and the risk of hypertension, cardiovascular and kidney disease: An International Society of Hypertension position paper endorsed by the World Hypertension League and the European Society of Hypertension.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42695459/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42693929:새 근거",
+      "pmid": "42693929",
+      "title": "Implementation of clinical hypertension guidelines and single pill combinations: a qualitative study in Australian general practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693929/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42660977:새 근거",
+      "pmid": "42660977",
+      "title": "Blood pressure management for stroke patients beyond the JSH 2025 guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42660977/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43235721:새 근거",
+      "pmid": "43235721",
+      "title": "[Interpretation and commentary on the update highlights of the 2026 European Society of Cardiology guidelines for the management of heart failure].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235721/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43116421:새 근거",
+      "pmid": "43116421",
+      "title": "Worsening Heart Failure Events Associated With Higher Morbidity and Mortality in Patients Despite Guideline-Directed Medical Therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116421/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43105756:새 근거",
+      "pmid": "43105756",
+      "title": "Guideline-Directed Medical Therapy and Ejection Fraction Recovery in a Specialised Heart Failure Programme in Colombia: A Registry-Based Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105756/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43104332:새 근거",
+      "pmid": "43104332",
+      "title": "Application of guideline-directed medical therapy in women with chronic heart failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104332/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43099939:새 근거",
+      "pmid": "43099939",
+      "title": "A Heart Failure Guideline-Directed Medical Therapy Program: Lessons for Clinical Translation and Future Implementation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099939/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43095861:새 진료지침·합의문",
+      "pmid": "43095861",
+      "title": "[ANMCO Position paper in collaboration with ITACARE-P: Cardiac contractility modulation in the care and rehabilitation pathway of patients with heart failure: from mechanisms of action to clinical evidence].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095861/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43084531:새 근거",
+      "pmid": "43084531",
+      "title": "Discontinuation or downtitration of guideline-directed medical therapy for heart failure after changes in kidney function.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084531/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43039209:새 근거",
+      "pmid": "43039209",
+      "title": "Beyond the Guidelines: Successful CRT-D Rescue in Patients Unable to Tolerate Guideline-Directed Medical Therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039209/",
+      "level": "case_report",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43015148:새 근거",
+      "pmid": "43015148",
+      "title": "2026 iCARDIO Alliance Global Implementation Guidelines on Heart Failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43015148/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43006793:새 근거",
+      "pmid": "43006793",
+      "title": "Adoption of ESC guideline-directed heart failure pharmacotherapy and post-discharge outcomes: a nationwide German claims-based cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43006793/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42987129:새 근거",
+      "pmid": "42987129",
+      "title": "Global Trends in Guideline-Directed Medical Therapy for Patients With Heart Failure: A Bibliometric and Thematic Analysis of Articles Indexed in Scopus (2013-2025).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987129/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42965135:새 근거",
+      "pmid": "42965135",
+      "title": "Barriers and Enablers to Guideline-Directed Prescribing for Heart Failure with Reduced Ejection Fraction: A Multi-Stakeholder Qualitative Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42965135/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42962955:새 근거",
+      "pmid": "42962955",
+      "title": "Guideline-directed medical therapy implementation and its association with cardiac adverse events across cardiac and noncardiac risk domains.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42962955/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42922129:새 진료지침·합의문",
+      "pmid": "42922129",
+      "title": "[Non-pharmacological management of chronic heart failure].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42922129/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42907218:새 진료지침·합의문",
+      "pmid": "42907218",
+      "title": "[Expert consensus on non-invasive cardiac imaging for the evaluation of heart failure].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42907218/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42906949:새 진료지침·합의문",
+      "pmid": "42906949",
+      "title": "Acute heart failure in emergency settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42906949/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42864065:새 진료지침·합의문",
+      "pmid": "42864065",
+      "title": "Phenotyping Heart Failure With Preserved Ejection Fraction in Japan - Position Paper on Current Evidence and Future Directions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42864065/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42855941:새 근거",
+      "pmid": "42855941",
+      "title": "Left ventricular ejection fraction recovery under contemporary quadruple guideline-directed therapy and the need for ICD/CRT-D implantation in HFrEF: a retrospective single-center cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855941/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42844660:새 근거",
+      "pmid": "42844660",
+      "title": "Temporal and institutional differences in heart failure guideline adherence in Taiwan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42844660/",
+      "level": "cohort",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42836327:새 근거",
+      "pmid": "42836327",
+      "title": "Nurse led titration of guideline-directed medical therapy for heart failure: an operative flow chart.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42836327/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42830034:새 근거",
+      "pmid": "42830034",
+      "title": "IMPACT OF STEM CELL THERAPY ADDED TO GUIDELINE-DIRECTED MEDICAL THERAPY ON QUALITY OF LIFE IN PATIENTS WITH ISCHEMIC CARDIOMYOPATHY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42830034/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42772884:새 근거",
+      "pmid": "42772884",
+      "title": "Differential uptake of SGLT2 inhibitors in England following heart failure guideline expansion: a controlled interrupted time series analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42772884/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42720139:새 근거",
+      "pmid": "42720139",
+      "title": "Heart failure among people with HIV: prescription of guideline-directed medical therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42720139/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42711516:새 근거",
+      "pmid": "42711516",
+      "title": "Translating Guidelines into Practice: Implementation of NT-proBNP Testing for Early Heart Failure Detection in Diabetes, a Narrative Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42711516/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42706896:새 근거",
+      "pmid": "42706896",
+      "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42706896/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42702264:새 근거",
+      "pmid": "42702264",
+      "title": "Incidence, medical therapy, and outcomes in heart failure with improved ejection fraction across guideline definitions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42702264/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42687846:새 근거",
+      "pmid": "42687846",
+      "title": "Pharmacotherapy of heart failure: Impact of the 2021 guideline update on guideline-directed medical therapy assessed using a Japanese employee health insurance claims database.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42687846/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42687463:새 진료지침·합의문",
+      "pmid": "42687463",
+      "title": "Defining Clinically Meaningful Within-Patient Changes in Heart Failure: JACC: Heart Failure Position Statement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42687463/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42684397:새 진료지침·합의문",
+      "pmid": "42684397",
+      "title": "ASN Kidney Health Guidance on the Cardiovascular-Kidney-Metabolic Syndrome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684397/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "metabolic-syndrome",
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42683539:새 근거",
+      "pmid": "42683539",
+      "title": "Get With The Guidelines-Heart Failure Hospital Participation and Its Association With Guideline-Directed Medical Therapy and Outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42683539/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42670004:새 근거",
+      "pmid": "42670004",
+      "title": "Comparison of Guideline-Directed Medical Therapy in Black versus White Patients With Heart Failure With Reduced Ejection Fraction in a Large, Integrated Health Care System.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42670004/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42669762:새 진료지침·합의문",
+      "pmid": "42669762",
+      "title": "Bidirectional impact between cardiovascular comorbidities and heart failure: an updated position paper from the Italian society of cardiology (SIC) working group on heart failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42669762/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "atrial-fibrillation",
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42663770:새 근거",
+      "pmid": "42663770",
+      "title": "Why guideline-directed medical therapy depends on more than guidelines: microeconomics of medication use in heart failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42663770/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43018043:새 근거",
+      "pmid": "43018043",
+      "title": "Population Impact of the 2026 American College of Cardiology/American Heart Association Dyslipidemia Guideline on Lipid-Lowering Therapy Eligibility Among US Adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43018043/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42970834:새 근거",
+      "pmid": "42970834",
+      "title": "Hyperlipidemia Management in Primary Care: A Practical Review of Risk Stratification, Guideline Directed Therapy and Emerging Lipid Lowering Treatment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970834/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42932934:새 근거",
+      "pmid": "42932934",
+      "title": "Bridging the Atlantic: converging paths, diverging approaches: a comparative review of the 2025 European Society of Cardiology/European Atherosclerosis Society focused update and the 2026 American College of Cardiology/American Heart Association guideline on dyslipidaemia management.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42932934/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42925367:새 근거",
+      "pmid": "42925367",
+      "title": "Using Implementation Science to Improve Guidelines-Based Care to Lower Atherosclerosis Risk Due to Familial Hypercholesterolemia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42925367/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42735406:새 진료지침·합의문",
+      "pmid": "42735406",
+      "title": "A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735406/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42709273:새 근거",
+      "pmid": "42709273",
+      "title": "Top 10 Concepts in Secondary ASCVD Prevention From the 2026 ACC/AHA Dyslipidemia Guideline: What Is New and Why It Matters.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709273/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42708198:새 진료지침·합의문",
+      "pmid": "42708198",
+      "title": "[Dyslipidaemia guideline issued by the Department of Internal Medicine (DIM) at the University Hospital Zurich (USZ)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42708198/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42705842:새 근거",
+      "pmid": "42705842",
+      "title": "Nationwide LDL-C goal attainment in high-risk and very-high-risk patients in Denmark: real-world lipid management and simulated impact of guideline implementation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42705842/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42684218:새 근거",
+      "pmid": "42684218",
+      "title": "Coronary Artery Calcium in ACC/AHA Prevention Guidelines: Evolution From 2007 to 2026.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684218/",
+      "level": "expert_opinion",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43026102:새 진료지침·합의문",
+      "pmid": "43026102",
+      "title": "Duplex ultrasound examination of superficial venous insufficiency of the lower limbs: A methodology proposal from the French Society of Vascular Medicine and the French Society of Phlebology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43026102/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42785202:새 진료지침·합의문",
+      "pmid": "42785202",
+      "title": "Interventions in Acute Venous Thrombosis: Proceedings from the Society of Interventional Radiology Foundation Research Consensus Panel.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42785202/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43199910:새 진료지침·합의문",
+      "pmid": "43199910",
+      "title": "Anticoagulation for venous thromboembolism in adults with advanced kidney disease: UK Kidney Association clinical practice guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199910/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "chronic-kidney-disease",
+        "deep-vein-thrombosis"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42855768:새 진료지침·합의문",
+      "pmid": "42855768",
+      "title": "[Chinese guideline for the laboratory diagnosis of venous thromboembolism (2026 edition)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855768/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42812097:새 진료지침·합의문",
+      "pmid": "42812097",
+      "title": "An Algorithm for Inferior Vena Cava Filter Placement in Severely Injured Patients: A Systematic Review-Based Consensus and Guidelines by SMA-VS.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42812097/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42749602:새 진료지침·합의문",
+      "pmid": "42749602",
+      "title": "[Management of venous thromboembolism in children with acute lymphoblastic leukemia: Recommendations from the harmonization workshops of the Leukemia Committee of the French Society for Childhood Cancer (SFCE)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42749602/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42706204:새 진료지침·합의문",
+      "pmid": "42706204",
+      "title": "[Expert consensus on standardized ultrasound screening for lower extremity deep vein thrombosis in prevention and management of venous thromboembolism].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42706204/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42679682:새 근거",
+      "pmid": "42679682",
+      "title": "Venous thromboembolism (VTE) in neurosurgery, a literature review. Assessing the evidence for a venous thromboembolism prophylaxis guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42679682/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "deep-vein-thrombosis"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43058720:새 근거",
+      "pmid": "43058720",
+      "title": "Contraceptive decision-making in women with migraine: integrating guidelines, vascular risk, and clinical practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43058720/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43035558:새 진료지침·합의문",
+      "pmid": "43035558",
+      "title": "Recommendations on key aspects of migraine prevention: A Delphi consensus among experts of the headache study group of the Spanish society of neurology (GECSEN).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035558/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43021464:새 진료지침·합의문",
+      "pmid": "43021464",
+      "title": "2026 Taiwan Headache Society guidelines of CGRP-targeted therapies for migraine prevention.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43021464/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42961969:새 근거",
+      "pmid": "42961969",
+      "title": "Reporting of research priorities in migraine clinical practice guidelines still need improvement-A methodological analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961969/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42723131:새 근거",
+      "pmid": "42723131",
+      "title": "2026 Taiwan guidelines for the acute pharmacologic treatment of migraine in adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42723131/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42673606:새 진료지침·합의문",
+      "pmid": "42673606",
+      "title": "Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673606/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42673583:새 근거",
+      "pmid": "42673583",
+      "title": "Systematic Review of Pharmacologic Treatment for Migraine Prevention in Adults: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673583/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42673560:새 진료지침·합의문",
+      "pmid": "42673560",
+      "title": "Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673560/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42673559:새 근거",
+      "pmid": "42673559",
+      "title": "Systematic Review of Pharmacologic Treatment for Migraine Prevention in Adults: Report of the AAN Guidelines Subcommittee and the American Headache Society.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42673559/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42891733:새 진료지침·합의문",
+      "pmid": "42891733",
+      "title": "Italian adaptation of international recommendations for the management of restless legs syndrome: A consensus statement by the scientific committee of RLS-Italia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42891733/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "restless-legs-syndrome"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42860272:새 진료지침·합의문",
+      "pmid": "42860272",
+      "title": "ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42860272/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "obstructive-sleep-apnea",
+        "atrial-fibrillation",
+        "hypertension"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43010753:새 진료지침·합의문",
+      "pmid": "43010753",
+      "title": "[Expert consensus on light therapy for the treatment of insomnia disorder (2026 edition)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43010753/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42972504:새 근거",
+      "pmid": "42972504",
+      "title": "Why are there so many different guidelines? A qualitative study of the low back pain policy landscape in Australia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42972504/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42925661:새 근거",
+      "pmid": "42925661",
+      "title": "Assessing physicians' knowledge, attitudes, beliefs, and guideline adherence in the management of low back pain: A multidimensional evaluation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42925661/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42836823:새 근거",
+      "pmid": "42836823",
+      "title": "Guideline Adherence and Variability in AI-Assisted Surgical Decision-Making for Low Back Pain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42836823/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42804305:새 근거",
+      "pmid": "42804305",
+      "title": "Regenerative Therapies in the Management of Chronic Low Back Pain from Evidence to Practice: An Analytical Summary of the 2025 Comprehensive Evidence-Based Guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42804305/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42660880:새 진료지침·합의문",
+      "pmid": "42660880",
+      "title": "Multidisciplinary expert consensus on clinical diagnosis and therapies for low back pain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42660880/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43212639:새 진료지침·합의문",
+      "pmid": "43212639",
+      "title": "2025 Recommendations of the Brazilian society of Rheumatology for the non-pharmacological treatment of knee osteoarthritis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212639/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43075854:새 진료지침·합의문",
+      "pmid": "43075854",
+      "title": "2026 International Consensus Meeting on Preclinical Models of Osteoarthritis: Summary From the Workgroup on Post-Traumatic Osteoarthritis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43075854/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42749319:새 진료지침·합의문",
+      "pmid": "42749319",
+      "title": "[Expert consensus on clinical pathway for high-conformity total knee arthroplasty through a minimally invasive surgical approach].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42749319/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43200551:새 근거",
+      "pmid": "43200551",
+      "title": "Diabetic Panvascular Disease: Pathological Mechanisms, Guideline-Directed Pharmacotherapy, and Emerging Drug Targets.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200551/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43138088:새 진료지침·합의문",
+      "pmid": "43138088",
+      "title": "Assessment and Management of Hepatic Steatosis in People with Type 2 Diabetes Mellitus in Primary Care: A Proposal by SOCHIDIAB and ACHHEP.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138088/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43105721:새 진료지침·합의문",
+      "pmid": "43105721",
+      "title": "Consensus Conference Series on Dysglycemia-Based Chronic Disease in Latin America: The Mexican Transculturalization.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105721/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43064604:새 진료지침·합의문",
+      "pmid": "43064604",
+      "title": "Consensus document SED-SEEN-SEMERGEN-SEMFyC-SEMG on the use of continuous glucose monitoring in people with type 2 diabetes mellitus on basal insulin therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43064604/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42998980:새 근거",
+      "pmid": "42998980",
+      "title": "Healthcare Professionals' Priorities for Guidelines on Deprescribing Antihyperglycemics: A Mixed-Methods Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42998980/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42963239:새 근거",
+      "pmid": "42963239",
+      "title": "The 2025-2030 dietary guidelines for Americans through the lens of diabetes: what the Mediterranean diet can teach. Perspective from the nutrition and diabetes study group of Italian diabetes societies AMD-SID and the Italian society of dietetics and clinical nutrition (ADI).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42963239/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42944684:새 근거",
+      "pmid": "42944684",
+      "title": "Prescribing SGLTis and GLP-1 RAs for Patients With Type 2 Diabetes, Guideline Updates, and Longitudinal Knowledge Assessment Scores.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42944684/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42857934:새 진료지침·합의문",
+      "pmid": "42857934",
+      "title": "Reducing the risk of obesity, diabetes, and metabolic disorders in patients treated with antipsychotics - recommendations of the Polish Psychiatric Association Part II: diagnostics and pharmacological treatment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42857934/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42825923:새 진료지침·합의문",
+      "pmid": "42825923",
+      "title": "Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42825923/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42825450:새 진료지침·합의문",
+      "pmid": "42825450",
+      "title": "Management of Type 2 Diabetes, 2026. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42825450/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42814157:새 근거",
+      "pmid": "42814157",
+      "title": "Bridging the gap in early cardio-renal risk prevention in type 2 diabetes: evidence, guidelines, and real-world insights from the PRECARE NO LiMITS initiative.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42814157/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42809786:새 진료지침·합의문",
+      "pmid": "42809786",
+      "title": "Chilean Multidisciplinary Consensus on the Use of GLP-1 Receptor Agonists: Recommendations Based on the GRADE Methodology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42809786/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus",
+        "metabolic-syndrome",
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42744915:새 진료지침·합의문",
+      "pmid": "42744915",
+      "title": "2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42744915/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42709956:새 근거",
+      "pmid": "42709956",
+      "title": "Health System Integration and Equity in Type 2 Diabetes Prevention: A Comparative Policy Analysis of Seven National Guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709956/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42688778:새 근거",
+      "pmid": "42688778",
+      "title": "Evaluating large language models using the Type 2 Diabetes Health Education guideline: a comparative analysis of ChatGPT-4.1, Claude-4.0, DeepSeek-V3, and ERNIE Bot 4.5 Turbo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42688778/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43240972:새 근거",
+      "pmid": "43240972",
+      "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240972/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43031919:새 근거",
+      "pmid": "43031919",
+      "title": "Quality-recommendation paradox in adult hypothyroidism guidelines: a systematic appraisal of methodological quality, recommendation consistency, and citation impact.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43031919/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42684865:새 진료지침·합의문",
+      "pmid": "42684865",
+      "title": "WSOPRAS and ITEDS Consensus Statement on the Assessment and Management of Thyroid Eye Disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684865/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42959116:새 근거",
+      "pmid": "42959116",
+      "title": "Clinical guidelines for the management of osteoporosis in China: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42959116/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42959053:새 근거",
+      "pmid": "42959053",
+      "title": "Quality of osteoporosis management guidelines produced in China: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42959053/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42828563:새 근거",
+      "pmid": "42828563",
+      "title": "OsteoCHAT: real-world patient evaluation and benchmarking of a guideline-grounded osteoporosis chatbot.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42828563/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42709184:새 진료지침·합의문",
+      "pmid": "42709184",
+      "title": "Clinical guidance on evaluation and management of bone fragility in patients with monoclonal gammopathy of undetermined significance (MGUS): an IOF position statement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709184/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43137049:새 근거",
+      "pmid": "43137049",
+      "title": "The translation of interventional study findings for adults requiring maintenance dialysis into clinical practice guidelines: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137049/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43095859:새 근거",
+      "pmid": "43095859",
+      "title": "[Antithrombotic therapy in chronic kidney disease: new evidence, the 2026 ESC guidelines and future directions].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095859/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43081679:새 근거",
+      "pmid": "43081679",
+      "title": "Learning points for nephrologists from the 2026 European Society of Cardiology (ESC) Guidelines for the management of cardiovascular disease and chronic kidney disease, developed in collaboration with the ERA.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43081679/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42944772:새 진료지침·합의문",
+      "pmid": "42944772",
+      "title": "[Iodinated and gadolinium-based contrast agents and kidney disease: consensus statement of the Austrian Society for Radiology (OERG) and the Austrian Society of Nephrology (ÖGN)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42944772/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42837114:새 진료지침·합의문",
+      "pmid": "42837114",
+      "title": "Recommendations of the Brazilian Society of Nephrology for hemodiafiltration in maintenance dialysis therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42837114/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42832700:새 진료지침·합의문",
+      "pmid": "42832700",
+      "title": "Recommendations of the Brazilian Society of Nephrology for the management of chronic kidney disease in primary health care.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42832700/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42786897:새 진료지침·합의문",
+      "pmid": "42786897",
+      "title": "Joint International Society of Renal Nutrition and Metabolism (ISRNM) and International Society for Peritoneal Dialysis (ISPD) practice recommendation on nutrition management in peritoneal dialysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42786897/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42735412:새 진료지침·합의문",
+      "pmid": "42735412",
+      "title": "Evaluation and Management of Anemia in Chronic Kidney Disease: Synopsis of the Kidney Disease: Improving Global Outcomes 2026 Clinical Practice Guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735412/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42693626:새 진료지침·합의문",
+      "pmid": "42693626",
+      "title": "2026 iCatCare consensus guidelines on the diagnosis and management of chronic kidney disease in cats.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693626/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "hypertension",
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42684404:새 진료지침·합의문",
+      "pmid": "42684404",
+      "title": "Executive Summary of the ASN Kidney Health Guidance on the Cardiovascular‑Kidney‑Metabolic Syndrome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684404/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "metabolic-syndrome",
+        "chronic-kidney-disease"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42664604:새 진료지침·합의문",
+      "pmid": "42664604",
+      "title": "Joint British Transplantation Society and British Cardiovascular Society guidelines on risk stratification and non-invasive cardiac investigation of asymptomatic adults being assessed for kidney transplantation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42664604/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42747316:새 진료지침·합의문",
+      "pmid": "42747316",
+      "title": "American Society of Hematology 2026 guidelines for diagnosis of iron deficiency.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42747316/",
+      "level": "guideline",
+      "reason": "새 진료지침·합의문",
+      "docs": [
+        "iron-deficiency"
+      ],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42664627:새 근거",
+      "pmid": "42664627",
+      "title": "Anaemia in pregnancy in rural new South Wales: a retrospective study of prevalence, risk factors, and guideline adherence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42664627/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [
+        "iron-deficiency"
+      ],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43234471:새 진료지침·합의문",
+      "pmid": "43234471",
+      "title": "Recommendations for cardiac screening and management of cardiovascular conditions in adult professional football players: a FIFA consensus statement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234471/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43174991:새 근거",
+      "pmid": "43174991",
+      "title": "Recommendations for the Screening, Diagnosis, and Management of Sarcopenia in Older Adults: A Systematic Review of Clinical Practice Guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174991/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43139710:새 근거",
+      "pmid": "43139710",
+      "title": "Pre-discharge neonatal G6PD status assessment and management in the United States: Implementation considerations for AAP hyperbilirubinemia guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139710/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "43098631:새 근거",
+      "pmid": "43098631",
+      "title": "AAA Screening Gaps and Comparison of US and International Guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098631/",
+      "level": "review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42955303:새 근거",
+      "pmid": "42955303",
+      "title": "[Update of the S3 guidelines \"Screening, diagnosis, and treatment of alcohol-use disorders\"].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42955303/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42929743:새 근거",
+      "pmid": "42929743",
+      "title": "Quality Disparities and Recommendation Consistency of Cervical Cancer Screening Guidelines: A Systematic Appraisal With the AGREE II Instrument.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42929743/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42819356:새 근거",
+      "pmid": "42819356",
+      "title": "Factors influencing compliance with cervical cancer screening guidelines among women aged 30 to 49 years in Morocco.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42819356/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42808058:새 근거",
+      "pmid": "42808058",
+      "title": "Sociodemographic profile of individuals eligible for lung cancer screening according to Brazilian guidelines: a national analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42808058/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42806274:새 진료지침·합의문",
+      "pmid": "42806274",
+      "title": "2026 Consensus for the Use of Alcohol Markers in Hair for Supporting the Assessment of Abstinence and Chronic Alcohol Consumption.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42806274/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42778524:새 근거",
+      "pmid": "42778524",
+      "title": "Sexually transmitted infection testing among U.S. adolescents in relation to U.S. Preventive Services Task Force screening guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42778524/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42768962:새 근거",
+      "pmid": "42768962",
+      "title": "Women's Attitudes toward the 2024 US Preventive Services Task Force Mammography Screening Guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42768962/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42766227:새 근거",
+      "pmid": "42766227",
+      "title": "Unit-based evaluation of retinopathy of prematurity screening practices in Turkiye within the framework of current guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42766227/",
+      "level": "unknown",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42758313:새 진료지침·합의문",
+      "pmid": "42758313",
+      "title": "[Implementation of a national lung cancer screening in Austria : Position paper of the Austrian Radiological Society (ÖRG), the Austrian Society of Pneumology (ÖGP), the Austrian Society of General Practice and Family Medicine (ÖGAM) and the Austrian Society of Thoracic Surgery (ÖGTC)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42758313/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "42663019:새 진료지침·합의문",
+      "pmid": "42663019",
+      "title": "[Expert consensus on the diagnosis, exclusion, and follow-up for newborns with positive genetic screening results by next-generation sequencing (2026 Edition)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42663019/",
+      "level": "consensus",
+      "reason": "새 진료지침·합의문",
+      "docs": [],
+      "priority": 1,
+      "found_on": "2026-12-26",
+      "status": "open"
+    }
+  ]
 }
