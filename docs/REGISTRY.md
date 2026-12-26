@@ -7,14 +7,17 @@
 | `verified` | `official_page_opened` 공식 페이지를 직접 열어 읽음 | 추천에 나올 수 있다(180일 안) |
 | `needs_check` | `search_snippet` 검색 결과 발췌만 봄 | "확인 필요 후보"로만 보인다 |
 
-둘 다 `checked_on`(확인일)과 `evidence_urls`(본 주소)가 있어야 한다. 페이지를 열지 못했으면 아무리 확실해 보여도 `needs_check`다.
+| `needs_check` | `missing_from_official_list` 전에는 있었는데 공식 목록에서 사라짐 | "확인 필요 후보"로만 보인다 |
+
+모두 `checked_on`(확인일)과 `evidence_urls`(본 주소)가 있어야 한다. 페이지를 열지 못했으면 아무리 확실해 보여도 `needs_check`다.
 
 ## 병원 `registry/hospitals.json`
 
 ```json
 {"id": "example-hospital", "name": "공식 이름", "aliases": ["줄임말"], "region": "서울", "url": "https://…",
  "centers": [{"name": "부정맥센터", "focus": ["부정맥"], "status": "needs_check"}],
- "tests": [{"name": "기립경검사", "status": "needs_check"}],
+ "tests": [{"name": "기립경검사", "status": "needs_check", "url": "https://…"}],
+ "address": "…", "phone": "…", "first_visit": "초진 안내 요지", "referral": "의뢰서 안내 요지", "booking": "https://…", "branches": null, "uncertain": ["확인하지 못한 것"],
  "verification": {"status": "needs_check", "method": "search_snippet", "checked_on": "2026-12-26", "evidence_urls": ["https://…"]}}
 ```
 
@@ -34,13 +37,31 @@
 - 이름이 같은 사람이 있으면 결과에 자동으로 알린다.
 - 페이지에서 확인하지 못한 것은 `uncertain`에 적는다.
 
+## 한꺼번에 다시 확인하기
+
+`scripts/collect_registry.py`가 병원 공식 의료진 목록을 열어 이름, 과, 직책, 진료 분야만 옮긴다. 사진, 학력, 면허번호, 연락처는 저장하지 않는다. robots.txt가 막은 주소는 열지 않고, 한 병원에 0.7초 이상 간격을 둔다.
+
+```bash
+python3 scripts/collect_registry.py --only asan --dry-run
+```
+
+```bash
+python3 scripts/collect_registry.py
+```
+
+- `--dry-run`은 저장하지 않는다. `--only`는 여러 번 쓸 수 있다.
+- 목록에서 사라진 사람은 지우지 않고 `needs_check`로 바꾼다.
+- 세브란스 두 병원은 목록 주소를 robots.txt가 막고 있어 `registry/profile_pages.json`에 적은 개인 공식 프로필만 하나씩 연다. 사람을 더하려면 이 파일에 주소를 더한다.
+- `실패 … 읽은 사람 없음`이 나오면 페이지 구조가 바뀐 것이다. 그 과의 기존 자료는 그대로 두고 읽는 함수를 고친다.
+- 서울대학교병원과 경희대학교병원은 만들 때 연결이 되지 않아 `needs_check`로만 등록되어 있다.
+
 ## 장비 `registry/devices.json`
 
 `id`, `name`, `manufacturer`, `category`, `verification`이 필수다. 제조사 매뉴얼이나 허가 정보를 직접 연 경우만 `verified`다. 병원에 그 장비가 있다는 사실과 내 검사에 그 장비가 쓰였다는 사실은 다르다.
 
 ## 추천 순서
 
-임상적 질문 → 공식 진료 분야 → 진료과 → 병원의 클리닉과 검사 → 초진 가능 → 연구 → 이름순. 명성과 순위는 쓰지 않는다. 점수도 보여 주지 않는다.
+질문과 관련 깊은 진료과 → 질문에 직접 나온 공식 진료 분야 → 겹치는 진료 분야 수 → 병원의 클리닉과 검사 → 초진 가능 → 연구 → 이름순. 명성과 순위는 쓰지 않는다. 점수도 보여 주지 않는다. 한 병원에 몰리지 않게 병원마다 돌아가며 10명까지 보이고, 나머지 수를 함께 알린다(`--limit 0`은 모두).
 
 ## 공공 자료
 

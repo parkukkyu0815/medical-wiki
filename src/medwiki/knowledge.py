@@ -130,7 +130,10 @@ def term_hit(term: str, text: str) -> bool:
         return False
     if re.fullmatch(r"[a-z0-9 .+]+", t):
         return bool(re.search(rf"(?<![a-z0-9]){re.escape(t)}(?![a-z0-9])", x))
-    return t.replace(" ", "") in x.replace(" ", "")
+    t, x = t.replace(" ", ""), x.replace(" ", "")
+    if "부정맥" in t and "심부정맥" not in t:
+        x = x.replace("심부정맥", "")  # 심부정맥혈전증(깊은 정맥의 혈전)은 부정맥이 아니다
+    return t in x
 
 
 @lru_cache

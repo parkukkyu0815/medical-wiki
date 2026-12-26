@@ -47,7 +47,7 @@ def facts(xs) -> dict:
 
 
 def load_registry(r, args):
-    root = getattr(args, "knowledge", None)
+    root = getattr(args, "knowledge", None) or ("." if r is None and Path("dist/registry.json").is_file() else None)
     if root:
         return read_json(Path(root) / "dist/registry.json"), read_json(Path(root) / "dist/index.json")
     if r is None:
@@ -100,7 +100,7 @@ def build_parser():
     q = h.add_parser("update"); q.add_argument("id"); q.add_argument("--file", required=True); q.add_argument("--reason", required=True)
     h.add_parser("list"); h.add_parser("recheck")
     c("save-analysis", "분석을 당시 판에 묶어 보존", o("--file", required=True))
-    c("match", "진료과·의료진 찾기", o("question"), o("--hospital", action="append", default=[]), o("--region"), o("--knowledge"), o("--json", action="store_true"))
+    c("match", "진료과·의료진 찾기", o("question"), o("--hospital", action="append", default=[]), o("--region"), o("--limit", type=int, default=10, help="0이면 모두"), o("--knowledge"), o("--json", action="store_true"))
     c("report", "A4 한 장 진료 준비 자료", o("--purpose", required=True), o("--question", action="append", default=[]), o("--chief"), o("--hospital"), o("--test", action="append", default=[]), o("--out", default="reports"), o("--no-pdf", action="store_true"))
     c("handoff", "다른 AI로 넘길 파일 묶음", o("--question", default=""), o("--out", default="handoff"), o("--max-chars", type=int, default=60000), o("--max-files", type=int, default=6))
     c("propose", "변경안 만들기(원장은 그대로)", o("--file", required=True), o("--reason", required=True), o("--out", default="proposed-change.json"))
@@ -155,7 +155,7 @@ def run(a) -> int:
         except MedwikiError:
             r = None
         reg, idx = load_registry(r, a)
-        m = match.match(reg, idx, a.question, a.hospital, a.region)
+        m = match.match(reg, idx, a.question, a.hospital, a.region, limit=a.limit)
         out(m if a.json else match.to_markdown(m)); return 0
     if a.cmd == "knowledge" and a.sub == "search" and a.knowledge:
         out(knowledge.search(read_json(Path(a.knowledge) / "dist/index.json"), a.text)); return 0

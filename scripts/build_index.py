@@ -100,6 +100,8 @@ def build():
         v = x["verification"]
         if v["status"] == "verified" and (v.get("method") != "official_page_opened" or not v.get("evidence_urls") or not v.get("checked_on")):
             raise SystemExit(f"{x['id']}: 공식 페이지를 직접 연 근거 없이 verified로 표시할 수 없음")
+    if hits := privacy.injection_hits(json.dumps([hosp, docr, dev], ensure_ascii=False)):
+        raise SystemExit(f"registry: 명령처럼 보이는 문장 {hits}")
     reg = json.dumps({"hospitals": hosp, "doctors": docr, "devices": dev}, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     files["dist/registry.json"] = reg
     index = {"format": "medwiki-index/1", "notice": "일반 의학 정보. 의료진 검토를 받지 않은 문서가 있으므로 review_status를 확인할 것.",
@@ -122,10 +124,20 @@ def build():
     st = {"verified": "공식 페이지 확인", "needs_check": "확인 필요 후보"}
     hn = {h["id"]: h["name"] for h in hosp}
     link = lambda x, n: f"[{n}]({x})" if x else "미확인"
-    files["registry/README.md"] = "\n".join(["<!-- 자동 생성: scripts/build_index.py -->", "# 병원·의료진·장비 등록 현황", "", "`공식 페이지 확인`은 병원 공식 페이지를 직접 열어 본 경우만입니다. `확인 필요 후보`는 추천 대상이 아닙니다.", "", "## 병원", "",
-        table(["병원", "지역", "상태", "확인일", "공식 홈페이지"], [[h["name"], h["region"], st[h["verification"]["status"]], h["verification"].get("checked_on") or "", link(h.get("url"), "열기")] for h in hosp]), "", "## 의료진", "",
-        table(["이름", "병원", "진료과", "공식 진료 분야", "상태", "확인일", "근거"], [[x["name"], hn[x["hospital_id"]], x.get("department") or "", ", ".join(x["official_focus"]), st[x["verification"]["status"]], x["verification"].get("checked_on") or "", link(x.get("official_url") or next(iter(x["verification"].get("evidence_urls", [])), None), "열기")] for x in docr]), "", "## 장비", "",
+    count = lambda h, k: sum(x["hospital_id"] == h and x["verification"]["status"] == k for x in docr)
+    head = "<!-- 자동 생성: scripts/build_index.py -->"
+    files["registry/README.md"] = "\n".join([head, "# 병원·의료진·장비 등록 현황", "", "`공식 페이지 확인`은 병원 공식 페이지를 직접 열어 본 경우만입니다. `확인 필요 후보`는 추천 대상이 아닙니다. 순위나 평가가 아니라 병원이 공개한 진료 분야를 옮긴 목록입니다.", "", "## 병원", "",
+        table(["병원", "지역", "상태", "확인일", "의료진(공식 확인)", "의료진(확인 필요)", "공식 홈페이지"], [[f"[{h['name']}](wiki/{h['id']}.md)", h["region"], st[h["verification"]["status"]], h["verification"].get("checked_on") or "", str(count(h["id"], "verified")), str(count(h["id"], "needs_check")), link(h.get("url"), "열기")] for h in hosp]), "", "## 장비", "",
         table(["장비", "제조사", "종류", "상태", "근거"], [[x["name"], x["manufacturer"], x["category"], st[x["verification"]["status"]], link(next(iter(x["verification"].get("evidence_urls", [])), None), "열기")] for x in dev]), ""])
+    for h in hosp:
+        mark = lambda x: "" if x["status"] == "verified" else " (확인 필요)"
+        o = [head, f"# {h['name']}", "", f"상태: {st[h['verification']['status']]} · 확인일 {h['verification']['checked_on']} · {link(h.get('url'), '공식 홈페이지')}", ""]
+        for k, label in (("address", "주소"), ("phone", "전화"), ("first_visit", "초진"), ("referral", "의뢰서"), ("booking", "예약 주소"), ("branches", "분원")):
+            o.append(f"- {label}: {h.get(k) or '미확인'}")
+        o += [f"- 확인하지 못한 것: {', '.join(h.get('uncertain', [])) or '없음'}", "", "## 센터·클리닉", "", ", ".join(c["name"] + mark(c) for c in h["centers"]) or "미확인", "", "## 검사", ""]
+        o += [f"- {t['name']}{mark(t)}: {t.get('note') or ''} {link(t.get('url'), '근거')}" for t in h["tests"]] or ["미확인"]
+        o += ["", "## 의료진", "", table(["이름", "진료과", "직책", "공식 진료 분야", "예약 제한", "상태", "근거"], [[x["name"], x.get("department") or "", x.get("position") or "", ", ".join(x["official_focus"]) or "적혀 있지 않음", x.get("restrictions") or "", st[x["verification"]["status"]], link(x.get("official_url"), "열기")] for x in docr if x["hospital_id"] == h["id"]]), ""]
+        files[f"registry/wiki/{h['id']}.md"] = "\n".join(o)
     return files, index
 
 

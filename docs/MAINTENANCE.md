@@ -36,7 +36,7 @@ PYTHONPATH=src python3 -m medwiki privacy . --history
 ## 정기 점검
 
 - 매주: [검토 대기 문헌](../literature/REVIEW_QUEUE.md)의 우선순위 0과 1
-- 석 달마다: Actions가 꺼지지 않았는지, `registry`의 확인일이 180일을 넘지 않았는지
+- 석 달마다: Actions가 꺼지지 않았는지, `registry`의 확인일이 180일을 넘지 않았는지(`python3 scripts/collect_registry.py`로 다시 확인)
 - 해마다: LOINC 고지의 연도와 판, 국내 진료지침의 새 판
 
 ## Lean 설치
