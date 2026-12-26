@@ -4,6 +4,7 @@ title_en: Chronic kidney disease
 kind: disease
 domain: 신장
 terms: [만성 신장질환, 만성신부전, 신기능 저하, 단백뇨, 알부민뇨, CKD]
+symptoms: [거품뇨, 다리 부기, 피로]
 test_keys: [creatinine, egfr, urine_acr, bun, potassium]
 specialties:
   - {dept: 신장내과}

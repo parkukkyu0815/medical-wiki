@@ -13,37 +13,40 @@ from .util import MedwikiError, parse_partial, read_json, table, today, write_te
 from .wiki import describe, when
 from .validate import med_status, order_status, run
 
-LIMITS = {"증상": 5, "검사": 10, "과거력": 6, "약": 8, "미확인": 5, "질문": 5, "경과": 5}
+LIMITS = {"증상": 5, "검사": 10, "과거력": 6, "약": 8, "미확인": 5, "질문": 5, "경과": 5, "소견": 4}
 
 
 def _cut(xs, n):
     return xs[:n], max(0, len(xs) - n)
 
 
-def visit(r: Repo, purpose: str, questions=(), chief=None, hospital=None, tests=()) -> dict:
+def visit(r: Repo, purpose: str, questions=(), chief=None, hospital=None, tests=(), shrink=1.0) -> dict:
     """A4 한 장. 줄 수를 제한하고, 줄인 것은 몇 건인지 밝힌다."""
     from . import units
+    # 안전에 직접 닿는 약·과거력·알레르기와 질문은 자동으로 줄이지 않는다
+    limits = {k: n if k in ("약", "과거력", "질문") else max(2, int(n * shrink)) for k, n in LIMITS.items()}
     active = r.events()
     sym = [e for e in reversed(r.events("symptom", "symptom_episode")) if e["data"].get("status") != "absent"]
     names: dict = {}
     for e in sym:
         names.setdefault(e["data"]["name"], []).append(e)
-    symptoms, more_s = _cut(list(names.items()), LIMITS["증상"])
+    symptoms, more_s = _cut(list(names.items()), limits["증상"])
     chief = chief or (symptoms[0][0] if symptoms else "기록된 증상 없음")
-    course, more_c = _cut([e for e in sym], LIMITS["경과"])
+    course, more_c = _cut([e for e in sym], limits["경과"])
     want = {units.find_test(t) or t for t in tests}
     last: dict = {}
     for e in compare.results(r):
-        last.setdefault(e["data"].get("test_key") or e["data"]["name"], []).append(e)
-    rank = lambda kv: (0 if kv[0] in want else 1, 0 if compare.in_ref(kv[1][-1]) in ("범위 위", "범위 아래") else 1, "" if not event_date(kv[1][-1]) else "".join(chr(255 - ord(c)) for c in event_date(kv[1][-1])))
-    labs, more_l = _cut(sorted(last.items(), key=rank), LIMITS["검사"])
+        last.setdefault(compare.group(e), []).append(e)
+    rank = lambda kv: (0 if kv[0][0] in want else 1, 0 if compare.in_ref(kv[1][-1]) in ("범위 위", "범위 아래") else 1, "" if not event_date(kv[1][-1]) else "".join(chr(255 - ord(c)) for c in event_date(kv[1][-1])))
+    labs, more_l = _cut(sorted(last.items(), key=rank), limits["검사"])
+    said, more_d = _cut(list(reversed(r.events("clinician_statement"))), limits["소견"])
     img, more_i = _cut(list(reversed(r.events("imaging_report"))), 3)
-    past, more_p = _cut(r.events("condition", "procedure", "hospitalization"), LIMITS["과거력"])
-    meds, more_m = _cut([m["last"] for m in med_status(r).values() if m["active"]], LIMITS["약"])
+    past, more_p = _cut(r.events("condition", "procedure", "hospitalization"), limits["과거력"])
+    meds, more_m = _cut([m["last"] for m in med_status(r).values() if m["active"]], limits["약"])
     allergy = r.events("allergy", "adverse_reaction")
     ms = retrieve.missing(r)
-    open_, more_o = _cut([x["value"] for x in ms["open_issues"]] + [f"{x['title']} ({x['state']})" for x in ms["tests_not_done"]] + [c["message"] for c in ms["conflicts"]], LIMITS["미확인"])
-    qs, more_q = _cut(list(questions) or [x["value"] for x in ms["open_issues"]], LIMITS["질문"])
+    open_, more_o = _cut([x["value"] for x in ms["open_issues"]] + [f"{r.all_events[x['id']]['data']['name']} — {x['state']} ({x['date']})" for x in ms["tests_not_done"]] + [c["message"] for c in ms["conflicts"]], limits["미확인"])
+    qs, more_q = _cut(list(questions) or [x["value"] for x in ms["open_issues"]], limits["질문"])
     prof = next(iter(r.events("profile")[-1:]), {"data": {}})["data"]
     sexes = {"female": "여", "male": "남"}
     checks = run(r)
@@ -66,14 +69,15 @@ def visit(r: Repo, purpose: str, questions=(), chief=None, hospital=None, tests=
         "hospital": hospital, "purpose": purpose, "chief": chief,
         "symptoms": [f"{n}: {len(es)}회 기록, 최근 {when(es[0])}" + (f", 강도 {es[0]['data']['severity_0_10']}/10" if "severity_0_10" in es[0]["data"] else "") + (f", {es[0]['data']['triggers']}" if es[0]["data"].get("triggers") else "") for n, es in symptoms],
         "course": [f"{when(e)} {describe(e)}" for e in reversed(course)], "labs": rows, "imaging": [f"{when(e)} {describe(e)} ({e.get('institution', '기관 미기재')})" for e in img],
+        "said": [f"{when(e)} {e.get('institution', '기관 미기재')}: {describe(e)} ({ASSERTION_KO[e['assertion']]})" for e in said],
         "past": [f"{describe(e)} ({when(e)}, {ASSERTION_KO[e['assertion']]})" for e in past], "meds": [describe(e).replace(" — 시작", "").replace(" — 복용 중", "").replace(" — 재개", "") + f" ({when(e)}부터)" for e in meds],
         "allergy": [describe(e) for e in allergy] or ["기록 없음(없다는 뜻이 아니라 확인되지 않음)"], "open": open_, "questions": qs,
-        "omitted": {k: v for k, v in {"증상": more_s, "경과": more_c, "검사": more_l, "영상": more_i, "과거력": more_p, "약": more_m, "미확인": more_o, "질문": more_q}.items() if v},
+        "omitted": {k: v for k, v in {"증상": more_s, "경과": more_c, "검사": more_l, "영상": more_i, "소견": more_d, "과거력": more_p, "약": more_m, "미확인": more_o, "질문": more_q}.items() if v},
         "unverified": sum(1 for i in used if bad.get(i)), "original_status": orig["status"], "events": len(active), "ledger": r.head[:12],
     }
 
 
-SECTIONS = [("가장 불편한 증상 (본인 경험)", "symptoms"), ("발생과 변화 (본인 경험)", "course"), ("LABS", "labs"), ("영상 판독 (기록)", "imaging"), ("과거력", "past"), ("복용 약", "meds"), ("알레르기·부작용", "allergy"), ("아직 확인되지 않은 것", "open"), ("이번 진료에서 여쭙고 싶은 것", "questions")]
+SECTIONS = [("가장 불편한 증상 (본인 경험)", "symptoms"), ("발생과 변화 (본인 경험)", "course"), ("LABS", "labs"), ("영상 판독 (기록)", "imaging"), ("다른 병원 의료진 소견", "said"), ("과거력", "past"), ("복용 약", "meds"), ("알레르기·부작용", "allergy"), ("아직 확인되지 않은 것", "open"), ("이번 진료에서 여쭙고 싶은 것", "questions")]
 LAB_HEAD = ["검사", "최근 값", "참고 범위", "범위 대비", "날짜", "기관", "이전 값"]
 
 
@@ -111,7 +115,7 @@ def visit_html(v: dict) -> str:
     t = dict((k, n) for n, k in SECTIONS)
     return (f"<!DOCTYPE html><html lang=ko><head><meta charset=utf-8><meta name=viewport content='width=device-width'><title>{E(v['title'])}</title><style>{CSS}</style></head><body><h1>{E(v['title'])}</h1>"
             f"<p class=meta>작성일 {v['date']} · {E(v['age_sex'])} · 식별 {E(v['patient'])}{' · ' + E(v['hospital']) if v['hospital'] else ''}</p><div class=key><b>내원 목적</b> {E(v['purpose'])}<br><b>가장 불편한 점</b> {E(v['chief'])}</div>"
-            f"<div class=two>{sec(t['symptoms'], 'symptoms')}{sec(t['course'], 'course')}</div><h2>주요 검사 결과 (측정값)</h2>{labs}{sec(t['imaging'], 'imaging')}"
+            f"<div class=two>{sec(t['symptoms'], 'symptoms')}{sec(t['course'], 'course')}</div><h2>주요 검사 결과 (측정값)</h2>{labs}{sec(t['imaging'], 'imaging')}{sec(t['said'], 'said')}"
             f"<div class=two>{sec(t['past'], 'past')}{sec(t['meds'], 'meds')}{sec(t['allergy'], 'allergy')}{sec(t['open'], 'open')}</div>{sec(t['questions'], 'questions')}<p class=foot>{E(_foot(v))}</p></body></html>\n")
 
 
@@ -127,7 +131,7 @@ def to_pdf(html: Path, pdf: Path) -> dict:
     exe = chromium()
     if not exe:
         return {"status": "UNVERIFIED", "message": "브라우저가 없어 PDF를 만들지 못함. HTML을 열어 A4로 인쇄하세요"}
-    subprocess.run([exe, "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf.resolve()}", html.resolve().as_uri()], capture_output=True, timeout=90)
+    subprocess.run([exe, "--headless", "--no-sandbox", "--disable-gpu", "--disable-background-networking", "--disable-component-update", "--no-pdf-header-footer", f"--print-to-pdf={pdf.resolve()}", html.resolve().as_uri()], capture_output=True, timeout=90)
     if not pdf.exists():
         return {"status": "UNVERIFIED", "message": "PDF 변환 실패"}
     n = len(re.findall(rb"/Type\s*/Page(?![s\w])", pdf.read_bytes()))
@@ -135,11 +139,17 @@ def to_pdf(html: Path, pdf: Path) -> dict:
 
 
 def write_visit(r: Repo, out: Path, pdf=True, **kw) -> dict:
-    v = visit(r, **kw)
+    """한 장을 넘으면 항목 수를 줄여 다시 만든다. 줄인 건수는 문서 아래에 적힌다. 글자는 자르지 않는다."""
     base = out / f"visit-{today()}"
-    write_text(base.with_suffix(".md"), visit_md(v))
-    write_text(base.with_suffix(".html"), visit_html(v))
-    res = to_pdf(base.with_suffix(".html"), base.with_suffix(".pdf")) if pdf else {"status": "UNVERIFIED", "message": "PDF를 만들지 않음"}
+    for shrink in (1.0, .75, .5, .3):
+        v = visit(r, shrink=shrink, **kw)
+        write_text(base.with_suffix(".md"), visit_md(v))
+        write_text(base.with_suffix(".html"), visit_html(v))
+        res = to_pdf(base.with_suffix(".html"), base.with_suffix(".pdf")) if pdf else {"status": "UNVERIFIED", "message": "PDF를 만들지 않음"}
+        if res["status"] != "FAIL":
+            break
+    else:
+        res["message"] += ". 항목을 줄여도 한 장을 넘음. 질문이나 약 설명을 짧게 하세요"
     return {"markdown": str(base.with_suffix(".md")), "html": str(base.with_suffix(".html")), "one_page": res, "original_check": v["original_status"], "unverified_values": v["unverified"], "omitted": v["omitted"]}
 
 

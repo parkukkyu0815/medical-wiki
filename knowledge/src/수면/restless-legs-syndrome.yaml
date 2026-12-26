@@ -4,6 +4,7 @@ title_en: Restless legs syndrome
 kind: disease
 domain: 수면
 terms: [다리 불편감, 밤에 다리, 다리를 움직이고 싶은, RLS, Willis-Ekbom disease]
+symptoms: [다리 불편감, 불면]
 test_keys: [ferritin, creatinine, egfr]
 specialties:
   - {dept: 신경과, focus: 수면}

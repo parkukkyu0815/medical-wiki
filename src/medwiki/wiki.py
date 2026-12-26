@@ -32,7 +32,7 @@ def describe(ev) -> str:
     if t == "allergy":
         return f"{d['substance']} — " + {"present": "있음", "absent": "없음", "suspected": "의심"}[d["status"]] + (f", {d['reaction']}" if d.get("reaction") else "")
     if t in ("symptom", "symptom_episode"):
-        return ", ".join(x for x in (d["name"], f"강도 {d['severity_0_10']}/10" if "severity_0_10" in d else "", d.get("duration", ""), d.get("triggers", "")) if x)
+        return ", ".join(x for x in (d["name"], f"강도 {d['severity_0_10']}/10" if "severity_0_10" in d else "", d.get("duration", ""), d.get("triggers", ""), "함께: " + "·".join(d["associated"]) if d.get("associated") else "") if x)
     if t == "imaging_report":
         return f"{d['name']}: {d.get('impression') or d.get('findings') or ''}"
     if t == "clinician_statement":

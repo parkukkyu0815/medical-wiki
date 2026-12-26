@@ -51,6 +51,8 @@ def match(registry: dict, index: dict, question: str, hospitals=(), region=None,
     dnames = {d["dept"] for d in depts[:4]}
     focus = {f for d in depts[:4] for f in d["focus"]}
     topic_terms = {t for d in depts[:4] for b in d["because"] for t in b["matched"]} | focus
+    by_id = {d["id"]: d for d in index["docs"]}
+    paper_terms = topic_terms | {t for d in depts[:4] for b in d["because"] for t in [by_id[b["doc"]].get("title_en", ""), *by_id[b["doc"]]["terms"]] if t}
     names: dict = {}
     for d in registry["doctors"]:
         names.setdefault(d["name"], []).append(d)
@@ -64,7 +66,7 @@ def match(registry: dict, index: dict, question: str, hospitals=(), region=None,
         hits = sorted({t for t in topic_terms if knowledge.term_hit(t, official)} | set(asked))
         dept_ok = any(x in d.get("department", "") or d.get("department", "") in x for x in dnames)
         if not hits:
-            papers = [p for p in d.get("papers", []) if any(knowledge.term_hit(t, p.get("title", "")) for t in topic_terms)]
+            papers = [p for p in d.get("papers", []) if any(knowledge.term_hit(t, p.get("title", "")) for t in paper_terms)]
             if papers:
                 excluded.append({"doctor": d["name"], "hospital": h["name"], "why": "관련 논문은 있으나 공식 진료 분야에서 확인되지 않음", "papers": [p.get("pmid") for p in papers]})
             continue

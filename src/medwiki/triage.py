@@ -15,11 +15,11 @@ ADVICE = {
 
 def _clauses(text: str):
     """부정 표현이 다른 증상까지 지우지 않게 짧은 구절로 나눈다."""
-    return [c for c in re.split(r"[.,;!?\n]|(?<=고)\s|(?<=지만)\s|(?<=는데)\s", text or "") if c.strip()]
+    return [c for c in re.split(r"[.,;!?\n]|(?<=고)\s(?!싶)|(?<=지만)\s|(?<=는데)\s", text or "") if c.strip()]
 
 
 def check(text: str) -> dict:
-    pos = "|".join(re.sub(r"\s+", "", c) for c in _clauses(text) if not NEG.search(c) or re.search(r"(?:소변|대변|말|숨|보이).{0,6}(?:안|못|않)|멈추지", c))
+    pos = "|".join(re.sub(r"\s+", "", c) for c in _clauses(text) if not NEG.search(c) or re.search(r"(?:소변|대변|말|숨|보이).{0,6}(?:안|못|않)|멈추지|살고\s*싶지", c))
     hits = []
     for r in read_json(DATA / "redflags.json")["rules"]:
         if all(any(w in pos for w in group) for group in r["all"]) and (not r.get("any") or any(w in pos for w in r["any"])):

@@ -71,7 +71,8 @@ def build_parser():
         return q
     o = lambda *a, **k: (a, k)
     c("status", "저장소 상태 요약")
-    c("extract", "결과지에서 입력 초안 만들기", o("file"), o("--out"))
+    c("extract", "결과지에서 입력 초안 만들기", o("file"), o("--out"), o("--title"), o("--institution"),
+      o("--date", action="append", default=[], help="종류=날짜. 예: collected=2026-03-05"), o("--matched", metavar="근거", help="본인 자료임을 확인한 근거. 확인했을 때만 적는다"))
     c("add", "출처와 사건 추가(검증 후)", o("--file", required=True), o("--dry-run", action="store_true"))
     c("retract", "사건 철회(기록은 남음)", o("event_id"), o("--reason", required=True))
     c("attest", "사람이 원본과 대조한 결과 기록", o("event_id"), o("--result", choices=["matches_original", "does_not_match"], required=True), o("--attested-by", required=True))
@@ -128,7 +129,10 @@ def run(a) -> int:
             print(f"[{f.status}] {f.message}")
         return {"PASS": 0, "UNVERIFIED": 2}.get(overall(fs), 1)
     if a.cmd == "extract":
-        d = intake.extract(a.file)
+        ds = dict(x.partition("=")[::2] for x in a.date)
+        if set(ds) - set(validate.DATE_KO):
+            raise MedwikiError(f"--date의 종류는 {', '.join(validate.DATE_KO)} 중 하나입니다")
+        d = intake.extract(a.file, a.title, a.institution, ds, a.matched)
         if a.out:
             write_json(a.out, d.pop("batch")); d["batch_file"] = a.out
         out(d); return 0
@@ -214,7 +218,7 @@ def run(a) -> int:
         out(criteria.report(a.id, r.events(), f, a.asof))
     elif a.cmd == "knowledge":
         if a.sub == "sync":
-            res = knowledge.sync(r, knowledge.LocalSource(a.src) if a.src else None, a.add, a.include_draft); wiki.build(r); out(res)
+            res = knowledge.sync(r, a.src, a.add, a.include_draft); wiki.build(r); out(res)
             return 0 if res["status"] != "PARTIAL" else 3
         if a.sub == "status":
             out(knowledge.status(r))

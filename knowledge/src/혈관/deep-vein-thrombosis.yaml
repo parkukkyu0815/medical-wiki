@@ -4,6 +4,7 @@ title_en: Deep vein thrombosis
 kind: disease
 domain: 혈관
 terms: [심부정맥 혈전, 다리 혈전, 폐색전증, 정맥혈전색전증, DVT, VTE, pulmonary embolism, 한쪽 다리 부종]
+symptoms: [다리 부기, 다리 통증, 호흡곤란]
 test_keys: [d_dimer, spo2]
 specialties:
   - {dept: 혈관외과}

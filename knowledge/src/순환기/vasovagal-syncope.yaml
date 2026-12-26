@@ -4,6 +4,7 @@ title_en: Syncope and vasovagal syncope
 kind: disease
 domain: 순환기
 terms: [실신, 기절, 미주신경성 실신, 혈관미주신경성 실신, syncope, vasovagal syncope, 의식 소실]
+symptoms: [실신, 어지럼]
 test_keys: [heart_rate, sbp]
 hpo: ["HP:0012668"]
 specialties:

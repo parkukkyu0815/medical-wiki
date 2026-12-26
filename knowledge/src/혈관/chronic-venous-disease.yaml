@@ -4,6 +4,7 @@ title_en: Chronic venous disease
 kind: disease
 domain: 혈관
 terms: [하지정맥류, 정맥류, 정맥부전, 정맥 역류, 다리 부종, 다리 무거움, varicose veins, chronic venous insufficiency, CVI]
+symptoms: [다리 부기, 다리 무거움, 다리 통증]
 test_keys: [reflux_time]
 specialties:
   - {dept: 혈관외과, focus: 정맥질환}

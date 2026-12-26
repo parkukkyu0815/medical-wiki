@@ -50,13 +50,14 @@ def event_date(ev: dict) -> str | None:
 
 
 def sort_key(ev: dict):
+    """날짜가 같으면 원장에 적힌 순서를 따른다(정렬이 안정적이므로 여기서는 날짜만 돌려준다)."""
     d = event_date(ev)
     if not d:
-        return ("0000", "", ev.get("id", ""))
+        return ("0000", "")
     try:
-        return (parse_partial(d)[0], d, ev.get("id", ""))
+        return (parse_partial(d)[0], d)
     except ValueError:
-        return (d, d, ev.get("id", ""))
+        return (d, d)
 
 
 def shape_errors(kind: str, body: dict) -> list[str]:

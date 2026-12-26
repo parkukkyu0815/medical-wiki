@@ -28,6 +28,16 @@ def _open(path: Path):
     return path.open("rb")
 
 
+def _device_names(sources) -> dict:
+    """'홍길동의 Apple Watch'처럼 기기 이름에 실명이 들어가므로 종류와 순번만 남긴다."""
+    out, n = {}, defaultdict(int)
+    for s in sorted(sources):
+        kind = next((k for k in ("Apple Watch", "iPhone", "iPad") if k.lower() in s.lower().replace("\xa0", " ")), "기타 기기")
+        n[kind] += 1
+        out[s] = kind + (f" {n[kind]}" if n[kind] > 1 else "")
+    return out
+
+
 def summarize(path) -> dict:
     """기기(source)별로 따로 모은다. 걸음 수처럼 겹쳐 세는 값은 기기끼리 더하지 않는다."""
     days, skipped, ecg = defaultdict(list), defaultdict(int), 0
@@ -56,10 +66,10 @@ def summarize(path) -> dict:
                 el.clear()
             elif el.tag == "Electrocardiogram":
                 ecg += 1
-    rows = []
+    rows, label = [], _device_names({k[2] for k in days})
     for (day, name, src), vs in sorted(days.items()):
         unit, how = next((u, h) for n, u, h in KINDS.values() if n == name)
-        rows.append({"date": day, "metric": name, "unit": unit, "source": src, "count": len(vs), "value": round(sum(vs) if how == "sum" else sum(vs) / len(vs), 1), "min": round(min(vs), 1), "max": round(max(vs), 1), "stat": {"sum": "합계", "avg": "평균"}[how]})
+        rows.append({"date": day, "metric": name, "unit": unit, "source": label[src], "count": len(vs), "value": round(sum(vs) if how == "sum" else sum(vs) / len(vs), 1), "min": round(min(vs), 1), "max": round(max(vs), 1), "stat": {"sum": "합계", "avg": "평균"}[how]})
     return {"rows": rows, "skipped": dict(skipped), "ecg_records": ecg}
 
 

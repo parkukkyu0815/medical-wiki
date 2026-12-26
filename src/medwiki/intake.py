@@ -24,6 +24,7 @@ def register_original(r: Repo, meta: dict, file: str | None) -> dict:
         pages, _, _ = textsource.pages_of(p)
         if pages:
             s.setdefault("pages", len(pages))
+    s.setdefault("kind", "conversation" if s.get("text") else "document")
     s.setdefault("id", source_id(s.get("title", ""), s.get("document_date", ""), s.get("sha256") or sha256(s.get("title", "") + s.get("text", ""))))
     return s
 
@@ -147,18 +148,20 @@ def draft_from_text(pages: list[str]) -> tuple[list[dict], list[str]]:
     return drafts, unsure
 
 
-def extract(file: str) -> dict:
-    """입력 초안. 날짜와 환자 확인은 채우지 않으므로 그대로는 검증을 통과하지 못한다(사람이나 Agent가 확인해 채운다)."""
+def extract(file: str, title=None, institution=None, dates=None, matched_basis=None) -> dict:
+    """입력 초안. 날짜와 환자 확인은 호출한 쪽이 확인해 준 값만 채운다. 찾은 날짜를 스스로 고르지 않는다."""
     pages, how, reliable = textsource.pages_of(Path(file))
     if pages is None:
         raise MedwikiError(f"글자를 읽지 못했습니다: {how}. 이미지로 직접 읽고 묶음 파일을 작성하세요")
     drafts, unsure = draft_from_text(pages)
     text = "\n".join(pages)
     from . import privacy
-    dates = sorted(set(re.findall(r"(?:19|20)\d{2}\s*[-./년]\s*\d{1,2}\s*[-./월]\s*\d{1,2}", text)))
+    found = sorted(set(re.findall(r"(?:19|20)\d{2}\s*[-./년]\s*\d{1,2}\s*[-./월]\s*\d{1,2}", text)))
+    src = {"ref": "@1", "file": str(file), "title": title or "(문서 제목을 적으세요)", "patient_check": {"result": "matched", "basis": matched_basis} if matched_basis else {"result": "unchecked"}}
+    day = next(iter((dates or {}).values()), None)
+    src |= {k: v for k, v in (("institution", institution), ("document_date", day)) if v}
     return {
-        "method": how, "reliable": reliable, "pages": len(pages), "date_candidates": dates, "unsure_lines": unsure,
+        "method": how, "reliable": reliable, "pages": len(pages), "date_candidates": found, "unsure_lines": unsure,
         "identifiers_found": sorted({k for _, k in privacy.scan_text(text)}), "injection_like": privacy.injection_hits(text),
-        "batch": {"sources": [{"ref": "@1", "file": str(file), "title": "(문서 제목을 적으세요)", "patient_check": {"result": "unchecked"}}],
-                  "events": [d | {"dates": {}} for d in drafts]},
+        "batch": {"sources": [src], "events": [d | {"dates": dict(dates or {})} | ({"institution": institution} if institution else {}) for d in drafts]},
     }

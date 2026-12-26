@@ -34,9 +34,9 @@ def ucum(unit: str) -> str:
 def to_decimal(text) -> Decimal:
     """'1,234.5' 허용. 소수점/천단위가 모호하거나 숫자가 아니면 ValueError."""
     s = str(text).strip()
-    if re.fullmatch(r"-?\d{1,3}(,\d{3})+(\.\d+)?", s):
+    if re.fullmatch(r"-?[0-9]{1,3}(,[0-9]{3})+(\.[0-9]+)?", s):
         s = s.replace(",", "")
-    if not re.fullmatch(r"-?\d+(\.\d+)?", s):
+    if not re.fullmatch(r"-?[0-9]+(\.[0-9]+)?", s):
         raise ValueError(f"숫자로 해석할 수 없음: {text!r}")
     try:
         return Decimal(s)

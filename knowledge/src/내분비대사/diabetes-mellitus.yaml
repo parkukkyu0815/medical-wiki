@@ -4,6 +4,7 @@ title_en: Diabetes mellitus
 kind: disease
 domain: 내분비대사
 terms: [당뇨, 제2형 당뇨병, 혈당 상승, 고혈당, 당뇨병 전단계, prediabetes, type 2 diabetes]
+symptoms: [갈증, 소변 잦음, 체중 감소, 피로]
 test_keys: [glucose_fasting, glucose_random, hba1c, urine_acr, egfr]
 specialties:
   - {dept: 내분비내과, focus: 당뇨병}

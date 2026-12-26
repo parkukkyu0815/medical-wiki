@@ -4,6 +4,7 @@ title_en: Atrial fibrillation
 kind: disease
 domain: 순환기
 terms: [심방 세동, AF, AFib, 부정맥, 불규칙한 맥박, 두근거림, 심계항진, palpitation, palpitations]
+symptoms: [두근거림, 불규칙한 맥박, 피로, 호흡곤란, 어지럼]
 test_keys: [heart_rate, tsh, lvef, potassium]
 hpo: ["HP:0001962"]
 specialties:

@@ -38,7 +38,9 @@ def comparability(a: dict, b: dict) -> dict:
     for f, ko in FACTORS.items():
         x, y = _get(a, f), _get(b, f)
         if x is None or y is None:
-            if f in CRITICAL and not (f in ("posture", "protocol", "setting", "fasting") and x is None and y is None and a["data"].get("test_key") not in _POSTURE):
+            k = a["data"].get("test_key")
+            matters = {"posture": k in _POSTURE, "protocol": k in _POSTURE, "setting": k in _POSTURE, "fasting": k in _FASTING}.get(f, True)
+            if f in CRITICAL and (matters or x is not None or y is not None):
                 unknown.append(ko)
         elif x == y:
             same.append(ko)
@@ -50,6 +52,13 @@ def comparability(a: dict, b: dict) -> dict:
 
 
 _POSTURE = {"sbp", "dbp", "heart_rate", "reflux_time", "orthostatic_hr_increase", "orthostatic_sbp_drop", "orthostatic_dbp_drop"}
+_FASTING = {"glucose_fasting", "triglyceride", "ldl_cholesterol", "total_cholesterol"}
+
+
+def group(ev: dict) -> tuple:
+    """같은 항목끼리 견주되, 자세가 중요한 측정값은 자세가 다르면 다른 줄로 본다(누운 값과 선 값을 '이전/최근'으로 놓지 않는다)."""
+    k = ev["data"].get("test_key") or ev["data"]["name"]
+    return (k, ev["data"].get("posture") or "") if k in _POSTURE else (k, "")
 
 
 def pair(a: dict, b: dict) -> dict:
@@ -101,7 +110,10 @@ def series(r: Repo, key: str) -> dict:
     evs = results(r, key)
     if not evs:
         raise MedwikiError(f"기록에 없는 검사: {key}")
-    return {"test": evs[-1]["data"]["name"], "points": [_brief(e) for e in evs], "pairs": [pair(a, b) for a, b in zip(evs, evs[1:])]}
+    lines: dict = {}
+    for e in evs:
+        lines.setdefault(group(e), []).append(e)
+    return {"test": evs[-1]["data"]["name"], "points": [_brief(e) for e in evs], "pairs": [pair(a, b) for xs in lines.values() for a, b in zip(xs, xs[1:])]}
 
 
 def latest_vs_previous(r: Repo, date: str | None = None) -> dict:
@@ -114,8 +126,7 @@ def latest_vs_previous(r: Repo, date: str | None = None) -> dict:
     if not today_:
         raise MedwikiError(f"{day}의 검사 결과가 없습니다")
     for e in today_:
-        k = e["data"].get("test_key") or e["data"]["name"]
-        prev = [p for p in evs if (p["data"].get("test_key") or p["data"]["name"]) == k and event_date(p)[:10] < day]
+        prev = [p for p in evs if group(p) == group(e) and event_date(p)[:10] < day]
         (pairs.append(pair(prev[-1], e)) if prev else first.append(_brief(e) | {"test": e["data"]["name"]}))
     return {"date": day, "pairs": pairs, "first_time": first}
 

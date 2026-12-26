@@ -4,6 +4,7 @@ title_en: Hypertension
 kind: disease
 domain: 순환기
 terms: [높은 혈압, 혈압 상승, 본태성 고혈압, high blood pressure, HTN]
+symptoms: [두통]
 test_keys: [sbp, dbp, creatinine, potassium, urine_acr, egfr]
 specialties:
   - {dept: 순환기내과}

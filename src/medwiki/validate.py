@@ -28,6 +28,8 @@ def _f(layer, status, msg, ref=""):
 
 def structure(r: Repo):
     out = [_f("01-structure", FAIL, p, "records/ledger.jsonl") for p in r.problems]
+    if not r.entries and not out:
+        return [_f("01-structure", UNVERIFIED, "아직 기록이 없어 검증할 대상이 없음")]
     seen = set()
     for e in r.entries:
         ref = e["body"].get("id") or e["body"].get("event_id", "")
@@ -382,12 +384,17 @@ def criteria_layer(r: Repo):
             if not lib or lib["version"] != c.get("version"):
                 out.append(_f("09-criteria", UNVERIFIED, f"{c['criterion']}: 당시 기준 판이 없어 다시 계산할 수 없음. 새 판으로 재평가 필요", path))
                 continue
-            used = [evs[x["event"]] for x in c["atoms"] if x.get("event") in evs]
-            facts = {x["id"]: x["value"] == "T" for x in c["atoms"] if x.get("event") is None and x["value"] != "U"}
+            ids = {i for x in c["atoms"] for i in x.get("events", [])}
+            lost = [i for i in ids if i not in evs]
+            if lost:
+                out.append(_f("09-criteria", FAIL, f"{lib['name']}: 없는 기록으로 판정함({lost[0]})", path))
+                continue
+            used = [evs[i] for i in ids]
+            facts = {x["id"]: x["value"] == "T" for x in c["atoms"] if not x.get("events") and x["value"] != "U"}
             assign, _, _ = criteria.assign_from_events(lib["expr"], used, {k: v for k, v in facts.items() if k in {n.get("fact") for n in criteria.atoms(lib["expr"])}})
             again = criteria.evaluate(lib["expr"], assign)
             out.append(_f("09-criteria", PASS if again == c["result"] else FAIL, f"{lib['name']}: 저장 {c['result']}, 재계산 {again}", path))
-            stale = [x["event"] for x in c["atoms"] if x.get("event") in evs and r.state(x["event"]) != "active"]
+            stale = [i for i in ids if r.state(i) != "active"]
             if stale:
                 out.append(_f("09-criteria", HUMAN, f"{lib['name']}: 판정에 쓴 기록이 나중에 정정됨. 재평가 필요", path))
     return out

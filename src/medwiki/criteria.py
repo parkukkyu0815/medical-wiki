@@ -5,6 +5,7 @@
 이 결과는 기준 문장과의 대조이지 진단이 아니다.
 """
 from __future__ import annotations
+import re
 from decimal import Decimal
 
 from . import units
@@ -86,10 +87,47 @@ def library() -> dict:
     return {c["id"]: c for c in read_json(DATA / "criteria.json")["criteria"]}
 
 
+# 기립 변화량이 결과지에 없으면 같은 날 같은 기관의 누운 값과 선 값에서 계산한다.
+ORTHOSTATIC = {"orthostatic_hr_increase": ("heart_rate", 1), "orthostatic_sbp_drop": ("sbp", -1), "orthostatic_dbp_drop": ("dbp", -1)}
+LYING, STANDING = re.compile(r"누운|누워|앙와|supine|lying", re.I), re.compile(r"기립|일어|서서|선\s*자세|경사|standing|upright|tilt", re.I)
+
+
+def derive_orthostatic(events: list[dict]) -> list[dict]:
+    """계산으로 얻은 임시 사건. 원장에는 넣지 않으며 derived_from에 원래 측정값을 남긴다."""
+    from .store import event_date
+    groups: dict = {}
+    for e in events:
+        d = e["data"]
+        if e["type"] != "test_result" or "value" not in d or d.get("comparator") or len(event_date(e) or "") < 10:
+            continue
+        side = "lie" if LYING.search(d.get("posture", "")) else "stand" if STANDING.search(d.get("posture", "")) else None
+        if side:
+            groups.setdefault((event_date(e)[:10], e.get("institution", ""), d.get("test_key")), {"lie": [], "stand": []})[side].append(e)
+    out = []
+    for (day, inst, key), g in groups.items():
+        for name, (base, sign) in ORTHOSTATIC.items():
+            if key != base or len(g["lie"]) != 1 or not g["stand"]:  # 누운 값이 여럿이면 임의로 고르지 않는다
+                continue
+            unit = units.catalog()[base]["unit"]
+            val = lambda e: units.convert(base, e["data"]["value"], e["data"].get("unit", ""))
+            try:
+                lie = g["lie"][0]
+                stand = max(g["stand"], key=lambda e: sign * val(e))
+                diff = sign * (val(stand) - val(lie))
+            except (MedwikiError, ValueError):
+                continue
+            out.append({"id": f"derived:{lie['id']}+{stand['id']}", "type": "test_result", "title": name, "dates": {"performed": day}, "institution": inst,
+                        "data": {"name": name, "test_key": name, "value": str(diff), "unit": unit}, "derived_from": [lie["id"], stand["id"]]})
+    return out
+
+
 def assign_from_events(expr: dict, events: list[dict], facts: dict | None = None, asof: str | None = None):
     """가장 최근의 유효한 측정값으로 각 조건을 채운다. 사용한 사건을 함께 돌려준다."""
     facts, assign, used, notes = facts or {}, {}, {}, []
     from .store import event_date, sort_key
+    direct = {(e["data"].get("test_key"), event_date(e)) for e in events if e["type"] == "test_result"}
+    derived = [e for e in derive_orthostatic(events) if (e["data"]["test_key"], event_date(e)) not in direct]
+    events = list(events) + derived
     for a in atoms(expr):
         aid = atom_id(a)
         if "fact" in a:
@@ -102,7 +140,7 @@ def assign_from_events(expr: dict, events: list[dict], facts: dict | None = None
         cand = [e for e in events if e["type"] == "test_result" and e["data"].get("test_key") == a["test"] and "value" in e["data"] and event_date(e)]
         if asof:
             cand = [e for e in cand if parse_partial(event_date(e))[0] <= asof]
-        for e in sorted(cand, key=sort_key, reverse=True):
+        for e in reversed(sorted(cand, key=sort_key)):
             try:
                 v = units.convert(a["test"], e["data"]["value"], e["data"].get("unit", ""), a["unit"])
             except (MedwikiError, ValueError):
@@ -110,6 +148,8 @@ def assign_from_events(expr: dict, events: list[dict], facts: dict | None = None
                 continue
             assign[aid] = decide(v, e["data"].get("comparator"), a["op"], Decimal(a["value"]))
             used[aid] = e["id"]
+            if e.get("derived_from"):
+                notes.append(f"{a.get('label', aid)}: 누운 값과 선 값의 차이 {e['data']['value']} {e['data']['unit']}을(를) 프로그램이 계산해 사용")
             break
     return assign, used, notes
 
@@ -122,16 +162,17 @@ def report(cid: str, events: list[dict], facts: dict | None = None, asof: str | 
     assign, used, notes = assign_from_events(c["expr"], events, facts, asof)
     result = evaluate(c["expr"], assign)
     by_id = {atom_id(a): a for a in atoms(c["expr"])}
-    dates = {}
+    split = lambda i: i.removeprefix("derived:").split("+") if i else []
+    dates, basis = {}, {x for i in used.values() for x in split(i)}
     for e in events:
-        if e["id"] in used.values():
+        if e["id"] in basis:
             from .store import event_date
             dates[e["id"]] = event_date(e)
     if len(set(dates.values())) > 1:
         notes.append("서로 다른 날의 결과를 함께 사용함: " + ", ".join(sorted(set(dates.values()))))
     return {
         "criterion": cid, "name": c["name"], "version": c["version"], "result": result, "result_ko": RESULT_KO[result],
-        "atoms": [{"id": i, "label": a.get("label", i), "value": assign.get(i, U), "event": used.get(i)} for i, a in by_id.items()],
+        "atoms": [{"id": i, "label": a.get("label", i), "value": assign.get(i, U), "events": split(used.get(i))} for i, a in by_id.items()],
         "missing": [by_id[i].get("label", i) for i in by_id if assign.get(i, U) == U],
         "source": c["source"], "limits": c["limits"], "notes": notes,
         "disclaimer": "기준 문장과 기록을 대조한 결과이며 진단이 아니다. 진단은 의료진이 한다.",

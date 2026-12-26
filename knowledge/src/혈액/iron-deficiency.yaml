@@ -4,6 +4,7 @@ title_en: Iron deficiency
 kind: disease
 domain: 혈액
 terms: [철분 부족, 철결핍성 빈혈, 저장철 부족, 빈혈, iron deficiency anemia, IDA]
+symptoms: [피로, 어지럼, 호흡곤란, 창백, 두근거림]
 test_keys: [ferritin, hemoglobin, hematocrit, crp]
 specialties:
   - {dept: 혈액내과}

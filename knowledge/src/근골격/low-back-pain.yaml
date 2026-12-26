@@ -4,6 +4,7 @@ title_en: Low back pain
 kind: symptom
 domain: 근골격
 terms: [요통, 허리 통증, 허리가 아픔, 허리 아픔, 좌골신경통, 방사통, 다리 저림, 추간판탈출증, 허리디스크, sciatica, back pain]
+symptoms: [허리 통증, 저림·감각 저하, 다리 통증]
 specialties:
   - {dept: 재활의학과, focus: 척추}
   - {dept: 정형외과, focus: 척추}

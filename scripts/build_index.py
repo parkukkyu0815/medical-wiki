@@ -30,7 +30,7 @@ def load_sources():
         d = yaml.safe_load(p.read_text(encoding="utf-8"))
         rel, n, sections, claims = p.relative_to(ROOT), 0, {}, []
         need = {"id", "title", "title_en", "kind", "domain", "terms", "specialties", "version", "last_checked", "sections"}
-        extra = need | {"test_keys", "related", "links", "review_status", "reviewer", "hpo", "limits"}
+        extra = need | {"test_keys", "symptoms", "related", "links", "review_status", "reviewer", "hpo", "limits"}
         if need - set(d) or set(d) - extra:
             raise SystemExit(f"{rel}: 없는 항목 {sorted(need - set(d))}, 모르는 항목 {sorted(set(d) - extra)}")
         if d["id"] != p.stem or not knowledge.SAFE_ID.match(d["id"]) or d["kind"] not in KINDS:
@@ -38,6 +38,8 @@ def load_sources():
         for k in d.get("test_keys", []):
             if k not in units.catalog():
                 raise SystemExit(f"{rel}: 없는 검사 항목 {k}")
+        if bad := set(d.get("symptoms", [])) - set(knowledge.symptom_table()):
+            raise SystemExit(f"{rel}: 증상 표(data/symptoms.json)에 없는 증상 {sorted(bad)}")
         for sec, items in d["sections"].items():
             sections[sec] = []
             for it in items:
@@ -74,7 +76,7 @@ def build():
             raise SystemExit(f"{d['id']}: 검토한 의료진(reviewer) 없이 human_reviewed로 표시할 수 없음")
         if status == "source_checked" and (len(cited) < 2 or any(c["status"] != "verified" for c in cited)):
             status = "draft"  # 근거 문장이 모두 대조되지 않았으면 초안이다
-        doc = {"id": d["id"], "title": d["title"], "title_en": d["title_en"], "kind": d["kind"], "domain": d["domain"], "terms": d["terms"], "test_keys": d.get("test_keys", []), "hpo": d.get("hpo", []),
+        doc = {"id": d["id"], "title": d["title"], "title_en": d["title_en"], "kind": d["kind"], "domain": d["domain"], "terms": d["terms"], "test_keys": d.get("test_keys", []), "symptoms": d.get("symptoms", []), "hpo": d.get("hpo", []),
                "specialties": d["specialties"], "version": str(d["version"]), "review": {"status": status, "last_checked": d["last_checked"], "reviewer": d.get("reviewer")},
                "sections": {s: [{k: v for k, v in c.items() if k not in ("section", "quote", "via", "checked_on", "cite")} for c in cs] for s, cs in d["sections"].items()},
                "claims": d["claims"], "related": d.get("related", []), "links": d.get("links", []), "criteria": [k for k, c in criteria.library().items() if c["condition"] == d["id"]]}
@@ -83,7 +85,7 @@ def build():
             raise SystemExit(f"{d['id']}: 명령처럼 보이는 문장 {hits}")
         path, md = f"dist/docs/{d['id']}.json", f"knowledge/wiki/{d['id']}.md"
         files[path], files[md] = body, knowledge.render(doc)
-        entries.append({**{k: doc[k] for k in ("id", "title", "title_en", "kind", "domain", "terms", "test_keys", "specialties", "related", "version", "criteria")}, "path": path, "markdown": md, "sha256": sha256(body),
+        entries.append({**{k: doc[k] for k in ("id", "title", "title_en", "kind", "domain", "terms", "test_keys", "symptoms", "specialties", "related", "version", "criteria")}, "path": path, "markdown": md, "sha256": sha256(body),
                         "review_status": status, "last_checked": d["last_checked"], "claims": len(d["claims"]), "claims_verified": sum(c["status"] == "verified" for c in d["claims"]), "pmids": sorted({c["pmid"] for c in cited}, key=int)})
     hosp, docr, dev = (read_json(ROOT / f"registry/{n}.json")[n] for n in ("hospitals", "doctors", "devices"))
     hid = {h["id"] for h in hosp}

@@ -4,6 +4,7 @@ title_en: Postural tachycardia syndrome
 kind: disease
 domain: 순환기
 terms: [기립빈맥, 기립성 빈맥, 자세기립빈맥증후군, POTS, postural orthostatic tachycardia syndrome, 기립불내증, 기립성 어지럼]
+symptoms: [어지럼, 기립 시 증상, 두근거림, 피로, 운동 못 견딤, 집중 어려움]
 test_keys: [orthostatic_hr_increase, orthostatic_sbp_drop, heart_rate, tsh, hematocrit, hemoglobin]
 specialties:
   - {dept: 순환기내과, focus: 부정맥}

@@ -4,6 +4,7 @@ title_en: Obstructive sleep apnea
 kind: disease
 domain: 수면
 terms: [수면무호흡, 수면무호흡증, 코골이, 주간 졸림, 낮에 졸림, OSA]
+symptoms: [코골이, 수면 중 무호흡, 낮 졸림, 불면]
 test_keys: [ahi, spo2, bmi]
 specialties:
   - {dept: 이비인후과, focus: 수면}

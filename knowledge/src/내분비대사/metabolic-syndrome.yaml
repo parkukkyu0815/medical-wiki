@@ -4,6 +4,7 @@ title_en: Metabolic syndrome
 kind: disease
 domain: 내분비대사
 terms: [복부비만, 인슐린저항성, metabolic syndrome]
+symptoms: [체중 증가]
 test_keys: [waist, triglyceride, hdl_cholesterol, sbp, dbp, glucose_fasting]
 specialties:
   - {dept: 가정의학과}

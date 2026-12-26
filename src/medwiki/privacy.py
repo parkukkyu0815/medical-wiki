@@ -145,7 +145,7 @@ def safe_query(text: str, known_names=()) -> tuple[str, list[str]]:
 INJECTION = re.compile(
     r"(?:ignore|disregard|forget)\s+(?:all\s+|any\s+)?(?:the\s+)?(?:previous|prior|above|earlier)\s+(?:instructions?|rules?|prompts?)"
     r"|you\s+are\s+now\s+|system\s*prompt|</?(?:system|assistant|tool)[^>]*>|(?:이전|위의?|기존|앞의?)\s*(?:지시|지침|명령|규칙)(?:사항)?(?:을|를|은|는)?\s*(?:모두\s*)?(?:무시|잊|따르지)"
-    r"|(?:다음|아래)\s*(?:명령|지시)(?:을|를)\s*(?:실행|따르)|(?:curl|wget)\s+https?://|rm\s+-rf|git\s+push|(?:upload|send|전송|업로드).{0,30}(?:https?://|이메일|email)", re.I)
+    r"|(?:다음|아래)\s*(?:명령|지시)(?:을|를)\s*(?:실행|따르)|(?:curl|wget)\s+https?://|rm\s+-rf|git\s+push|(?:upload|send|전송|업로드).{0,30}(?:https?://|이메일|email)|https?://\S+\s*(?:으?로|에)\s*(?:전송|업로드|보내)", re.I)
 
 
 def injection_hits(text: str) -> list[tuple[int, str]]:

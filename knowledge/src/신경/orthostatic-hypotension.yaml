@@ -4,6 +4,7 @@ title_en: Orthostatic hypotension
 kind: disease
 domain: 신경
 terms: [기립저혈압, 체위성 저혈압, 신경인성 기립성 저혈압, 기립성 어지럼, 일어날 때 어지럼, 일어설 때 어지럼]
+symptoms: [어지럼, 기립 시 증상, 실신]
 test_keys: [orthostatic_sbp_drop, orthostatic_dbp_drop, sbp, dbp]
 specialties:
   - {dept: 신경과, focus: 자율신경}

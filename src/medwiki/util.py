@@ -90,7 +90,7 @@ def write_json(path, obj) -> Path:
     return write_text(path, json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
 
 
-_DATE = re.compile(r"^(\d{4})(?:-(\d{2})(?:-(\d{2})(?:T(\d{2}):(\d{2})(?::(\d{2}))?(Z|[+-]\d{2}:\d{2})?)?)?)?$")
+_DATE = re.compile(r"^(\d{4})(?:-(\d{2})(?:-(\d{2})(?:T(\d{2}):(\d{2})(?::(\d{2}))?(Z|[+-]\d{2}:\d{2})?)?)?)?$", re.ASCII)
 
 
 def parse_partial(value: str):
