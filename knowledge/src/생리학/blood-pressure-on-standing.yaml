@@ -1,0 +1,26 @@
+id: blood-pressure-on-standing
+title: 일어설 때 혈압이 유지되는 원리
+title_en: Blood pressure regulation on standing
+kind: basic
+domain: 생리학
+terms: [압력반사, 기립 생리, 혈압 조절, baroreflex]
+specialties:
+  - {dept: 신경과, focus: 자율신경}
+  - {dept: 순환기내과}
+version: 1
+last_checked: 2026-12-26
+related: [orthostatic-hypotension, postural-tachycardia-syndrome, tilt-and-standing-test]
+sections:
+  일어나는 일:
+    - "일어서면 피가 다리와 배 쪽으로 쏠려 심장으로 돌아오는 양이 줄고, 몸은 심박수를 올리고 혈관을 조여 혈압을 지킨다."
+  무엇에 달려 있나:
+    - t: "압력반사, 정상 혈액량, 정맥에 피가 지나치게 고이지 않게 하는 장치에 달려 있다."
+      p: "26174784"
+      q: "Such regulation depends on the baroreflexes, normal blood volume, and defenses against excessive venous pooling"
+      l: review
+    - t: "노화에 당뇨병이나 파킨슨병이 겹치면 노인의 10~30%에서 기립성 저혈압이 나타난다."
+      p: "26174784"
+      q: "Aging coupled with diseases such as diabetes and Parkinson's disease results in a prevalence of 10-30% in the elderly"
+      l: review
+  어긋나면:
+    - "혈압이 떨어지는데 심박수가 거의 오르지 않으면 신경 쪽 문제를, 혈압은 유지되는데 심박수만 크게 오르면 체위기립빈맥증후군이나 탈수를 생각한다. 둘 다 확진은 진찰이 필요하다."

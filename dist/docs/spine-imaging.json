@@ -1,0 +1,169 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "AJNR Am J Neuroradiol",
+    "title": "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations.",
+    "year": "2015"
+   },
+   "id": "c1",
+   "level": "systematic_review",
+   "pmid": "25430861",
+   "quote": "The prevalence of disk degeneration in asymptomatic individuals increased from 37% of 20-year-old individuals to 96% of 80-year-old individuals",
+   "section": "증상이 없어도 흔한 소견",
+   "status": "verified",
+   "text": "증상이 없는 사람의 디스크 퇴행은 20세 37%에서 80세 96%로 늘었다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "AJNR Am J Neuroradiol",
+    "title": "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations.",
+    "year": "2015"
+   },
+   "id": "c2",
+   "level": "systematic_review",
+   "pmid": "25430861",
+   "quote": "Disk bulge prevalence increased from 30% of those 20 years of age to 84% of those 80 years of age",
+   "section": "증상이 없어도 흔한 소견",
+   "status": "verified",
+   "text": "디스크 팽윤은 20세 30%에서 80세 84%였다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Pol J Radiol",
+    "title": "Imaging features of the aging spine.",
+    "year": "2021"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "34322188",
+   "quote": "It is essential to differentiate likely natural and age-related findings from pathological abnormalities to make an accurate diagnosis",
+   "section": "증상이 없어도 흔한 소견",
+   "status": "verified",
+   "text": "자연스러운 나이 변화와 병적 변화를 구별해야 정확히 진단할 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "해석할 때",
+   "status": "unverified",
+   "text": "영상에서 보이는 위치와 실제 저림·근력 저하의 위치가 맞는지가 중요하다. 판독문의 '돌출·탈출·팽윤'은 병원과 판독자에 따라 다르게 쓰일 수 있다."
+  },
+  {
+   "id": "c5",
+   "section": "비교할 때",
+   "status": "unverified",
+   "text": "같은 부위, 같은 방식(MRI·CT, 조영 여부)인지 확인하고 새 병원에는 판독지와 영상 CD를 함께 가져간다."
+  },
+  {
+   "id": "c6",
+   "section": "언제 급한가",
+   "status": "unverified",
+   "text": "대소변 장애, 안장 부위 감각 저하, 빠르게 진행하는 근력 저하가 있으면 영상 예약을 기다리지 말고 응급실로 간다."
+  }
+ ],
+ "criteria": [],
+ "domain": "영상",
+ "hpo": [],
+ "id": "spine-imaging",
+ "kind": "test",
+ "links": [],
+ "related": [
+  "low-back-pain",
+  "cervical-radiculopathy",
+  "cauda-equina-syndrome"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "비교할 때": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "같은 부위, 같은 방식(MRI·CT, 조영 여부)인지 확인하고 새 병원에는 판독지와 영상 CD를 함께 가져간다."
+   }
+  ],
+  "언제 급한가": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "대소변 장애, 안장 부위 감각 저하, 빠르게 진행하는 근력 저하가 있으면 영상 예약을 기다리지 말고 응급실로 간다."
+   }
+  ],
+  "증상이 없어도 흔한 소견": [
+   {
+    "id": "c1",
+    "level": "systematic_review",
+    "pmid": "25430861",
+    "status": "verified",
+    "text": "증상이 없는 사람의 디스크 퇴행은 20세 37%에서 80세 96%로 늘었다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "systematic_review",
+    "pmid": "25430861",
+    "status": "verified",
+    "text": "디스크 팽윤은 20세 30%에서 80세 84%였다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "34322188",
+    "status": "verified",
+    "text": "자연스러운 나이 변화와 병적 변화를 구별해야 정확히 진단할 수 있다.",
+    "where": "abstract"
+   }
+  ],
+  "해석할 때": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "영상에서 보이는 위치와 실제 저림·근력 저하의 위치가 맞는지가 중요하다. 판독문의 '돌출·탈출·팽윤'은 병원과 판독자에 따라 다르게 쓰일 수 있다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "영상의학과",
+   "focus": "척추"
+  },
+  {
+   "dept": "재활의학과",
+   "focus": "척추"
+  },
+  {
+   "dept": "신경외과",
+   "focus": "척추"
+  }
+ ],
+ "symptoms": [
+  "허리 통증",
+  "목 통증"
+ ],
+ "terms": [
+  "척추 MRI",
+  "허리 MRI",
+  "요추 MRI",
+  "목 MRI",
+  "추간판 팽윤",
+  "디스크 돌출",
+  "disc bulge"
+ ],
+ "test_keys": [],
+ "title": "척추 영상검사를 읽을 때",
+ "title_en": "Reading spine imaging",
+ "version": "1"
+}

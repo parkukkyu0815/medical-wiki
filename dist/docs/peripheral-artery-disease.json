@@ -1,0 +1,165 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Lower Extremity Peripheral Artery Disease Without Chronic Limb-Threatening Ischemia: A Review.",
+    "year": "2021"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "34061140",
+   "quote": "Intermittent claudication, consisting of exertional calf pain that does not begin at rest and that resolves within 10 minutes of rest",
+   "section": "주요 증상",
+   "status": "verified",
+   "text": "걸으면 종아리가 아프고 10분 안에 쉬면 풀리는 간헐적 파행이 전형적이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Lower Extremity Peripheral Artery Disease Without Chronic Limb-Threatening Ischemia: A Review.",
+    "year": "2021"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "34061140",
+   "quote": "70% to 90% of people with an ABI value less than 0.90 either report no exertional leg symptoms (ie, asymptomatic) or report leg symptoms with walking that are not consistent with classic claudication",
+   "section": "주요 증상",
+   "status": "verified",
+   "text": "그러나 발목상완지수가 낮은 사람의 70~90%는 증상이 없거나 전형적이지 않다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Lower Extremity Peripheral Artery Disease Without Chronic Limb-Threatening Ischemia: A Review.",
+    "year": "2021"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "34061140",
+   "quote": "An ABI value less than 0.90 is 57% to 79% sensitive and 83% to 99% specific for arterial stenosis of at least 50%",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "발목상완지수 0.90 미만은 50% 이상 협착에 대해 특이도 83~99%, 민감도 57~79%다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "당뇨병이나 신장질환에서 혈관이 딱딱하면 지수가 실제보다 높게 나올 수 있다."
+  },
+  {
+   "id": "c5",
+   "section": "정맥질환과의 차이",
+   "status": "unverified",
+   "text": "동맥은 걸을 때 아프고 쉬면 낫는 편, 정맥은 오래 서 있을 때 무겁고 다리를 올리면 나은 편이다. 겹칠 수 있다."
+  },
+  {
+   "id": "c6",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "한쪽 다리가 갑자기 차갑고 창백하며 심하게 아프거나 감각이 없으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "혈관",
+ "hpo": [],
+ "id": "peripheral-artery-disease",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "chronic-venous-disease",
+  "dyslipidemia"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "34061140",
+    "status": "verified",
+    "text": "발목상완지수 0.90 미만은 50% 이상 협착에 대해 특이도 83~99%, 민감도 57~79%다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "당뇨병이나 신장질환에서 혈관이 딱딱하면 지수가 실제보다 높게 나올 수 있다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "한쪽 다리가 갑자기 차갑고 창백하며 심하게 아프거나 감각이 없으면 119에 연락한다."
+   }
+  ],
+  "정맥질환과의 차이": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "동맥은 걸을 때 아프고 쉬면 낫는 편, 정맥은 오래 서 있을 때 무겁고 다리를 올리면 나은 편이다. 겹칠 수 있다."
+   }
+  ],
+  "주요 증상": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "34061140",
+    "status": "verified",
+    "text": "걸으면 종아리가 아프고 10분 안에 쉬면 풀리는 간헐적 파행이 전형적이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "34061140",
+    "status": "verified",
+    "text": "그러나 발목상완지수가 낮은 사람의 70~90%는 증상이 없거나 전형적이지 않다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "혈관외과",
+   "focus": "말초동맥"
+  },
+  {
+   "dept": "순환기내과",
+   "focus": "말초혈관"
+  }
+ ],
+ "symptoms": [
+  "걸을 때 다리 통증",
+  "다리 통증"
+ ],
+ "terms": [
+  "하지동맥폐색",
+  "하지동맥경화",
+  "간헐적 파행",
+  "발목상완지수",
+  "ABI",
+  "peripheral artery disease"
+ ],
+ "test_keys": [
+  "abi"
+ ],
+ "title": "말초동맥질환",
+ "title_en": "Peripheral artery disease",
+ "version": "1"
+}

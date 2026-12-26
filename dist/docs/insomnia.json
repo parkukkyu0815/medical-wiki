@@ -1,0 +1,217 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Sleep Res",
+    "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+    "year": "2023"
+   },
+   "id": "c1",
+   "level": "guideline",
+   "pmid": "38016484",
+   "quote": "clinical interview (encompassing sleep and medical history); the use of sleep questionnaires and diaries",
+   "section": "평가",
+   "status": "verified",
+   "text": "수면과 병력을 자세히 묻고 설문과 수면 일기를 쓰는 것이 기본이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Sleep Res",
+    "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+    "year": "2023"
+   },
+   "id": "c2",
+   "level": "guideline",
+   "pmid": "38016484",
+   "quote": "Polysomnography should be used to evaluate other sleep disorders if suspected",
+   "section": "평가",
+   "status": "verified",
+   "text": "수면다원검사는 다른 수면 질환이 의심되거나 치료에 반응하지 않을 때 쓴다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Sleep Res",
+    "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+    "year": "2023"
+   },
+   "id": "c3",
+   "level": "guideline",
+   "pmid": "38016484",
+   "quote": "Cognitive-behavioural therapy for insomnia is recommended as the first-line treatment for chronic insomnia in adults of any age",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "만성 불면의 첫 치료로 불면 인지행동치료를 권한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Sleep Res",
+    "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+    "year": "2023"
+   },
+   "id": "c4",
+   "level": "guideline",
+   "pmid": "38016484",
+   "quote": "can be used for the short-term treatment of insomnia (≤ 4 weeks)",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "벤조디아제핀계 등은 4주 이내의 단기 치료에 쓸 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Sleep Med",
+    "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline.",
+    "year": "2026"
+   },
+   "id": "c5",
+   "level": "guideline",
+   "pmid": "41975142",
+   "quote": "the AASM suggests against the use of combination treatment of CBT-I plus insomnia medication over CBT-I alone",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "2026년 미국 지침은 약을 함께 시작하는 것보다 인지행동치료 단독을 조건부로 권한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "오래 먹던 수면제를 갑자기 끊지 않는다."
+  },
+  {
+   "id": "c7",
+   "section": "함께 확인할 것",
+   "status": "unverified",
+   "text": "코골이·무호흡, 다리 불편감, 통증, 우울·불안, 카페인, 갑상선 기능을 살핀다."
+  },
+  {
+   "id": "c8",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "자해나 죽고 싶은 생각이 있으면 자살예방상담전화 109 또는 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "수면",
+ "hpo": [],
+ "id": "insomnia",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "obstructive-sleep-apnea",
+  "restless-legs-syndrome",
+  "hyperthyroidism",
+  "polysomnography"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "응급 위험 신호": [
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "자해나 죽고 싶은 생각이 있으면 자살예방상담전화 109 또는 119에 연락한다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c3",
+    "level": "guideline",
+    "pmid": "38016484",
+    "status": "verified",
+    "text": "만성 불면의 첫 치료로 불면 인지행동치료를 권한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "guideline",
+    "pmid": "38016484",
+    "status": "verified",
+    "text": "벤조디아제핀계 등은 4주 이내의 단기 치료에 쓸 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "guideline",
+    "pmid": "41975142",
+    "status": "verified",
+    "text": "2026년 미국 지침은 약을 함께 시작하는 것보다 인지행동치료 단독을 조건부로 권한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "오래 먹던 수면제를 갑자기 끊지 않는다."
+   }
+  ],
+  "평가": [
+   {
+    "id": "c1",
+    "level": "guideline",
+    "pmid": "38016484",
+    "status": "verified",
+    "text": "수면과 병력을 자세히 묻고 설문과 수면 일기를 쓰는 것이 기본이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "guideline",
+    "pmid": "38016484",
+    "status": "verified",
+    "text": "수면다원검사는 다른 수면 질환이 의심되거나 치료에 반응하지 않을 때 쓴다.",
+    "where": "abstract"
+   }
+  ],
+  "함께 확인할 것": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "코골이·무호흡, 다리 불편감, 통증, 우울·불안, 카페인, 갑상선 기능을 살핀다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "정신건강의학과",
+   "focus": "수면"
+  },
+  {
+   "dept": "신경과",
+   "focus": "수면"
+  }
+ ],
+ "symptoms": [
+  "불면",
+  "낮 졸림",
+  "피로",
+  "불안"
+ ],
+ "terms": [
+  "불면증",
+  "만성 불면",
+  "수면제",
+  "인지행동치료",
+  "CBT-I",
+  "insomnia"
+ ],
+ "test_keys": [],
+ "title": "불면장애",
+ "title_en": "Insomnia disorder",
+ "version": "1"
+}

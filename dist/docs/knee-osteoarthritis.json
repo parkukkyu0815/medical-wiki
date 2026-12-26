@@ -1,0 +1,175 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Treatment of Hip and Knee Osteoarthritis: A Review.",
+    "year": "2021"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "33560326",
+   "quote": "Osteoarthritis (OA) is the most common joint disease",
+   "section": "개요",
+   "status": "verified",
+   "text": "가장 흔한 관절 질환이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Treatment of Hip and Knee Osteoarthritis: A Review.",
+    "year": "2021"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "33560326",
+   "quote": "female sex, obesity, genetics, and major joint injury",
+   "section": "개요",
+   "status": "verified",
+   "text": "나이, 여성, 비만, 유전, 큰 관절 손상이 위험 요인이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "엑스레이의 관절 간격과 통증 정도는 꼭 비례하지 않는다. 선 자세와 누운 자세 촬영은 간격이 다르게 보일 수 있다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Diagnosis and Treatment of Hip and Knee Osteoarthritis: A Review.",
+    "year": "2021"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "33560326",
+   "quote": "Education, exercise and weight loss are cornerstones of management",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "교육, 운동, 체중 감량이 치료의 중심이고 약과 주사는 보조다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Ann Rheum Dis",
+    "title": "EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis: 2023 update.",
+    "year": "2024"
+   },
+   "id": "c5",
+   "level": "guideline",
+   "pmid": "38212040",
+   "quote": "exercise with adequate tailoring of dosage and progression",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "유럽 권고도 개인에 맞춘 운동과 용량 조절, 건강 체중 유지를 핵심으로 든다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "진료가 필요한 신호",
+   "status": "unverified",
+   "text": "무릎이 붉고 뜨거우며 열이 나거나, 갑자기 딛지 못하면 감염이나 골절을 먼저 확인한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "근골격",
+ "hpo": [],
+ "id": "knee-osteoarthritis",
+ "kind": "disease",
+ "links": [],
+ "related": [],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "개요": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "33560326",
+    "status": "verified",
+    "text": "가장 흔한 관절 질환이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "33560326",
+    "status": "verified",
+    "text": "나이, 여성, 비만, 유전, 큰 관절 손상이 위험 요인이다.",
+    "where": "abstract"
+   }
+  ],
+  "검사와 한계": [
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "엑스레이의 관절 간격과 통증 정도는 꼭 비례하지 않는다. 선 자세와 누운 자세 촬영은 간격이 다르게 보일 수 있다."
+   }
+  ],
+  "진료가 필요한 신호": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "무릎이 붉고 뜨거우며 열이 나거나, 갑자기 딛지 못하면 감염이나 골절을 먼저 확인한다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "33560326",
+    "status": "verified",
+    "text": "교육, 운동, 체중 감량이 치료의 중심이고 약과 주사는 보조다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "guideline",
+    "pmid": "38212040",
+    "status": "verified",
+    "text": "유럽 권고도 개인에 맞춘 운동과 용량 조절, 건강 체중 유지를 핵심으로 든다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "정형외과",
+   "focus": "무릎"
+  },
+  {
+   "dept": "재활의학과",
+   "focus": "근골격"
+  }
+ ],
+ "symptoms": [
+  "무릎 통증",
+  "관절 통증"
+ ],
+ "terms": [
+  "퇴행성 관절염",
+  "무릎 관절염",
+  "골관절염",
+  "knee osteoarthritis"
+ ],
+ "test_keys": [
+  "bmi",
+  "body_weight"
+ ],
+ "title": "무릎 골관절염",
+ "title_en": "Knee osteoarthritis",
+ "version": "1"
+}

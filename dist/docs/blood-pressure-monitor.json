@@ -1,0 +1,172 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "원리",
+   "status": "unverified",
+   "text": "자동혈압계는 커프 압력이 빠질 때 생기는 진동으로 평균 혈압을 구하고 수축기·이완기는 회사마다 다른 계산식으로 추정한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Hypertens",
+    "title": "A universal standard for the validation of blood pressure measuring devices: Association for the Advancement of Medical Instrumentation/European Society of Hypertension/International Organization for Standardization (AAMI/ESH/ISO) Collaboration Statement.",
+    "year": "2018"
+   },
+   "id": "c2",
+   "level": "guideline",
+   "pmid": "29384983",
+   "quote": "were agreed by the AAMI, ESH and ISO representatives as the basis for a single universal validation protocol",
+   "section": "검증 기준",
+   "status": "verified",
+   "text": "AAMI·ESH·ISO가 하나의 공통 검증 절차에 합의했다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "검증 기준",
+   "status": "unverified",
+   "text": "살 때는 위팔형이고 임상 검증을 통과한 모델인지 확인한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Hypertension",
+    "title": "Cuffless Devices for the Measurement of Blood Pressure: A Scientific Statement From the American Heart Association.",
+    "year": "2026"
+   },
+   "id": "c4",
+   "level": "consensus",
+   "pmid": "41376592",
+   "quote": "the devices on the market have not yet been adequately vetted for accuracy and efficacy",
+   "section": "커프 없는 기기",
+   "status": "verified",
+   "text": "시판 중인 커프 없는 기기는 정확도와 효과가 아직 충분히 검증되지 않았다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Hypertension",
+    "title": "Cuffless Devices for the Measurement of Blood Pressure: A Scientific Statement From the American Heart Association.",
+    "year": "2026"
+   },
+   "id": "c5",
+   "level": "consensus",
+   "pmid": "41376592",
+   "quote": "currently available devices may be inappropriate for clinical use",
+   "section": "커프 없는 기기",
+   "status": "verified",
+   "text": "현재 나온 기기는 진료에 쓰기에 알맞지 않을 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "오류 요인",
+   "status": "unverified",
+   "text": "맞지 않는 커프 크기, 심장보다 낮은 팔, 옷 위 측정, 말하기, 꼰 다리, 불규칙한 맥박이 값을 바꾼다. 심방세동에서는 여러 번 재서 평균을 본다."
+  },
+  {
+   "id": "c7",
+   "section": "비교할 때",
+   "status": "unverified",
+   "text": "병원 기기와 집 기기는 같은 날 번갈아 재서 차이를 확인한다. 기기 이름과 재던 팔을 기록에 남긴다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [],
+ "id": "blood-pressure-monitor",
+ "kind": "device",
+ "links": [],
+ "related": [
+  "hypertension",
+  "home-and-ambulatory-bp"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검증 기준": [
+   {
+    "id": "c2",
+    "level": "guideline",
+    "pmid": "29384983",
+    "status": "verified",
+    "text": "AAMI·ESH·ISO가 하나의 공통 검증 절차에 합의했다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "살 때는 위팔형이고 임상 검증을 통과한 모델인지 확인한다."
+   }
+  ],
+  "비교할 때": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "병원 기기와 집 기기는 같은 날 번갈아 재서 차이를 확인한다. 기기 이름과 재던 팔을 기록에 남긴다."
+   }
+  ],
+  "오류 요인": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "맞지 않는 커프 크기, 심장보다 낮은 팔, 옷 위 측정, 말하기, 꼰 다리, 불규칙한 맥박이 값을 바꾼다. 심방세동에서는 여러 번 재서 평균을 본다."
+   }
+  ],
+  "원리": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "자동혈압계는 커프 압력이 빠질 때 생기는 진동으로 평균 혈압을 구하고 수축기·이완기는 회사마다 다른 계산식으로 추정한다."
+   }
+  ],
+  "커프 없는 기기": [
+   {
+    "id": "c4",
+    "level": "consensus",
+    "pmid": "41376592",
+    "status": "verified",
+    "text": "시판 중인 커프 없는 기기는 정확도와 효과가 아직 충분히 검증되지 않았다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "consensus",
+    "pmid": "41376592",
+    "status": "verified",
+    "text": "현재 나온 기기는 진료에 쓰기에 알맞지 않을 수 있다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "고혈압"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "혈압계",
+  "자동혈압계",
+  "커프리스 혈압",
+  "시계 혈압",
+  "오실로메트릭",
+  "cuffless blood pressure"
+ ],
+ "test_keys": [
+  "sbp",
+  "dbp"
+ ],
+ "title": "자동혈압계와 커프 없는 혈압계",
+ "title_en": "Automated and cuffless blood pressure devices",
+ "version": "1"
+}

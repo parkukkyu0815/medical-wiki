@@ -1,0 +1,199 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Med Clin North Am",
+    "title": "Supraventricular Tachycardia.",
+    "year": "2019"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "31378331",
+   "quote": "Paroxysmal supraventricular tachycardias have an abrupt onset and offset, typically initiating and terminating with premature atrial ectopic beats",
+   "section": "개요",
+   "status": "verified",
+   "text": "갑자기 시작하고 갑자기 멈추는 것이 특징이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Am Fam Physician",
+    "title": "Common types of supraventricular tachycardia: diagnosis and management.",
+    "year": "2010"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "20949888",
+   "quote": "Symptoms may include palpitations (pulsation in the neck), chest pain, lightheadedness or dizziness, and dyspnea",
+   "section": "개요",
+   "status": "verified",
+   "text": "두근거림(목의 맥박), 가슴 통증, 어지럼, 숨참이 나타날 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "증상이 없을 때 심전도는 정상일 수 있다. 증상이 있는 동안의 심전도가 가장 중요하므로 시작·끝 시각과 그때의 심박수를 기록한다."
+  },
+  {
+   "id": "c4",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "천천히 빨라졌다 천천히 느려지면 동성빈맥일 가능성을 먼저 살핀다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Med Clin North Am",
+    "title": "Supraventricular Tachycardia.",
+    "year": "2019"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "31378331",
+   "quote": "In the acute setting, both vagal maneuvers and pharmacologic therapy can be effective in arrhythmia termination",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "급성기에는 미주신경 자극법과 약이 효과적일 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Am Fam Physician",
+    "title": "Common types of supraventricular tachycardia: diagnosis and management.",
+    "year": "2010"
+   },
+   "id": "c6",
+   "level": "review",
+   "pmid": "20949888",
+   "quote": "Catheter ablation is an option in patients with persistent or recurrent supraventricular tachycardia who are unable to tolerate long-term pharmacologic management",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "반복되면 전극도자절제술이 선택지가 된다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c7",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "미주신경 자극법은 의료진에게 배운 방법만 쓴다. 목을 스스로 누르지 않는다."
+  },
+  {
+   "id": "c8",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "가슴 통증, 실신, 심한 숨참이 함께 있거나 멈추지 않으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [],
+ "id": "supraventricular-tachycardia",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "palpitations",
+  "ambulatory-ecg",
+  "inappropriate-sinus-tachycardia"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "개요": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "31378331",
+    "status": "verified",
+    "text": "갑자기 시작하고 갑자기 멈추는 것이 특징이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "20949888",
+    "status": "verified",
+    "text": "두근거림(목의 맥박), 가슴 통증, 어지럼, 숨참이 나타날 수 있다.",
+    "where": "abstract"
+   }
+  ],
+  "검사와 한계": [
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "증상이 없을 때 심전도는 정상일 수 있다. 증상이 있는 동안의 심전도가 가장 중요하므로 시작·끝 시각과 그때의 심박수를 기록한다."
+   },
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "천천히 빨라졌다 천천히 느려지면 동성빈맥일 가능성을 먼저 살핀다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "가슴 통증, 실신, 심한 숨참이 함께 있거나 멈추지 않으면 119에 연락한다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "31378331",
+    "status": "verified",
+    "text": "급성기에는 미주신경 자극법과 약이 효과적일 수 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c6",
+    "level": "review",
+    "pmid": "20949888",
+    "status": "verified",
+    "text": "반복되면 전극도자절제술이 선택지가 된다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "미주신경 자극법은 의료진에게 배운 방법만 쓴다. 목을 스스로 누르지 않는다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "부정맥"
+  }
+ ],
+ "symptoms": [
+  "두근거림",
+  "어지럼",
+  "가슴 통증"
+ ],
+ "terms": [
+  "상심실성 빈맥",
+  "상심실빈맥",
+  "발작성 빈맥",
+  "WPW증후군",
+  "PSVT",
+  "SVT"
+ ],
+ "test_keys": [
+  "heart_rate"
+ ],
+ "title": "발작성 상심실성 빈맥",
+ "title_en": "Paroxysmal supraventricular tachycardia",
+ "version": "1"
+}

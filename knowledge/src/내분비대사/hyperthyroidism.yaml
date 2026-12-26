@@ -1,0 +1,42 @@
+id: hyperthyroidism
+title: 갑상선기능항진증
+title_en: Hyperthyroidism
+kind: disease
+domain: 내분비대사
+terms: [갑상선 기능 항진, 갑상선항진증, 그레이브스병, 갑상선중독증, TSH 억제, hyperthyroidism]
+symptoms: [두근거림, 체중 감소, 더위를 탐, 손 떨림, 불안, 불면]
+test_keys: [tsh, free_t4, heart_rate]
+specialties:
+  - {dept: 내분비내과, focus: 갑상선}
+version: 1
+last_checked: 2026-12-26
+related: [hypothyroidism, atrial-fibrillation, osteoporosis]
+sections:
+  정의와 진단:
+    - t: "TSH가 억제되고 T3나 유리 T4가 높으면 현성, TSH만 낮고 T3·유리 T4가 정상이면 무증상 항진증이라고 한다."
+      p: "37847271"
+      q: "Subclinical hyperthyroidism, defined as low concentrations of thyrotropin and normal concentrations of T3 and FT4"
+      l: review
+    - t: "가장 흔한 원인은 그레이브스병이다."
+      p: "37847271"
+      q: "The most common cause of hyperthyroidism is Graves disease"
+      l: review
+  주요 증상:
+    - t: "불안, 불면, 두근거림, 의도하지 않은 체중 감소, 설사, 더위를 못 견딤이 흔하다."
+      p: "37847271"
+      q: "Common symptoms of thyrotoxicosis include anxiety, insomnia, palpitations, unintentional weight loss, diarrhea, and heat intolerance"
+      l: review
+  다른 병과의 관계:
+    - t: "치료하지 않으면 부정맥, 심부전, 골다공증이 생길 수 있어 두근거림의 원인을 찾을 때 확인한다."
+      p: "37847271"
+      q: "Untreated hyperthyroidism can cause cardiac arrhythmias, heart failure, osteoporosis, and adverse pregnancy outcomes"
+      l: review
+  검사와 한계:
+    - "고용량 비오틴은 갑상선 검사값을 항진증처럼 보이게 만들 수 있으므로 검사 전 복용 여부를 알린다."
+  치료 원칙:
+    - t: "항갑상선제, 방사성 요오드, 수술 가운데 환자 상황에 맞춰 고른다."
+      p: "37847271"
+      q: "First-line treatments are antithyroid drugs, thyroid surgery, and radioactive iodine treatment"
+      l: review
+  응급 위험 신호:
+    - "높은 열, 매우 빠른 맥박, 의식 변화가 함께 있으면 119에 연락한다. 항갑상선제를 먹는 중 고열이나 심한 목 통증이 생기면 바로 진료받는다."

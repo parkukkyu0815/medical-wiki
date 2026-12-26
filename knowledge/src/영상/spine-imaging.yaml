@@ -1,0 +1,34 @@
+id: spine-imaging
+title: 척추 영상검사를 읽을 때
+title_en: Reading spine imaging
+kind: test
+domain: 영상
+terms: [척추 MRI, 허리 MRI, 요추 MRI, 목 MRI, 추간판 팽윤, 디스크 돌출, disc bulge]
+symptoms: [허리 통증, 목 통증]
+specialties:
+  - {dept: 영상의학과, focus: 척추}
+  - {dept: 재활의학과, focus: 척추}
+  - {dept: 신경외과, focus: 척추}
+version: 1
+last_checked: 2026-12-26
+related: [low-back-pain, cervical-radiculopathy, cauda-equina-syndrome]
+sections:
+  증상이 없어도 흔한 소견:
+    - t: "증상이 없는 사람의 디스크 퇴행은 20세 37%에서 80세 96%로 늘었다."
+      p: "25430861"
+      q: "The prevalence of disk degeneration in asymptomatic individuals increased from 37% of 20-year-old individuals to 96% of 80-year-old individuals"
+      l: systematic_review
+    - t: "디스크 팽윤은 20세 30%에서 80세 84%였다."
+      p: "25430861"
+      q: "Disk bulge prevalence increased from 30% of those 20 years of age to 84% of those 80 years of age"
+      l: systematic_review
+    - t: "자연스러운 나이 변화와 병적 변화를 구별해야 정확히 진단할 수 있다."
+      p: "34322188"
+      q: "It is essential to differentiate likely natural and age-related findings from pathological abnormalities to make an accurate diagnosis"
+      l: review
+  해석할 때:
+    - "영상에서 보이는 위치와 실제 저림·근력 저하의 위치가 맞는지가 중요하다. 판독문의 '돌출·탈출·팽윤'은 병원과 판독자에 따라 다르게 쓰일 수 있다."
+  비교할 때:
+    - "같은 부위, 같은 방식(MRI·CT, 조영 여부)인지 확인하고 새 병원에는 판독지와 영상 CD를 함께 가져간다."
+  언제 급한가:
+    - "대소변 장애, 안장 부위 감각 저하, 빠르게 진행하는 근력 저하가 있으면 영상 예약을 기다리지 말고 응급실로 간다."

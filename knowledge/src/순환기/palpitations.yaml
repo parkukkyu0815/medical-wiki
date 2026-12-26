@@ -1,0 +1,35 @@
+id: palpitations
+title: 두근거림
+title_en: Palpitations
+kind: symptom
+domain: 순환기
+terms: [심계항진, 가슴 두근거림, 심장이 빨리 뜀, palpitations]
+symptoms: [두근거림, 불규칙한 맥박]
+test_keys: [heart_rate, tsh, hemoglobin, potassium]
+specialties:
+  - {dept: 순환기내과, focus: 부정맥}
+  - {dept: 가정의학과}
+version: 1
+last_checked: 2026-12-26
+related: [atrial-fibrillation, premature-beats, supraventricular-tachycardia, inappropriate-sinus-tachycardia, ambulatory-ecg, hyperthyroidism]
+sections:
+  어떤 느낌인가:
+    - t: "빨리 뛰거나 펄럭이는 느낌, 쿵쾅거림, 불규칙하거나 건너뛰는 느낌, 목이 뛰는 느낌으로 표현된다."
+      p: "39283849"
+      q: "a feeling of a racing or fluttering heart, a pounding chest, irregular or skipped heartbeats, or a pounding sensation in the neck"
+      l: review
+  흔한 원인:
+    - t: "심장 질환, 내분비·대사 질환, 약물, 심리적 요인이 흔한 계기다."
+      p: "39283849"
+      q: "Common triggers are cardiac disorders, endocrine and metabolic disorders, medication or illicit drug use, or psychosomatic disorders"
+      l: review
+  기본 검사:
+    - t: "자세한 병력, 진찰, 심전도는 모두에게 필요하다."
+      p: "33246525"
+      q: "All patients presenting with a chief complaint of palpitations should undergo a detailed history, physical examination, and electrocardiogram (ECG)"
+      l: review
+    - "증상 빈도에 맞춰 기록 장치를 고른다. 매일이면 24~48시간, 주 1회면 1~2주, 더 드물면 증상 기록기를 상의한다."
+  진료 전에 적어 둘 것:
+    - "시작과 끝이 갑작스러운지, 지속 시간, 그때 심박수, 규칙적인지, 일어설 때나 운동·식사와 관련 있는지, 카페인과 약을 적는다."
+  응급 위험 신호:
+    - "실신, 가슴 통증, 심한 숨참과 함께 오거나 가족 중 젊은 나이의 급사가 있으면 서둘러 진료받는다. 증상이 이어지면 119에 연락한다."

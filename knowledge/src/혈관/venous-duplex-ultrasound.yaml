@@ -1,0 +1,37 @@
+id: venous-duplex-ultrasound
+title: 정맥 역류 초음파
+title_en: Venous duplex ultrasound
+kind: test
+domain: 혈관
+terms: [혈관초음파, 정맥 초음파, 도플러 초음파, 역류 시간, venous duplex]
+symptoms: [다리 무거움, 다리 부기, 다리 통증]
+test_keys: [reflux_time]
+specialties:
+  - {dept: 혈관외과, focus: 정맥질환}
+  - {dept: 영상의학과}
+version: 1
+last_checked: 2026-12-26
+related: [chronic-venous-disease, deep-vein-thrombosis]
+sections:
+  무엇을 보나:
+    - "정맥이 막혔는지, 피가 거꾸로 흐르는 시간이 얼마인지 본다."
+  결과를 바꾸는 조건:
+    - t: "표재정맥의 역류 측정은 아침에 선 자세로 할 때 더 잘 재현되었다."
+      p: "22178437"
+      q: "Reflux measurements in the superficial veins were more repeatable (P < .05) when performed in the morning with the patient standing"
+      l: cohort
+    - t: "보고서에는 검사 시각, 자세, 역류를 일으킨 방법을 적어야 한다."
+      p: "22178437"
+      q: "Reports should include information on the time of the test, the patient's position, and the provoking maneuver used"
+      l: cohort
+    - t: "역류는 선 자세에서 제대로 유발할 때 잘 보인다."
+      p: "28081660"
+      q: "Reflux is easily visualized by duplex ultrasound when properly elicited, in standing position"
+      l: review
+  병원마다 결과가 다를 때:
+    - "먼저 자세(선 자세·누운 자세), 유발 방법(손 압박·자동 커프·발살바), 시각, 정맥 구간, 기준 시간(예: 0.5초)이 같은지 본다. 같지 않으면 나빠졌다거나 좋아졌다고 말할 수 없다."
+  증상과의 관계:
+    - t: "증상과 정맥류의 일치 정도는 임상적으로 쓰기에는 너무 낮았다는 인구 연구가 있다."
+      p: "9933194"
+      q: "the level of agreement between the presence of symptoms and trunk varices was too low to be of clinical value"
+      l: cross_sectional

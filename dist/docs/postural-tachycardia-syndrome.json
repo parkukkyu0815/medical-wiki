@@ -20,11 +20,28 @@
   {
    "checked_on": "2026-12-26",
    "cite": {
+    "journal": "Am J Med",
+    "title": "Postural orthostatic tachycardia syndrome (POTS) and dysautonomia: International multidisciplinary expert consensus.",
+    "year": "2027"
+   },
+   "id": "c2",
+   "level": "consensus",
+   "pmid": "42665152",
+   "quote": "Many patients with orthostatic intolerance experience autonomic dysfunction and functional impairment despite not meeting the required heart rate increase.",
+   "section": "정의와 진단 기준",
+   "status": "verified",
+   "text": "2026년 국제 합의문은 심박수 기준을 채우지 못해도 자율신경 이상과 기능 저하를 겪는 사람이 많아 진단과 치료에서 빠진다고 지적한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
     "journal": "Heart Rhythm",
     "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
     "year": "2015"
    },
-   "id": "c2",
+   "id": "c3",
    "level": "consensus",
    "pmid": "25980576",
    "quote": "The prevalence of POTS is approximately 0.2%, with little variance among 4 published reports.",
@@ -41,7 +58,7 @@
     "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
     "year": "2015"
    },
-   "id": "c3",
+   "id": "c4",
    "level": "consensus",
    "pmid": "25980576",
    "quote": "Most patients present with POTS between the ages of 15 and 25 years, 7 and more than 75% are female.",
@@ -58,7 +75,7 @@
     "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
     "year": "2015"
    },
-   "id": "c4",
+   "id": "c5",
    "level": "consensus",
    "pmid": "25980576",
    "quote": "frequent symptoms that occur with standing such as lightheadedness, palpitations, tremulousness, generalized weakness, blurred vision, exercise intolerance, and fatigue",
@@ -75,7 +92,7 @@
     "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
     "year": "2015"
    },
-   "id": "c5",
+   "id": "c6",
    "level": "consensus",
    "pmid": "25980576",
    "quote": "The evaluation of a patient suspected of having POTS should include a complete history and physical examination, orthostatic vital signs, and a 12-lead electrocardiogram (ECG).",
@@ -92,7 +109,7 @@
     "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
     "year": "2015"
    },
-   "id": "c6",
+   "id": "c7",
    "level": "consensus",
    "pmid": "25980576",
    "quote": "Selected patients might benefit from a thyroid function test and hematocrit, 24-hour Holter, transthoracic echocardiogram, and exercise stress testing.",
@@ -103,7 +120,7 @@
    "where": "full_text"
   },
   {
-   "id": "c7",
+   "id": "c8",
    "section": "검사의 한계",
    "status": "unverified",
    "text": "측정 시각, 수분 섭취, 복용 약, 누워 있던 시간에 따라 심박수 증가 폭이 달라질 수 있어 한 번의 측정으로 단정하기 어렵다."
@@ -115,7 +132,7 @@
     "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
     "year": "2015"
    },
-   "id": "c8",
+   "id": "c9",
    "level": "consensus",
    "pmid": "25980576",
    "quote": "The syndrome of inappropriate sinus tachycardia is defined as a sinus heart rate >100 bpm at rest (with a mean 24-hour heart rate >90 bpm not due to primary causes)",
@@ -126,7 +143,7 @@
    "where": "full_text"
   },
   {
-   "id": "c9",
+   "id": "c10",
    "section": "감별할 것",
    "status": "unverified",
    "text": "탈수, 빈혈, 갑상선기능항진, 약물, 오랜 침상 생활도 비슷한 모습을 만들 수 있다."
@@ -138,7 +155,7 @@
     "title": "2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope.",
     "year": "2015"
    },
-   "id": "c10",
+   "id": "c11",
    "level": "consensus",
    "pmid": "25980576",
    "quote": "Nonpharmacologic treatments should be attempted first with all patients.",
@@ -149,13 +166,13 @@
    "where": "full_text"
   },
   {
-   "id": "c11",
+   "id": "c12",
    "section": "치료 원칙",
    "status": "unverified",
    "text": "염분을 늘리는 것은 고혈압, 신장질환, 심부전이 있으면 해로울 수 있으므로 의료진과 정해야 한다."
   },
   {
-   "id": "c12",
+   "id": "c13",
    "section": "응급 위험 신호",
    "status": "unverified",
    "text": "운동 중 실신, 가슴 통증이나 호흡곤란과 함께 오는 실신은 다른 심장질환을 먼저 확인해야 한다."
@@ -171,7 +188,9 @@
  "links": [],
  "related": [
   "orthostatic-hypotension",
-  "vasovagal-syncope"
+  "vasovagal-syncope",
+  "tilt-and-standing-test",
+  "inappropriate-sinus-tachycardia"
  ],
  "review": {
   "last_checked": "2026-12-26",
@@ -181,7 +200,7 @@
  "sections": {
   "감별할 것": [
    {
-    "id": "c8",
+    "id": "c9",
     "level": "consensus",
     "pmid": "25980576",
     "status": "verified",
@@ -189,14 +208,14 @@
     "where": "full_text"
    },
    {
-    "id": "c9",
+    "id": "c10",
     "status": "unverified",
     "text": "탈수, 빈혈, 갑상선기능항진, 약물, 오랜 침상 생활도 비슷한 모습을 만들 수 있다."
    }
   ],
   "검사와 평가": [
    {
-    "id": "c5",
+    "id": "c6",
     "level": "consensus",
     "pmid": "25980576",
     "status": "verified",
@@ -204,7 +223,7 @@
     "where": "full_text"
    },
    {
-    "id": "c6",
+    "id": "c7",
     "level": "consensus",
     "pmid": "25980576",
     "status": "verified",
@@ -214,14 +233,14 @@
   ],
   "검사의 한계": [
    {
-    "id": "c7",
+    "id": "c8",
     "status": "unverified",
     "text": "측정 시각, 수분 섭취, 복용 약, 누워 있던 시간에 따라 심박수 증가 폭이 달라질 수 있어 한 번의 측정으로 단정하기 어렵다."
    }
   ],
   "역학": [
    {
-    "id": "c2",
+    "id": "c3",
     "level": "consensus",
     "pmid": "25980576",
     "status": "verified",
@@ -229,7 +248,7 @@
     "where": "full_text"
    },
    {
-    "id": "c3",
+    "id": "c4",
     "level": "consensus",
     "pmid": "25980576",
     "status": "verified",
@@ -239,7 +258,7 @@
   ],
   "응급 위험 신호": [
    {
-    "id": "c12",
+    "id": "c13",
     "status": "unverified",
     "text": "운동 중 실신, 가슴 통증이나 호흡곤란과 함께 오는 실신은 다른 심장질환을 먼저 확인해야 한다."
    }
@@ -252,11 +271,19 @@
     "status": "verified",
     "text": "서 있을 때 증상이 자주 생기고, 누웠다가 30초 넘게 선 상태에서 심박수가 30회/분 이상(12~19세는 40회/분 이상) 늘며, 기립성 저혈압이 없는 상태로 설명한다.",
     "where": "full_text"
+   },
+   {
+    "id": "c2",
+    "level": "consensus",
+    "pmid": "42665152",
+    "status": "verified",
+    "text": "2026년 국제 합의문은 심박수 기준을 채우지 못해도 자율신경 이상과 기능 저하를 겪는 사람이 많아 진단과 치료에서 빠진다고 지적한다.",
+    "where": "abstract"
    }
   ],
   "주요 증상": [
    {
-    "id": "c4",
+    "id": "c5",
     "level": "consensus",
     "pmid": "25980576",
     "status": "verified",
@@ -266,7 +293,7 @@
   ],
   "치료 원칙": [
    {
-    "id": "c10",
+    "id": "c11",
     "level": "consensus",
     "pmid": "25980576",
     "status": "verified",
@@ -274,7 +301,7 @@
     "where": "full_text"
    },
    {
-    "id": "c11",
+    "id": "c12",
     "status": "unverified",
     "text": "염분을 늘리는 것은 고혈압, 신장질환, 심부전이 있으면 해로울 수 있으므로 의료진과 정해야 한다."
    }
@@ -317,5 +344,5 @@
  ],
  "title": "체위기립빈맥증후군",
  "title_en": "Postural tachycardia syndrome",
- "version": "1"
+ "version": "2"
 }

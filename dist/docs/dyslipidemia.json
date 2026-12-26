@@ -1,0 +1,229 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Eur Heart J",
+    "title": "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points-a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine.",
+    "year": "2016"
+   },
+   "id": "c1",
+   "level": "consensus",
+   "pmid": "27122601",
+   "quote": "we therefore recommend the routine use of non-fasting lipid profiles, while fasting sampling may be considered when non-fasting triglycerides >5 mmol/L (440 mg/dL)",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "평소 식사 뒤에 잰 지질 수치는 공복과 크게 다르지 않아 공복이 항상 필요한 것은 아니다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Eur Heart J",
+    "title": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement.",
+    "year": "2022"
+   },
+   "id": "c2",
+   "level": "consensus",
+   "pmid": "36036785",
+   "quote": "This panel recommends testing Lp(a) concentration at least once in adults",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "지단백(a)는 성인에서 적어도 한 번 재도록 권하는 합의가 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "LDL 콜레스테롤은 직접 잰 값과 계산한 값이 다를 수 있다. 병원 간 비교에서는 방법과 공복 여부를 확인한다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Korean J Intern Med",
+    "title": "2022 Consensus statement on the management of familial hypercholesterolemia in Korea.",
+    "year": "2022"
+   },
+   "id": "c4",
+   "level": "consensus",
+   "pmid": "35882565",
+   "quote": "Clinical features include severely elevated low-density lipoprotein cholesterol (LDL-C) levels, tendon xanthomas, and premature coronary artery disease",
+   "section": "확인할 원인",
+   "status": "verified",
+   "text": "LDL 콜레스테롤이 매우 높고 힘줄 황색종이나 이른 관상동맥질환이 있으면 가족성 고콜레스테롤혈증을 살핀다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "확인할 원인",
+   "status": "unverified",
+   "text": "갑상선기능저하증, 당뇨병, 신장질환, 일부 약물도 지질 수치를 올릴 수 있다."
+  },
+  {
+   "id": "c6",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "목표 수치는 심혈관질환 병력과 위험도에 따라 다르므로 결과지의 정상 범위만으로 판단하지 않는다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Lancet",
+    "title": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials.",
+    "year": "2022"
+   },
+   "id": "c7",
+   "level": "systematic_review",
+   "pmid": "36049498",
+   "quote": "indicates that only one in 15 ([1·07-1·00]/1·07) of these muscle-related reports by participants allocated to statin therapy were actually due to the statin",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "스타틴을 먹으면서 생긴 근육통 신고 가운데 실제로 약 때문인 것은 적었다는 무작위 시험 통합 분석이 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c8",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "그래도 심한 근육통, 근력 저하, 콜라색 소변이 있으면 임의로 참지 말고 바로 진료받는다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Am Coll Cardiol",
+    "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+    "year": "2026"
+   },
+   "id": "c9",
+   "level": "guideline",
+   "pmid": "41824590",
+   "quote": "retires and replaces the \"2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol.\"",
+   "section": "최신 지침",
+   "status": "verified",
+   "text": "2026년 미국 여러 학회의 이상지질혈증 지침이 2018년 지침을 대체했다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  }
+ ],
+ "criteria": [],
+ "domain": "내분비대사",
+ "hpo": [],
+ "id": "dyslipidemia",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "metabolic-syndrome",
+  "hypothyroidism",
+  "diabetes-mellitus"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c1",
+    "level": "consensus",
+    "pmid": "27122601",
+    "status": "verified",
+    "text": "평소 식사 뒤에 잰 지질 수치는 공복과 크게 다르지 않아 공복이 항상 필요한 것은 아니다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "consensus",
+    "pmid": "36036785",
+    "status": "verified",
+    "text": "지단백(a)는 성인에서 적어도 한 번 재도록 권하는 합의가 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "LDL 콜레스테롤은 직접 잰 값과 계산한 값이 다를 수 있다. 병원 간 비교에서는 방법과 공복 여부를 확인한다."
+   }
+  ],
+  "최신 지침": [
+   {
+    "id": "c9",
+    "level": "guideline",
+    "pmid": "41824590",
+    "status": "verified",
+    "text": "2026년 미국 여러 학회의 이상지질혈증 지침이 2018년 지침을 대체했다.",
+    "where": "abstract"
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "목표 수치는 심혈관질환 병력과 위험도에 따라 다르므로 결과지의 정상 범위만으로 판단하지 않는다."
+   },
+   {
+    "id": "c7",
+    "level": "systematic_review",
+    "pmid": "36049498",
+    "status": "verified",
+    "text": "스타틴을 먹으면서 생긴 근육통 신고 가운데 실제로 약 때문인 것은 적었다는 무작위 시험 통합 분석이 있다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "그래도 심한 근육통, 근력 저하, 콜라색 소변이 있으면 임의로 참지 말고 바로 진료받는다."
+   }
+  ],
+  "확인할 원인": [
+   {
+    "id": "c4",
+    "level": "consensus",
+    "pmid": "35882565",
+    "status": "verified",
+    "text": "LDL 콜레스테롤이 매우 높고 힘줄 황색종이나 이른 관상동맥질환이 있으면 가족성 고콜레스테롤혈증을 살핀다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "갑상선기능저하증, 당뇨병, 신장질환, 일부 약물도 지질 수치를 올릴 수 있다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "고지혈증"
+  },
+  {
+   "dept": "내분비내과",
+   "focus": "이상지질혈증"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "고지혈증",
+  "고콜레스테롤혈증",
+  "LDL 콜레스테롤",
+  "중성지방",
+  "지질검사",
+  "스타틴",
+  "dyslipidemia",
+  "Lp(a)"
+ ],
+ "test_keys": [
+  "total_cholesterol",
+  "ldl_cholesterol",
+  "hdl_cholesterol",
+  "triglyceride"
+ ],
+ "title": "이상지질혈증",
+ "title_en": "Dyslipidemia",
+ "version": "1"
+}

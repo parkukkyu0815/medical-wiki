@@ -1,0 +1,30 @@
+id: cervical-radiculopathy
+title: 목 신경뿌리병증
+title_en: Cervical radiculopathy
+kind: disease
+domain: 근골격
+terms: [목디스크, 경추 추간판탈출증, 경추 신경근병증, 팔 저림, cervical radiculopathy]
+symptoms: [목 통증, 저림·감각 저하, 근력 저하, 어깨 통증]
+specialties:
+  - {dept: 신경외과, focus: 경추}
+  - {dept: 재활의학과, focus: 척추}
+  - {dept: 정형외과, focus: 경추}
+version: 1
+last_checked: 2026-12-26
+related: [nerve-conduction-emg, spine-imaging]
+sections:
+  개요:
+    - "목에서 나온 신경뿌리가 눌리거나 자극되어 목에서 팔로 뻗치는 통증, 저림, 근력 저하가 생기는 상태다."
+  검사와 한계:
+    - t: "스펄링 검사는 특이도(0.92)가 높지만 민감도(0.53)는 낮아, 음성이라고 배제되지는 않는다."
+      p: "39938056"
+      q: "The pooled sensitivity of Spurling's test was 0.53 (95% confidence interval: 0.29-0.78)"
+      l: systematic_review
+    - "MRI에서 보이는 디스크 변화는 증상이 없는 사람에게도 흔하므로 증상과 같은 위치인지 확인한다."
+  치료 원칙:
+    - t: "보존적 치료들은 근거의 확실성이 낮아 어느 하나가 낫다고 말하기 어렵다."
+      p: "36599029"
+      q: "There is a lack of high-quality evidence, limiting our ability to make any meaningful conclusions"
+      l: systematic_review
+  응급 위험 신호:
+    - "손놀림이 서툴러지거나 걸음이 휘청이고, 대소변 조절이 어려워지면 척수 압박일 수 있어 바로 진료받는다."

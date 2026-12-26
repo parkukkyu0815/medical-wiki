@@ -1,0 +1,216 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Circulation",
+    "title": "Evaluation and Management of Premature Ventricular Complexes.",
+    "year": "2020"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "32339046",
+   "quote": "Premature ventricular complexes (PVCs) are extremely common, found in the majority of individuals undergoing long-term ambulatory monitoring",
+   "section": "개요",
+   "status": "verified",
+   "text": "심실조기박동은 매우 흔해서 오래 기록하면 대부분의 사람에게서 보인다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Circulation",
+    "title": "Evaluation and Management of Premature Ventricular Complexes.",
+    "year": "2020"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "32339046",
+   "quote": "PVCs are commonly asymptomatic but can also result in palpitations, dyspnea, presyncope, and fatigue",
+   "section": "개요",
+   "status": "verified",
+   "text": "증상이 없는 경우가 많지만 두근거림, 숨참, 실신 직전 느낌, 피로를 일으키기도 한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Circulation",
+    "title": "Evaluation and Management of Premature Ventricular Complexes.",
+    "year": "2020"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "32339046",
+   "quote": "An echocardiogram is indicated in the presence of symptoms or particularly frequent PVCs",
+   "section": "검사",
+   "status": "verified",
+   "text": "병력, 진찰, 12유도 심전도가 기본이고, 증상이 있거나 자주 나오면 심초음파를 한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Circulation",
+    "title": "Evaluation and Management of Premature Ventricular Complexes.",
+    "year": "2020"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "32339046",
+   "quote": "Ambulatory monitoring is required to assess PVC frequency",
+   "section": "검사",
+   "status": "verified",
+   "text": "얼마나 자주 나오는지는 활동 중 심전도로 센다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Heart",
+    "title": "Establishing reference ranges for ambulatory electrocardiography parameters: meta-analysis.",
+    "year": "2020"
+   },
+   "id": "c5",
+   "level": "systematic_review",
+   "pmid": "32690622",
+   "quote": "Ventricular ectopy of >1000/24 hours also increased with age, from 1% (95% CI 0% to 2%) in those aged 18-39 years to 5% (95% CI 1% to 10%) in those aged 60-79 years",
+   "section": "검사",
+   "status": "verified",
+   "text": "건강한 성인에서도 하루 1000회가 넘는 심실 이소성 박동은 나이가 들수록 늘어 60~79세의 약 5%에서 보였다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "비교할 때",
+   "status": "unverified",
+   "text": "횟수는 날마다 크게 달라진다. 비교하려면 기록 시간, 전체 박동 수에 대한 비율, 당시 복용 약을 함께 본다."
+  },
+  {
+   "id": "c7",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "구조적 심장질환이 없고 증상이 가벼우면 안심시키고 지켜보는 경우가 많다. 치료 여부는 횟수, 증상, 심장 기능으로 정한다."
+  },
+  {
+   "id": "c8",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "실신, 가슴 통증, 운동 중 쓰러짐이 함께 있으면 바로 진료받는다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [],
+ "id": "premature-beats",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "palpitations",
+  "ambulatory-ecg",
+  "atrial-fibrillation"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "개요": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "32339046",
+    "status": "verified",
+    "text": "심실조기박동은 매우 흔해서 오래 기록하면 대부분의 사람에게서 보인다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "32339046",
+    "status": "verified",
+    "text": "증상이 없는 경우가 많지만 두근거림, 숨참, 실신 직전 느낌, 피로를 일으키기도 한다.",
+    "where": "abstract"
+   }
+  ],
+  "검사": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "32339046",
+    "status": "verified",
+    "text": "병력, 진찰, 12유도 심전도가 기본이고, 증상이 있거나 자주 나오면 심초음파를 한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "32339046",
+    "status": "verified",
+    "text": "얼마나 자주 나오는지는 활동 중 심전도로 센다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "systematic_review",
+    "pmid": "32690622",
+    "status": "verified",
+    "text": "건강한 성인에서도 하루 1000회가 넘는 심실 이소성 박동은 나이가 들수록 늘어 60~79세의 약 5%에서 보였다.",
+    "where": "abstract"
+   }
+  ],
+  "비교할 때": [
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "횟수는 날마다 크게 달라진다. 비교하려면 기록 시간, 전체 박동 수에 대한 비율, 당시 복용 약을 함께 본다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "실신, 가슴 통증, 운동 중 쓰러짐이 함께 있으면 바로 진료받는다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "구조적 심장질환이 없고 증상이 가벼우면 안심시키고 지켜보는 경우가 많다. 치료 여부는 횟수, 증상, 심장 기능으로 정한다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "부정맥"
+  }
+ ],
+ "symptoms": [
+  "두근거림",
+  "불규칙한 맥박"
+ ],
+ "terms": [
+  "기외수축",
+  "심실조기수축",
+  "심실기외수축",
+  "심방조기수축",
+  "PVC",
+  "PAC",
+  "premature ventricular complexes"
+ ],
+ "test_keys": [
+  "heart_rate",
+  "lvef"
+ ],
+ "title": "조기박동(심실·심방 기외수축)",
+ "title_en": "Premature complexes",
+ "version": "1"
+}

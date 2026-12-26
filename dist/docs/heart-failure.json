@@ -1,0 +1,203 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Eur J Heart Fail",
+    "title": "Universal definition and classification of heart failure: a report of the Heart Failure Society of America, Heart Failure Association of the European Society of Cardiology, Japanese Heart Failure Society and Writing Committee of the Universal Definition of Heart Failure: Endorsed by the Canadian Heart Failure Society, Heart Failure Association of India, Cardiac Society of Australia and New Zealand, and Chinese Heart Failure Association.",
+    "year": "2021"
+   },
+   "id": "c1",
+   "level": "consensus",
+   "pmid": "33605000",
+   "quote": "a clinical syndrome with symptoms and/or signs caused by a structural and/or functional cardiac abnormality and corroborated by elevated natriuretic peptide levels and/or objective evidence of pulmonary or systemic congestion",
+   "section": "정의와 분류",
+   "status": "verified",
+   "text": "심장의 구조나 기능 이상으로 증상이나 징후가 있고, 나트륨이뇨펩타이드 상승이나 울혈의 객관적 증거로 뒷받침되는 임상 증후군이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Eur J Heart Fail",
+    "title": "Universal definition and classification of heart failure: a report of the Heart Failure Society of America, Heart Failure Association of the European Society of Cardiology, Japanese Heart Failure Society and Writing Committee of the Universal Definition of Heart Failure: Endorsed by the Canadian Heart Failure Society, Heart Failure Association of India, Cardiac Society of Australia and New Zealand, and Chinese Heart Failure Association.",
+    "year": "2021"
+   },
+   "id": "c2",
+   "level": "consensus",
+   "pmid": "33605000",
+   "quote": "HF with reduced ejection fraction (HFrEF): symptomatic HF with LVEF ≤40%",
+   "section": "정의와 분류",
+   "status": "verified",
+   "text": "박출률 40% 이하는 박출률 감소, 41~49%는 경도 감소, 50% 이상은 보존 심부전으로 나눈다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Heart Failure With Reduced Ejection Fraction: A Review.",
+    "year": "2020"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "32749493",
+   "quote": "Heart failure is a clinical syndrome characterized by dyspnea or exertional limitation due to impairment of ventricular filling or ejection of blood or both",
+   "section": "주요 증상",
+   "status": "verified",
+   "text": "숨참이나 활동 능력 저하가 특징이다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "주요 증상",
+   "status": "unverified",
+   "text": "발목 부기, 누우면 숨참, 며칠 사이 늘어난 체중도 단서다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Anatol J Cardiol",
+    "title": "Natriuretic Peptides in Clinical Practice.",
+    "year": "2019"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "30860204",
+   "quote": "some limitations in using of these markers such as lack of specificity, aging, renal dysfunction or obesity",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "나트륨이뇨펩타이드는 나이, 신장 기능, 비만의 영향을 받는다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "박출률이 정상이어도 심부전일 수 있고, 박출률은 측정마다 몇 %포인트 달라질 수 있다."
+  },
+  {
+   "id": "c7",
+   "section": "치료 원칙",
+   "status": "unverified",
+   "text": "원인과 박출률에 따라 약이 다르다. 약을 임의로 끊거나 소금·수분을 늘리지 않는다."
+  },
+  {
+   "id": "c8",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "가만히 있어도 숨이 차거나, 분홍색 거품 가래, 가슴 통증, 실신이 있으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "순환기",
+ "hpo": [],
+ "id": "heart-failure",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "hypertension",
+  "atrial-fibrillation",
+  "echocardiography"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "30860204",
+    "status": "verified",
+    "text": "나트륨이뇨펩타이드는 나이, 신장 기능, 비만의 영향을 받는다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "박출률이 정상이어도 심부전일 수 있고, 박출률은 측정마다 몇 %포인트 달라질 수 있다."
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c8",
+    "status": "unverified",
+    "text": "가만히 있어도 숨이 차거나, 분홍색 거품 가래, 가슴 통증, 실신이 있으면 119에 연락한다."
+   }
+  ],
+  "정의와 분류": [
+   {
+    "id": "c1",
+    "level": "consensus",
+    "pmid": "33605000",
+    "status": "verified",
+    "text": "심장의 구조나 기능 이상으로 증상이나 징후가 있고, 나트륨이뇨펩타이드 상승이나 울혈의 객관적 증거로 뒷받침되는 임상 증후군이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "consensus",
+    "pmid": "33605000",
+    "status": "verified",
+    "text": "박출률 40% 이하는 박출률 감소, 41~49%는 경도 감소, 50% 이상은 보존 심부전으로 나눈다.",
+    "where": "abstract"
+   }
+  ],
+  "주요 증상": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "32749493",
+    "status": "verified",
+    "text": "숨참이나 활동 능력 저하가 특징이다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "발목 부기, 누우면 숨참, 며칠 사이 늘어난 체중도 단서다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "원인과 박출률에 따라 약이 다르다. 약을 임의로 끊거나 소금·수분을 늘리지 않는다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "순환기내과",
+   "focus": "심부전"
+  }
+ ],
+ "symptoms": [
+  "호흡곤란",
+  "다리 부기",
+  "피로",
+  "운동 못 견딤"
+ ],
+ "terms": [
+  "심장 기능 저하",
+  "박출률 감소",
+  "HFrEF",
+  "HFpEF",
+  "heart failure"
+ ],
+ "test_keys": [
+  "nt_probnp",
+  "lvef",
+  "body_weight"
+ ],
+ "title": "심부전",
+ "title_en": "Heart failure",
+ "version": "1"
+}

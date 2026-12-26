@@ -1,0 +1,39 @@
+id: home-and-ambulatory-bp
+title: 가정혈압과 24시간 활동혈압
+title_en: Home and ambulatory blood pressure
+kind: test
+domain: 순환기
+terms: [가정혈압, 24시간 혈압, 활동혈압, 백의고혈압, 가면고혈압, 혈압 재는 법, ambulatory blood pressure]
+test_keys: [sbp, dbp, heart_rate]
+specialties:
+  - {dept: 순환기내과, focus: 고혈압}
+  - {dept: 가정의학과}
+version: 1
+last_checked: 2026-12-26
+related: [hypertension, blood-pressure-monitor]
+sections:
+  왜 재나:
+    - t: "진료실에서만 높은 백의고혈압과 진료실에서는 정상인 가면고혈압을 찾을 수 있다."
+      p: "36180964"
+      q: "HBPM effectively diagnoses stress-induced transient BP elevations (i.e., white coat hypertension), insufficient BP control throughout the day (i.e., masked hypertension)"
+      l: guideline
+    - t: "활동혈압이 목표 범위에 있는 시간이 길수록 사망과 심혈관 사건이 적었다."
+      p: "40249369"
+      q: "Longer time that ABP is within the 2024 ESC target range is associated with reduced adverse outcomes"
+      l: systematic_review
+  기준:
+    - t: "가정혈압 평균 135/85 mmHg 이상을 고혈압 진단의 기준으로 쓴다. 진료실 기준과 다르다."
+      p: "26136205"
+      q: "An average home BP of at least 135/85 mmHg is an appropriate threshold for the diagnosis of hypertension"
+      l: consensus
+  재는 법:
+    - "화장실을 다녀온 뒤 5분 앉아 쉬고, 등을 기대고 팔을 심장 높이에 두고, 말하지 않고, 아침과 저녁에 두 번씩 잰다."
+    - "팔 둘레에 맞는 커프를 쓴다. 작은 커프는 혈압을 높게 보이게 한다."
+    - "모든 값을 그대로 적고 평균을 본다. 높은 값만 골라 적지 않는다."
+  검증된 기기:
+    - t: "국제 표준은 하나의 공통 검증 절차로 정리되었다."
+      p: "29384983"
+      q: "This statement presents the key aspects of a validation procedure, which were agreed by the AAMI, ESH and ISO representatives as the basis for a single universal validation protocol"
+      l: guideline
+  응급 위험 신호:
+    - "혈압이 아주 높으면서 가슴 통증, 숨참, 마비, 말 어눌함, 심한 두통이 있으면 119에 연락한다."

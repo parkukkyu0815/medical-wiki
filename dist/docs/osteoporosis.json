@@ -1,0 +1,187 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Osteoporosis: A Review.",
+    "year": "2025"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "40587168",
+   "quote": "Osteoporosis is characterized by low bone mass, increased bone fragility, and increased susceptibility to fracture",
+   "section": "정의와 진단",
+   "status": "verified",
+   "text": "골량이 줄고 뼈가 약해져 골절이 잘 생기는 상태다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Endocrinol Metab Clin North Am",
+    "title": "Postmenopausal Osteoporosis: A Review of Latest Guidelines.",
+    "year": "2024"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "39448132",
+   "quote": "Diagnosis is typically based on body mineral density with a T-score of -2.5 or lower indicating osteoporosis",
+   "section": "정의와 진단",
+   "status": "verified",
+   "text": "폐경 후 여성에서는 보통 골밀도 T점수 -2.5 이하로 진단한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Arch Endocrinol Metab",
+    "title": "Male osteoporosis.",
+    "year": "2022"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "36382763",
+   "quote": "osteoporosis can also be diagnosed independently of the BMD if a fragility fracture is present",
+   "section": "정의와 진단",
+   "status": "verified",
+   "text": "취약골절이 있으면 골밀도와 별개로 진단할 수 있다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "검사와 한계",
+   "status": "unverified",
+   "text": "골밀도 변화는 같은 기계, 같은 부위에서 잰 값끼리 비교해야 한다. 척추의 퇴행성 변화나 골절은 수치를 실제보다 높게 만들 수 있다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "JAMA",
+    "title": "Osteoporosis: A Review.",
+    "year": "2025"
+   },
+   "id": "c5",
+   "level": "review",
+   "pmid": "40587168",
+   "quote": "to pursue a regimen of muscle resistance exercises (eg, squats, push-ups) and balance exercises (eg, heel raises, standing on 1 foot)",
+   "section": "예방과 치료 원칙",
+   "status": "verified",
+   "text": "칼슘과 비타민 D를 알맞게 섭취하고 근력·균형 운동을 하도록 권한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
+   "section": "예방과 치료 원칙",
+   "status": "unverified",
+   "text": "데노수맙 같은 약은 임의로 중단하거나 미루면 척추 골절 위험이 생길 수 있어 일정 변경을 반드시 상의한다."
+  },
+  {
+   "id": "c7",
+   "section": "진료가 필요한 신호",
+   "status": "unverified",
+   "text": "가볍게 넘어진 뒤 심한 허리·엉덩이 통증이 생기거나 키가 눈에 띄게 줄면 진료받는다."
+  }
+ ],
+ "criteria": [],
+ "domain": "내분비대사",
+ "hpo": [],
+ "id": "osteoporosis",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "hyperthyroidism"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "골밀도 변화는 같은 기계, 같은 부위에서 잰 값끼리 비교해야 한다. 척추의 퇴행성 변화나 골절은 수치를 실제보다 높게 만들 수 있다."
+   }
+  ],
+  "예방과 치료 원칙": [
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "40587168",
+    "status": "verified",
+    "text": "칼슘과 비타민 D를 알맞게 섭취하고 근력·균형 운동을 하도록 권한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c6",
+    "status": "unverified",
+    "text": "데노수맙 같은 약은 임의로 중단하거나 미루면 척추 골절 위험이 생길 수 있어 일정 변경을 반드시 상의한다."
+   }
+  ],
+  "정의와 진단": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "40587168",
+    "status": "verified",
+    "text": "골량이 줄고 뼈가 약해져 골절이 잘 생기는 상태다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "39448132",
+    "status": "verified",
+    "text": "폐경 후 여성에서는 보통 골밀도 T점수 -2.5 이하로 진단한다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "36382763",
+    "status": "verified",
+    "text": "취약골절이 있으면 골밀도와 별개로 진단할 수 있다.",
+    "where": "abstract"
+   }
+  ],
+  "진료가 필요한 신호": [
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "가볍게 넘어진 뒤 심한 허리·엉덩이 통증이 생기거나 키가 눈에 띄게 줄면 진료받는다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "내분비내과",
+   "focus": "골다공증"
+  },
+  {
+   "dept": "정형외과",
+   "focus": "골다공증"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "골밀도",
+  "골감소증",
+  "취약골절",
+  "DXA",
+  "T-score",
+  "osteoporosis"
+ ],
+ "test_keys": [
+  "vitamin_d",
+  "calcium"
+ ],
+ "title": "골다공증",
+ "title_en": "Osteoporosis",
+ "version": "1"
+}

@@ -1,0 +1,30 @@
+id: nerve-conduction-emg
+title: 신경전도검사와 근전도
+title_en: Nerve conduction study and electromyography
+kind: test
+domain: 신경
+terms: [신경전도검사, 근전도, 신경전도, NCS, EMG, electrodiagnosis]
+symptoms: [저림·감각 저하, 근력 저하]
+specialties:
+  - {dept: 신경과, focus: 말초신경}
+  - {dept: 재활의학과, focus: 근전도}
+version: 1
+last_checked: 2026-12-26
+related: [cervical-radiculopathy, low-back-pain, vitamin-b12-deficiency, diabetes-mellitus]
+sections:
+  무엇을 보나:
+    - "말초신경이 신호를 전하는 속도와 크기, 근육의 전기 활동을 재서 병변 위치와 종류를 가린다."
+  해석할 때:
+    - t: "신경뿌리병증 진단은 신경전도보다 바늘 근전도 소견에 주로 의존한다."
+      p: "31307609"
+      q: "the diagnosis of a radiculopathy rests mainly on the needle electrode examination (NEE) findings"
+      l: review
+    - t: "손목굴증후군에서 이상 소견은 진단을 뒷받침하지만 정상이라고 배제되지는 않는다."
+      p: "39028782"
+      q: "An abnormal nerve conduction study is useful for ruling in CTS, but a normal test does not necessarily exclude it"
+      l: review
+    - "가는 신경(소섬유)만 다친 경우에는 신경전도검사가 정상일 수 있다."
+  결과에 영향을 주는 것:
+    - "손발이 차면 속도가 느리게 나온다. 증상이 생긴 직후에는 변화가 아직 안 보일 수 있다. 키, 나이, 부기도 영향을 준다."
+  검사 전에 알릴 것:
+    - "항응고제 복용, 심장박동기나 이식형 제세동기, 출혈 질환이 있으면 미리 말한다."

@@ -1,0 +1,25 @@
+id: consumer-sleep-tracker
+title: 손목형 수면 측정기
+title_en: Consumer sleep trackers
+kind: device
+domain: 수면
+terms: [수면 점수, 수면 추적기, 스마트워치 수면, sleep tracker]
+symptoms: [불면, 낮 졸림]
+specialties:
+  - {dept: 신경과, focus: 수면}
+version: 1
+last_checked: 2026-12-26
+related: [polysomnography, insomnia]
+sections:
+  정확도:
+    - t: "총수면시간, 수면효율, 잠드는 시간을 수면다원검사만큼 믿을 수 있게 재지는 못했다."
+      p: "39484805"
+      q: "are not as reliable as polysomnography in measuring key sleep parameters such as total sleep time, sleep efficiency, and sleep latency"
+      l: systematic_review
+    - t: "전반적인 수면 습관의 흐름을 보는 데는 쓸 수 있다."
+      p: "39484805"
+      q: "they can still be useful for tracking general sleep patterns"
+      l: systematic_review
+  쓰는 법:
+    - "한 기기로 여러 주의 흐름을 본다. 기기를 바꾸면 앞뒤 수치를 이어서 비교하지 않는다."
+    - "깊은 잠이나 렘수면의 분 단위 숫자에 매달리면 오히려 불면이 심해질 수 있다."

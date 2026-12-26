@@ -1,0 +1,148 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Endocrinol Metab",
+    "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+    "year": "2024"
+   },
+   "id": "c1",
+   "level": "guideline",
+   "pmid": "38828931",
+   "quote": "the panel suggests against routine 25(OH)D testing in the absence of established indications",
+   "section": "검사가 꼭 필요한가",
+   "status": "verified",
+   "text": "뚜렷한 이유가 없으면 일상적인 25(OH)D 검사는 권하지 않는다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Endocrinol Metab",
+    "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+    "year": "2024"
+   },
+   "id": "c2",
+   "level": "guideline",
+   "pmid": "38828931",
+   "quote": "The panel suggests against empiric vitamin D supplementation above the current DRI to lower the risk of disease in healthy adults younger than 75 years",
+   "section": "보충",
+   "status": "verified",
+   "text": "75세 미만의 건강한 성인이 병을 예방하려고 권장량보다 많이 먹는 것은 권하지 않는다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "J Clin Endocrinol Metab",
+    "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline.",
+    "year": "2024"
+   },
+   "id": "c3",
+   "level": "guideline",
+   "pmid": "38828931",
+   "quote": "the panel suggests supplementation via daily administration of vitamin D, rather than intermittent use of high doses",
+   "section": "보충",
+   "status": "verified",
+   "text": "50세가 넘어 필요한 경우에는 고용량을 드문드문보다 매일 복용을 제안한다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c4",
+   "section": "비교할 때",
+   "status": "unverified",
+   "text": "ng/mL과 nmol/L을 구별한다(1 ng/mL은 약 2.5 nmol/L). 계절과 검사법에 따라 다르다."
+  },
+  {
+   "id": "c5",
+   "section": "주의",
+   "status": "unverified",
+   "text": "신장질환, 신장결석, 고칼슘혈증, 부갑상선 질환이 있으면 먼저 상의한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "내분비대사",
+ "hpo": [],
+ "id": "vitamin-d-test",
+ "kind": "test",
+ "links": [],
+ "related": [
+  "osteoporosis"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사가 꼭 필요한가": [
+   {
+    "id": "c1",
+    "level": "guideline",
+    "pmid": "38828931",
+    "status": "verified",
+    "text": "뚜렷한 이유가 없으면 일상적인 25(OH)D 검사는 권하지 않는다.",
+    "where": "abstract"
+   }
+  ],
+  "보충": [
+   {
+    "id": "c2",
+    "level": "guideline",
+    "pmid": "38828931",
+    "status": "verified",
+    "text": "75세 미만의 건강한 성인이 병을 예방하려고 권장량보다 많이 먹는 것은 권하지 않는다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "guideline",
+    "pmid": "38828931",
+    "status": "verified",
+    "text": "50세가 넘어 필요한 경우에는 고용량을 드문드문보다 매일 복용을 제안한다.",
+    "where": "abstract"
+   }
+  ],
+  "비교할 때": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "ng/mL과 nmol/L을 구별한다(1 ng/mL은 약 2.5 nmol/L). 계절과 검사법에 따라 다르다."
+   }
+  ],
+  "주의": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "신장질환, 신장결석, 고칼슘혈증, 부갑상선 질환이 있으면 먼저 상의한다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "내분비내과",
+   "focus": "골다공증"
+  },
+  {
+   "dept": "가정의학과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "비타민D",
+  "비타민 D",
+  "25(OH)D",
+  "비타민D 결핍"
+ ],
+ "test_keys": [
+  "vitamin_d",
+  "calcium"
+ ],
+ "title": "비타민 D 검사와 보충",
+ "title_en": "Vitamin D testing",
+ "version": "1"
+}

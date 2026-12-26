@@ -1,0 +1,37 @@
+id: osteoporosis
+title: 골다공증
+title_en: Osteoporosis
+kind: disease
+domain: 내분비대사
+terms: [골밀도, 골감소증, 취약골절, DXA, T-score, osteoporosis]
+test_keys: [vitamin_d, calcium]
+specialties:
+  - {dept: 내분비내과, focus: 골다공증}
+  - {dept: 정형외과, focus: 골다공증}
+version: 1
+last_checked: 2026-12-26
+related: [hyperthyroidism]
+sections:
+  정의와 진단:
+    - t: "골량이 줄고 뼈가 약해져 골절이 잘 생기는 상태다."
+      p: "40587168"
+      q: "Osteoporosis is characterized by low bone mass, increased bone fragility, and increased susceptibility to fracture"
+      l: review
+    - t: "폐경 후 여성에서는 보통 골밀도 T점수 -2.5 이하로 진단한다."
+      p: "39448132"
+      q: "Diagnosis is typically based on body mineral density with a T-score of -2.5 or lower indicating osteoporosis"
+      l: review
+    - t: "취약골절이 있으면 골밀도와 별개로 진단할 수 있다."
+      p: "36382763"
+      q: "osteoporosis can also be diagnosed independently of the BMD if a fragility fracture is present"
+      l: review
+  검사와 한계:
+    - "골밀도 변화는 같은 기계, 같은 부위에서 잰 값끼리 비교해야 한다. 척추의 퇴행성 변화나 골절은 수치를 실제보다 높게 만들 수 있다."
+  예방과 치료 원칙:
+    - t: "칼슘과 비타민 D를 알맞게 섭취하고 근력·균형 운동을 하도록 권한다."
+      p: "40587168"
+      q: "to pursue a regimen of muscle resistance exercises (eg, squats, push-ups) and balance exercises (eg, heel raises, standing on 1 foot)"
+      l: review
+    - "데노수맙 같은 약은 임의로 중단하거나 미루면 척추 골절 위험이 생길 수 있어 일정 변경을 반드시 상의한다."
+  진료가 필요한 신호:
+    - "가볍게 넘어진 뒤 심한 허리·엉덩이 통증이 생기거나 키가 눈에 띄게 줄면 진료받는다."

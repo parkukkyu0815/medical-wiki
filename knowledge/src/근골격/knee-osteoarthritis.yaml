@@ -1,0 +1,36 @@
+id: knee-osteoarthritis
+title: 무릎 골관절염
+title_en: Knee osteoarthritis
+kind: disease
+domain: 근골격
+terms: [퇴행성 관절염, 무릎 관절염, 골관절염, knee osteoarthritis]
+symptoms: [무릎 통증, 관절 통증]
+test_keys: [bmi, body_weight]
+specialties:
+  - {dept: 정형외과, focus: 무릎}
+  - {dept: 재활의학과, focus: 근골격}
+version: 1
+last_checked: 2026-12-26
+sections:
+  개요:
+    - t: "가장 흔한 관절 질환이다."
+      p: "33560326"
+      q: "Osteoarthritis (OA) is the most common joint disease"
+      l: review
+    - t: "나이, 여성, 비만, 유전, 큰 관절 손상이 위험 요인이다."
+      p: "33560326"
+      q: "female sex, obesity, genetics, and major joint injury"
+      l: review
+  검사와 한계:
+    - "엑스레이의 관절 간격과 통증 정도는 꼭 비례하지 않는다. 선 자세와 누운 자세 촬영은 간격이 다르게 보일 수 있다."
+  치료 원칙:
+    - t: "교육, 운동, 체중 감량이 치료의 중심이고 약과 주사는 보조다."
+      p: "33560326"
+      q: "Education, exercise and weight loss are cornerstones of management"
+      l: review
+    - t: "유럽 권고도 개인에 맞춘 운동과 용량 조절, 건강 체중 유지를 핵심으로 든다."
+      p: "38212040"
+      q: "exercise with adequate tailoring of dosage and progression"
+      l: guideline
+  진료가 필요한 신호:
+    - "무릎이 붉고 뜨거우며 열이 나거나, 갑자기 딛지 못하면 감염이나 골절을 먼저 확인한다."

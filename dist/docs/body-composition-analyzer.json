@@ -1,0 +1,123 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "원리",
+   "status": "unverified",
+   "text": "약한 교류 전류를 흘려 몸의 저항을 재고, 수분량을 거쳐 근육과 지방을 계산식으로 추정한다. 직접 재는 값이 아니다."
+  },
+  {
+   "checked_on": "2026-12-26",
+   "cite": {
+    "journal": "Eur J Clin Nutr",
+    "title": "Bioelectrical impedance analysis for body composition assessment: reflections on accuracy, clinical utility, and standardisation.",
+    "year": "2019"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "30297760",
+   "quote": "different impedance analysers or prediction equations fail to measure body composition identically",
+   "section": "정확도와 한계",
+   "status": "verified",
+   "text": "기기와 계산식에 따라 결과가 같지 않다는 비판이 있고 표준화가 더 필요하다.",
+   "via": "pubmed@2026-12-26",
+   "where": "abstract"
+  },
+  {
+   "id": "c3",
+   "section": "오류 요인",
+   "status": "unverified",
+   "text": "식사, 운동, 샤워, 음주, 수분 상태, 부종, 생리 주기, 측정 시각에 따라 달라진다. 같은 기기로 같은 시각, 공복, 소변을 본 뒤 잰다."
+  },
+  {
+   "id": "c4",
+   "section": "비교할 때",
+   "status": "unverified",
+   "text": "다른 기종의 체지방률은 이어서 비교하지 않는다. 1 kg 안팎의 근육량 변화는 수분 변화일 수 있다."
+  },
+  {
+   "id": "c5",
+   "section": "쓰면 안 되는 경우",
+   "status": "unverified",
+   "text": "심장박동기나 이식형 제세동기가 있으면 쓰지 말고 의료진에게 묻는다. 임신 중에도 먼저 상의한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "건강검진·예방",
+ "hpo": [],
+ "id": "body-composition-analyzer",
+ "kind": "device",
+ "links": [],
+ "related": [
+  "metabolic-syndrome"
+ ],
+ "review": {
+  "last_checked": "2026-12-26",
+  "reviewer": null,
+  "status": "draft"
+ },
+ "sections": {
+  "비교할 때": [
+   {
+    "id": "c4",
+    "status": "unverified",
+    "text": "다른 기종의 체지방률은 이어서 비교하지 않는다. 1 kg 안팎의 근육량 변화는 수분 변화일 수 있다."
+   }
+  ],
+  "쓰면 안 되는 경우": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "심장박동기나 이식형 제세동기가 있으면 쓰지 말고 의료진에게 묻는다. 임신 중에도 먼저 상의한다."
+   }
+  ],
+  "오류 요인": [
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "식사, 운동, 샤워, 음주, 수분 상태, 부종, 생리 주기, 측정 시각에 따라 달라진다. 같은 기기로 같은 시각, 공복, 소변을 본 뒤 잰다."
+   }
+  ],
+  "원리": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "약한 교류 전류를 흘려 몸의 저항을 재고, 수분량을 거쳐 근육과 지방을 계산식으로 추정한다. 직접 재는 값이 아니다."
+   }
+  ],
+  "정확도와 한계": [
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "30297760",
+    "status": "verified",
+    "text": "기기와 계산식에 따라 결과가 같지 않다는 비판이 있고 표준화가 더 필요하다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "가정의학과"
+  },
+  {
+   "dept": "재활의학과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "인바디",
+  "체성분 검사",
+  "체지방률",
+  "골격근량",
+  "BIA",
+  "bioelectrical impedance"
+ ],
+ "test_keys": [
+  "body_weight",
+  "bmi"
+ ],
+ "title": "체성분 분석기(생체전기임피던스)",
+ "title_en": "Bioelectrical impedance body composition analyzer",
+ "version": "1"
+}

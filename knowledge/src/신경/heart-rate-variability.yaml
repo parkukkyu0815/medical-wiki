@@ -1,0 +1,27 @@
+id: heart-rate-variability
+title: 심박변이도
+title_en: Heart rate variability
+kind: test
+domain: 신경
+terms: [심박변이도 검사, 자율신경 검사, 스트레스 검사, HRV, heart rate variability]
+test_keys: [heart_rate]
+specialties:
+  - {dept: 신경과, focus: 자율신경}
+version: 1
+last_checked: 2026-12-26
+related: [tilt-and-standing-test, wearable-heart-monitor]
+sections:
+  무엇을 보나:
+    - "심장 박동 간격이 얼마나 들쭉날쭉한지를 수치로 나타낸다. 자율신경의 영향을 간접적으로 본다."
+  해석의 한계:
+    - t: "측정 방법마다 강점과 약점이 다르고, 값에 영향을 주는 요인이 많다."
+      p: "38873876"
+      q: "The Report emphasizes evidence for the strengths and weaknesses of different recording and derivation methods for measures of HR and HRV"
+      l: guideline
+    - t: "측정 조건과 방법을 자세히 밝혀 보고해야 결과를 비교할 수 있다."
+      p: "38873876"
+      q: "guidance on the reporting of key methodological details and characteristics of the samples under study"
+      l: guideline
+    - "이 검사만으로 자율신경실조증, 체위기립빈맥증후군, 우울증을 진단할 수 없다. 기립 혈압·심박 검사와는 다른 검사다."
+  비교할 때:
+    - "측정 시간(5분·24시간), 자세, 호흡, 시각, 카페인, 약이 같은지 확인한다. 시계의 HRV와 병원 값은 지표가 다를 수 있다(SDNN, RMSSD)."

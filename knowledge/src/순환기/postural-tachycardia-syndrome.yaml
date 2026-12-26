@@ -9,14 +9,18 @@ test_keys: [orthostatic_hr_increase, orthostatic_sbp_drop, heart_rate, tsh, hema
 specialties:
   - {dept: 순환기내과, focus: 부정맥}
   - {dept: 신경과, focus: 자율신경}
-version: 1
+version: 2
 last_checked: 2026-12-26
-related: [orthostatic-hypotension, vasovagal-syncope]
+related: [orthostatic-hypotension, vasovagal-syncope, tilt-and-standing-test, inappropriate-sinus-tachycardia]
 sections:
   정의와 진단 기준:
     - t: 서 있을 때 증상이 자주 생기고, 누웠다가 30초 넘게 선 상태에서 심박수가 30회/분 이상(12~19세는 40회/분 이상) 늘며, 기립성 저혈압이 없는 상태로 설명한다.
       p: "25980576"
       q: "an increase in heart rate of ≥30 bpm when moving from a recumbent to a standing position held for more than 30 seconds (or ≥40 bpm in individuals 12 to 19 years of age); and (3) the absence of orthostatic hypotension (>20 mm Hg drop in systolic blood pressure)."
+      l: consensus
+    - t: 2026년 국제 합의문은 심박수 기준을 채우지 못해도 자율신경 이상과 기능 저하를 겪는 사람이 많아 진단과 치료에서 빠진다고 지적한다.
+      p: "42665152"
+      q: "Many patients with orthostatic intolerance experience autonomic dysfunction and functional impairment despite not meeting the required heart rate increase."
       l: consensus
   역학:
     - t: 유병률은 약 0.2%로 보고된다.

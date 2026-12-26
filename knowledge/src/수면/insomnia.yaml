@@ -1,0 +1,41 @@
+id: insomnia
+title: 불면장애
+title_en: Insomnia disorder
+kind: disease
+domain: 수면
+terms: [불면증, 만성 불면, 수면제, 인지행동치료, CBT-I, insomnia]
+symptoms: [불면, 낮 졸림, 피로, 불안]
+specialties:
+  - {dept: 정신건강의학과, focus: 수면}
+  - {dept: 신경과, focus: 수면}
+version: 1
+last_checked: 2026-12-26
+related: [obstructive-sleep-apnea, restless-legs-syndrome, hyperthyroidism, polysomnography]
+sections:
+  평가:
+    - t: "수면과 병력을 자세히 묻고 설문과 수면 일기를 쓰는 것이 기본이다."
+      p: "38016484"
+      q: "clinical interview (encompassing sleep and medical history); the use of sleep questionnaires and diaries"
+      l: guideline
+    - t: "수면다원검사는 다른 수면 질환이 의심되거나 치료에 반응하지 않을 때 쓴다."
+      p: "38016484"
+      q: "Polysomnography should be used to evaluate other sleep disorders if suspected"
+      l: guideline
+  치료 원칙:
+    - t: "만성 불면의 첫 치료로 불면 인지행동치료를 권한다."
+      p: "38016484"
+      q: "Cognitive-behavioural therapy for insomnia is recommended as the first-line treatment for chronic insomnia in adults of any age"
+      l: guideline
+    - t: "벤조디아제핀계 등은 4주 이내의 단기 치료에 쓸 수 있다."
+      p: "38016484"
+      q: "can be used for the short-term treatment of insomnia (≤ 4 weeks)"
+      l: guideline
+    - t: "2026년 미국 지침은 약을 함께 시작하는 것보다 인지행동치료 단독을 조건부로 권한다."
+      p: "41975142"
+      q: "the AASM suggests against the use of combination treatment of CBT-I plus insomnia medication over CBT-I alone"
+      l: guideline
+    - "오래 먹던 수면제를 갑자기 끊지 않는다."
+  함께 확인할 것:
+    - "코골이·무호흡, 다리 불편감, 통증, 우울·불안, 카페인, 갑상선 기능을 살핀다."
+  응급 위험 신호:
+    - "자해나 죽고 싶은 생각이 있으면 자살예방상담전화 109 또는 119에 연락한다."
