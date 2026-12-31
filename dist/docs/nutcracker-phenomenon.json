@@ -1,0 +1,132 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "정의",
+   "status": "unverified",
+   "text": "왼쪽 신장 정맥이 대동맥과 위창자간막동맥 사이에서 눌린 모양이다. 모양만 있으면 '현상', 그 때문에 증상이 있으면 '증후군'이라고 부른다."
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Comput Assist Tomogr",
+    "title": "Incidental detection of nutcracker phenomenon on multidetector CT in an asymptomatic population: prevalence and associated findings.",
+    "year": "2013"
+   },
+   "id": "c2",
+   "level": "cross_sectional",
+   "pmid": "23674014",
+   "quote": "Twenty-three patients had 50% to 70% stenosis, and 4 patients had greater than 70% stenosis of the left renal vein.",
+   "section": "증상이 없어도 흔한 모양",
+   "status": "verified",
+   "text": "신장 기증 예정자 99명 가운데 23명은 50~70%, 4명은 70% 넘게 좁아져 있었다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Vasc Surg Venous Lymphat Disord",
+    "title": "Prevalence of left renal vein compression (nutcracker phenomenon) signs on computed tomography angiography of healthy individuals.",
+    "year": "2020"
+   },
+   "id": "c3",
+   "level": "cross_sectional",
+   "pmid": "32335330",
+   "quote": "The NCP and NCS CT criteria were present with a high frequency in healthy individuals.",
+   "section": "증상이 없어도 흔한 모양",
+   "status": "verified",
+   "text": "건강한 사람에게서도 CT 기준에 맞는 모양이 자주 보였다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Comput Assist Tomogr",
+    "title": "Incidental detection of nutcracker phenomenon on multidetector CT in an asymptomatic population: prevalence and associated findings.",
+    "year": "2013"
+   },
+   "id": "c4",
+   "level": "cross_sectional",
+   "pmid": "23674014",
+   "quote": "common incidental CT findings and nonspecific for the diagnosis of nutcracker syndrome",
+   "section": "해석할 때",
+   "status": "verified",
+   "text": "CT의 눌린 모양은 호두까기 증후군에만 나타나는 소견이 아니다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  }
+ ],
+ "criteria": [],
+ "domain": "신장",
+ "hpo": [],
+ "id": "nutcracker-phenomenon",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "microscopic-hematuria"
+ ],
+ "review": {
+  "last_checked": "2026-12-31",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "정의": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "왼쪽 신장 정맥이 대동맥과 위창자간막동맥 사이에서 눌린 모양이다. 모양만 있으면 '현상', 그 때문에 증상이 있으면 '증후군'이라고 부른다."
+   }
+  ],
+  "증상이 없어도 흔한 모양": [
+   {
+    "id": "c2",
+    "level": "cross_sectional",
+    "pmid": "23674014",
+    "status": "verified",
+    "text": "신장 기증 예정자 99명 가운데 23명은 50~70%, 4명은 70% 넘게 좁아져 있었다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "cross_sectional",
+    "pmid": "32335330",
+    "status": "verified",
+    "text": "건강한 사람에게서도 CT 기준에 맞는 모양이 자주 보였다.",
+    "where": "abstract"
+   }
+  ],
+  "해석할 때": [
+   {
+    "id": "c4",
+    "level": "cross_sectional",
+    "pmid": "23674014",
+    "status": "verified",
+    "text": "CT의 눌린 모양은 호두까기 증후군에만 나타나는 소견이 아니다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "신장내과"
+  },
+  {
+   "dept": "비뇨의학과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "호두까기 증후군",
+  "호두까기 현상",
+  "좌신정맥 압박",
+  "nutcracker syndrome",
+  "left renal vein compression"
+ ],
+ "test_keys": [],
+ "title": "왼쪽 신장 정맥 압박(호두까기 현상)",
+ "title_en": "Nutcracker phenomenon",
+ "version": "1"
+}

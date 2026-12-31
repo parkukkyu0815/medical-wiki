@@ -9,9 +9,9 @@ test_keys: [reflux_time]
 specialties:
   - {dept: 혈관외과, focus: 정맥질환}
   - {dept: 영상의학과}
-version: 1
-last_checked: 2026-12-26
-related: [chronic-venous-disease, deep-vein-thrombosis]
+version: 2
+last_checked: 2026-12-31
+related: [chronic-venous-disease, deep-vein-thrombosis, iliac-vein-compression, air-plethysmography]
 sections:
   무엇을 보나:
     - "정맥이 막혔는지, 피가 거꾸로 흐르는 시간이 얼마인지 본다."
@@ -28,6 +28,11 @@ sections:
       p: "28081660"
       q: "Reflux is easily visualized by duplex ultrasound when properly elicited, in standing position"
       l: review
+  역류로 보는 시간:
+    - t: "표재정맥과 종아리 깊은 정맥은 0.5초, 넙다리·오금정맥은 1초를 넘을 때 역류로 보자고 했다."
+      p: "14560232"
+      q: "The cutoff value for reflux in the superficial and deep calf veins is greater than 500 ms. However, the reflux cutoff value for the femoropopliteal veins should be greater than 1000 ms."
+      l: cross_sectional
   병원마다 결과가 다를 때:
     - "먼저 자세(선 자세·누운 자세), 유발 방법(손 압박·자동 커프·발살바), 시각, 정맥 구간, 기준 시간(예: 0.5초)이 같은지 본다. 같지 않으면 나빠졌다거나 좋아졌다고 말할 수 없다."
   증상과의 관계:

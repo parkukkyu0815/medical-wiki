@@ -1,0 +1,156 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Abdom Radiol (NY)",
+    "title": "Radiological appearances of corpus luteum cysts and their imaging mimics.",
+    "year": "2016"
+   },
+   "id": "c1",
+   "level": "review",
+   "pmid": "27472937",
+   "quote": "Corpus luteum cysts are normal post-ovulatory structures seen in the ovaries through the second half of the menstrual cycle and the first trimester of pregnancy.",
+   "section": "정상적으로 생기는 것",
+   "status": "verified",
+   "text": "황체 낭종은 배란 뒤 생기는 정상 구조로, 생리 주기 후반과 임신 초기에 보인다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Abdom Radiol (NY)",
+    "title": "Radiological appearances of corpus luteum cysts and their imaging mimics.",
+    "year": "2016"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "27472937",
+   "quote": "is of a 1- to 3-cm cyst with a thick crenulated vascularized wall",
+   "section": "정상적으로 생기는 것",
+   "status": "verified",
+   "text": "전형적인 모습은 1~3 cm이고 벽이 두껍고 혈관이 많다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Abdom Radiol (NY)",
+    "title": "Radiological appearances of corpus luteum cysts and their imaging mimics.",
+    "year": "2016"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "27472937",
+   "quote": "similar imaging findings may be seen with endometrioma, ectopic pregnancy, tuboovarian abscess, red degeneration of a fibroid, and ovarian neoplasia",
+   "section": "구별이 필요한 것",
+   "status": "verified",
+   "text": "자궁내막종, 자궁외임신, 난소 종양 등이 비슷하게 보일 때가 있다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "JAMA Netw Open",
+    "title": "Diagnostic Performance of the Ovarian-Adnexal Reporting and Data System (O-RADS) Ultrasound Risk Score in Women in the United States.",
+    "year": "2022"
+   },
+   "id": "c4",
+   "level": "cohort",
+   "pmid": "35679042",
+   "quote": "The frequency of malignant neoplasm for O-RADS US 2 was 0.5% (3 of 657 lesions",
+   "section": "초음파 분류",
+   "status": "verified",
+   "text": "초음파 O-RADS 2로 분류된 병변 657개 가운데 악성은 3개(0.5%)였다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "id": "c5",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "갑자기 심한 아랫배 통증, 어지럼, 식은땀이 있거나 임신 가능성이 있는데 배가 아프면 바로 응급실로 간다."
+  }
+ ],
+ "criteria": [],
+ "domain": "여성건강",
+ "hpo": [],
+ "id": "ovarian-cyst",
+ "kind": "disease",
+ "links": [],
+ "related": [],
+ "review": {
+  "last_checked": "2026-12-31",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "구별이 필요한 것": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "27472937",
+    "status": "verified",
+    "text": "자궁내막종, 자궁외임신, 난소 종양 등이 비슷하게 보일 때가 있다.",
+    "where": "abstract"
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c5",
+    "status": "unverified",
+    "text": "갑자기 심한 아랫배 통증, 어지럼, 식은땀이 있거나 임신 가능성이 있는데 배가 아프면 바로 응급실로 간다."
+   }
+  ],
+  "정상적으로 생기는 것": [
+   {
+    "id": "c1",
+    "level": "review",
+    "pmid": "27472937",
+    "status": "verified",
+    "text": "황체 낭종은 배란 뒤 생기는 정상 구조로, 생리 주기 후반과 임신 초기에 보인다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "27472937",
+    "status": "verified",
+    "text": "전형적인 모습은 1~3 cm이고 벽이 두껍고 혈관이 많다.",
+    "where": "abstract"
+   }
+  ],
+  "초음파 분류": [
+   {
+    "id": "c4",
+    "level": "cohort",
+    "pmid": "35679042",
+    "status": "verified",
+    "text": "초음파 O-RADS 2로 분류된 병변 657개 가운데 악성은 3개(0.5%)였다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "산부인과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "난소 낭종",
+  "난소 물혹",
+  "황체 낭종",
+  "부속기 낭종",
+  "corpus luteum",
+  "adnexal cyst",
+  "O-RADS"
+ ],
+ "test_keys": [],
+ "title": "난소의 물혹(난소 낭종)",
+ "title_en": "Ovarian cyst",
+ "version": "1"
+}

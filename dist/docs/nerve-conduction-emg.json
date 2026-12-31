@@ -41,19 +41,47 @@
    "where": "abstract"
   },
   {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Muscle Nerve",
+    "title": "Diagnostic and Screening Laboratory Tests in the Assessment of Patients With Small Fiber Neuropathy: An Evidence-Based Review-Report of the American Association of Neuromuscular and Electrodiagnostic Medicine Small Fiber Neuropathy Task Force.",
+    "year": "2026"
+   },
    "id": "c4",
+   "level": "review",
+   "pmid": "41670166",
+   "quote": "Small fiber neuropathy (SFN) presents with neuropathic pain, dysesthesia, and autonomic symptoms in the context of normal nerve conduction studies",
    "section": "해석할 때",
-   "status": "unverified",
-   "text": "가는 신경(소섬유)만 다친 경우에는 신경전도검사가 정상일 수 있다."
+   "status": "verified",
+   "text": "소섬유신경병증은 신경전도검사가 정상인 상태에서 신경병 통증과 이상 감각, 자율신경 증상으로 나타난다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
   },
   {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Muscle Nerve",
+    "title": "Diagnostic and Screening Laboratory Tests in the Assessment of Patients With Small Fiber Neuropathy: An Evidence-Based Review-Report of the American Association of Neuromuscular and Electrodiagnostic Medicine Small Fiber Neuropathy Task Force.",
+    "year": "2026"
+   },
    "id": "c5",
+   "level": "review",
+   "pmid": "41670166",
+   "quote": "No test offers enough sensitivity or specificity to serve as a stand-alone gold standard.",
+   "section": "해석할 때",
+   "status": "verified",
+   "text": "소섬유신경병증을 혼자서 확정할 만큼 정확한 검사는 없다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
    "section": "결과에 영향을 주는 것",
    "status": "unverified",
    "text": "손발이 차면 속도가 느리게 나온다. 증상이 생긴 직후에는 변화가 아직 안 보일 수 있다. 키, 나이, 부기도 영향을 준다."
   },
   {
-   "id": "c6",
+   "id": "c7",
    "section": "검사 전에 알릴 것",
    "status": "unverified",
    "text": "항응고제 복용, 심장박동기나 이식형 제세동기, 출혈 질환이 있으면 미리 말한다."
@@ -72,21 +100,21 @@
   "diabetes-mellitus"
  ],
  "review": {
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "reviewer": null,
   "status": "source_checked"
  },
  "sections": {
   "검사 전에 알릴 것": [
    {
-    "id": "c6",
+    "id": "c7",
     "status": "unverified",
     "text": "항응고제 복용, 심장박동기나 이식형 제세동기, 출혈 질환이 있으면 미리 말한다."
    }
   ],
   "결과에 영향을 주는 것": [
    {
-    "id": "c5",
+    "id": "c6",
     "status": "unverified",
     "text": "손발이 차면 속도가 느리게 나온다. 증상이 생긴 직후에는 변화가 아직 안 보일 수 있다. 키, 나이, 부기도 영향을 준다."
    }
@@ -117,8 +145,19 @@
    },
    {
     "id": "c4",
-    "status": "unverified",
-    "text": "가는 신경(소섬유)만 다친 경우에는 신경전도검사가 정상일 수 있다."
+    "level": "review",
+    "pmid": "41670166",
+    "status": "verified",
+    "text": "소섬유신경병증은 신경전도검사가 정상인 상태에서 신경병 통증과 이상 감각, 자율신경 증상으로 나타난다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c5",
+    "level": "review",
+    "pmid": "41670166",
+    "status": "verified",
+    "text": "소섬유신경병증을 혼자서 확정할 만큼 정확한 검사는 없다.",
+    "where": "abstract"
    }
   ]
  },
@@ -147,5 +186,5 @@
  "test_keys": [],
  "title": "신경전도검사와 근전도",
  "title_en": "Nerve conduction study and electromyography",
- "version": "1"
+ "version": "2"
 }

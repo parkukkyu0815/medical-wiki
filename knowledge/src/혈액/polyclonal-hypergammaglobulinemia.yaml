@@ -1,0 +1,30 @@
+id: polyclonal-hypergammaglobulinemia
+title: 다클론성 감마글로불린 증가
+title_en: Polyclonal hypergammaglobulinemia
+kind: concept
+domain: 혈액
+terms: [감마글로불린 증가, 다클론성 감마글로불린혈증, 단백전기영동, 면역고정검사, polyclonal gammopathy, SPEP]
+specialties:
+  - {dept: 혈액내과}
+  - {dept: 류마티스내과}
+version: 1
+last_checked: 2026-12-31
+related: [reference-range]
+sections:
+  정의:
+    - 여러 종류의 항체가 함께 늘어난 상태다. 한 종류만 늘어난 단클론성 증가와는 다르며 면역고정검사로 구별한다.
+  흔한 원인:
+    - t: 간 질환, 면역 조절 이상, 염증이 가장 흔하다.
+      p: "33894171"
+      q: "Polyclonal hypergammaglobulinaemia is most commonly caused by liver disease, immune dysregulation, or inflammation"
+      l: review
+  도움이 되는 검사:
+    - t: CRP와 IgG 종류별 농도가 진단에 도움이 된다.
+      p: "33894171"
+      q: "Measuring serum concentrations of C-reactive protein and IgG subclasses are helpful in diagnosis."
+      l: review
+  치료 원칙:
+    - t: 대부분은 원인이 되는 병을 치료한다.
+      p: "33894171"
+      q: "In most cases, managing polyclonal hypergammaglobulinaemia simply involves treating the underlying condition."
+      l: review

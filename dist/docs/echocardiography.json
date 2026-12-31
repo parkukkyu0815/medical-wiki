@@ -47,13 +47,47 @@
    "text": "부정맥이 있는 동안 잰 값, 영상이 잘 안 보이는 경우, 눈대중으로 정한 값은 오차가 크다."
   },
   {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Am Heart Assoc",
+    "title": "Correlating Left Atrial Enlargement and Left Ventricular Hypertrophy on ECG With Echocardiography and Cardiac Magnetic Resonance Imaging.",
+    "year": "2025"
+   },
    "id": "c5",
+   "level": "cohort",
+   "pmid": "40079340",
+   "quote": "ECG criteria for left atrial enlargement and LVH correlated poorly with both transthoracic echocardiograms and CMR.",
+   "section": "심전도의 '심방 확장' 문구와 다를 때",
+   "status": "verified",
+   "text": "심전도의 좌심방 확장 기준은 심장초음파와 잘 맞지 않았다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Am Heart J",
+    "title": "Diagnostic accuracy of the resting electrocardiogram in detection and estimation of left atrial enlargement: an echocardiographic correlation in 551 patients.",
+    "year": "1991"
+   },
+   "id": "c6",
+   "level": "cross_sectional",
+   "pmid": "1831587",
+   "quote": "were found to be poorly sensitive (30% to 60%) but very specific (90%) for LA enlargement",
+   "section": "심전도의 '심방 확장' 문구와 다를 때",
+   "status": "verified",
+   "text": "반면 심전도 기준의 특이도가 높았다는 예전 연구도 있다. 놓치는 경우가 많고, 양성이면 초음파로 확인한다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "id": "c7",
    "section": "비교할 때",
    "status": "unverified",
    "text": "박출률 5~10%포인트 안팎의 차이는 측정 오차일 수 있다. 같은 방법(심플슨법, 3차원 등)인지, 당시 심박수와 혈압이 어땠는지 본다."
   },
   {
-   "id": "c6",
+   "id": "c8",
    "section": "정상이라고 나오면",
    "status": "unverified",
    "text": "구조 이상이 없다는 뜻이며 발작성 부정맥이나 자율신경 문제를 배제하지 않는다."
@@ -70,7 +104,7 @@
   "premature-beats"
  ],
  "review": {
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "reviewer": null,
   "status": "source_checked"
  },
@@ -84,14 +118,32 @@
   ],
   "비교할 때": [
    {
-    "id": "c5",
+    "id": "c7",
     "status": "unverified",
     "text": "박출률 5~10%포인트 안팎의 차이는 측정 오차일 수 있다. 같은 방법(심플슨법, 3차원 등)인지, 당시 심박수와 혈압이 어땠는지 본다."
    }
   ],
-  "정상이라고 나오면": [
+  "심전도의 '심방 확장' 문구와 다를 때": [
+   {
+    "id": "c5",
+    "level": "cohort",
+    "pmid": "40079340",
+    "status": "verified",
+    "text": "심전도의 좌심방 확장 기준은 심장초음파와 잘 맞지 않았다.",
+    "where": "abstract"
+   },
    {
     "id": "c6",
+    "level": "cross_sectional",
+    "pmid": "1831587",
+    "status": "verified",
+    "text": "반면 심전도 기준의 특이도가 높았다는 예전 연구도 있다. 놓치는 경우가 많고, 양성이면 초음파로 확인한다.",
+    "where": "abstract"
+   }
+  ],
+  "정상이라고 나오면": [
+   {
+    "id": "c8",
     "status": "unverified",
     "text": "구조 이상이 없다는 뜻이며 발작성 부정맥이나 자율신경 문제를 배제하지 않는다."
    }
@@ -140,5 +192,5 @@
  ],
  "title": "심장초음파",
  "title_en": "Echocardiography",
- "version": "1"
+ "version": "2"
 }

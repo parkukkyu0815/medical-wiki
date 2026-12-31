@@ -34,6 +34,35 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "0417121f79c0cf64a4c697ff": {
+      "pmid": "27472937",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "a5188878433c27d2095e06135726188886253dfbec30befdad2880c3fc1b1b5a",
+      "title": "Radiological appearances of corpus luteum cysts and their imaging mimics.",
+      "year": "2016",
+      "journal": "Abdom Radiol (NY)",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "049c295679df7371e5bb1d42": {
+      "pmid": "41670166",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "08ae617bb25257e85891b93097724e453dc8e17814c4af2511fbe17f73643a9e",
+      "title": "Diagnostic and Screening Laboratory Tests in the Assessment of Patients With Small Fiber Neuropathy: An Evidence-Based Review-Report of the American Association of Neuromuscular and Electrodiagnostic Medicine Small Fiber Neuropathy Task Force.",
+      "year": "2026",
+      "journal": "Muscle Nerve",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "0579b7ef35af9fc2ab3c201e": {
       "pmid": "37847271",
       "where": "abstract",
@@ -80,6 +109,20 @@
       "journal": "Diagnostics (Basel)",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "0753bfc271945fe04799741d": {
+      "pmid": "33894171",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "b18c4e9deeb4c800d6aa2f7048e63722b4168c60c537ec8a921e1e7bbc7b3618",
+      "title": "Polyclonal hypergammaglobulinaemia: assessment, clinical interpretation, and management.",
+      "year": "2021",
+      "journal": "Lancet Haematol",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-31"
     },
     "075e307f9b1ea8fcb5f7e06c": {
       "pmid": "25980576",
@@ -249,6 +292,34 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "15ceec910e37ce500c5befae": {
+      "pmid": "32335330",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "f3d9113788386ec72d8fd8d87360b5ab080ae0bc2e19ce0eb7e138b5269745bc",
+      "title": "Prevalence of left renal vein compression (nutcracker phenomenon) signs on computed tomography angiography of healthy individuals.",
+      "year": "2020",
+      "journal": "J Vasc Surg Venous Lymphat Disord",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "165a803dadda053d643bb28f": {
+      "pmid": "40079340",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "f3f83b6e32c48a99a54c491efd0a31876bf41bea06b9c041fd315481e119dd1c",
+      "title": "Correlating Left Atrial Enlargement and Left Ventricular Hypertrophy on ECG With Echocardiography and Cardiac Magnetic Resonance Imaging.",
+      "year": "2025",
+      "journal": "J Am Heart Assoc",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "1669017c4cc12941a2c26607": {
       "pmid": "41376592",
       "where": "abstract",
@@ -273,6 +344,19 @@
         "Review"
       ],
       "checked_on": "2026-12-26"
+    },
+    "196c6354eb8c5e600afad708": {
+      "pmid": "10535722",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "2b79ec36753e0600a431f28719406199792d9b8ce7d9700cd71a566b1d76d652",
+      "title": "Air plethysmography in chronic venous insufficiency: clinical diagnosis and quantitative assessment.",
+      "year": "1999",
+      "journal": "Angiology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
     },
     "1a5cae70b858c49dc1c1af79": {
       "pmid": "37168389",
@@ -412,6 +496,38 @@
       ],
       "checked_on": "2026-12-26"
     },
+    "23ac4f612898a990bbcb48a2": {
+      "pmid": "39034930",
+      "where": "full_text",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "e9d208cc32ab71b27465a599df8ffb925f482f25adeb0e2aaaccf495dcc95c3b",
+      "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+      "year": "2024",
+      "journal": "Circ Cardiovasc Interv",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "23d2e8ee9ee5642c36e4ff81": {
+      "pmid": "39034930",
+      "where": "full_text",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "e9d208cc32ab71b27465a599df8ffb925f482f25adeb0e2aaaccf495dcc95c3b",
+      "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+      "year": "2024",
+      "journal": "Circ Cardiovasc Interv",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "23ed59b6795bfa857895f0f5": {
       "pmid": "29696345",
       "where": "abstract",
@@ -422,6 +538,20 @@
       "journal": "Herzschrittmacherther Elektrophysiol",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "244c612517a6f04c096d4b1c": {
+      "pmid": "32698717",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "5005c56020d782cf75b70238aaa76c41d4ee2f78035af10f09c407732fc01ff7",
+      "title": "Microhematuria: AUA/SUFU Guideline.",
+      "year": "2020",
+      "journal": "J Urol",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "checked_on": "2026-12-31"
     },
     "24ba1a8aa032cc1a37084307": {
       "pmid": "30699470",
@@ -497,6 +627,19 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "2ab4a35515af5d51437c1643": {
+      "pmid": "9576079",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "585e7302f6cd0685d1e4ba73d44dd6feaaa27185d8c52cdc7cce5c1a1a907e05",
+      "title": "The role of air plethysmography in the diagnosis of chronic venous insufficiency.",
+      "year": "1998",
+      "journal": "J Vasc Surg",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "2afeb10e073f295e2ecd6cf1": {
       "pmid": "40526155",
       "where": "abstract",
@@ -555,6 +698,32 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "2fa9cc9190c7acd4f2a04e07": {
+      "pmid": "31000064",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "14bf55ec070827b86eec30e2567230cd9a1b42e384c56f4e1eb5b7b6aa2d9d3b",
+      "title": "Ambulatory venous pressure, air plethysmography, and the role of calf venous pump in chronic venous disease.",
+      "year": "2019",
+      "journal": "J Vasc Surg Venous Lymphat Disord",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "2ff69b66f35f85584bc49891": {
+      "pmid": "9576079",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "585e7302f6cd0685d1e4ba73d44dd6feaaa27185d8c52cdc7cce5c1a1a907e05",
+      "title": "The role of air plethysmography in the diagnosis of chronic venous insufficiency.",
+      "year": "1998",
+      "journal": "J Vasc Surg",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "3081bde18511624f77f33ac0": {
       "pmid": "40118084",
       "where": "abstract",
@@ -612,6 +781,19 @@
       "journal": "Am Fam Physician",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "35ee1f0a0f4aab1f6413a334": {
+      "pmid": "34178055",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "9312e1c3edcdbc3d1872aa166696f48250918af1f125200383a0b845c622808c",
+      "title": "Prevalence of left iliac vein compression on computed tomography scans from a population.",
+      "year": "2020",
+      "journal": "J Vasc Bras",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
     },
     "374b86903619656be8fe1c9b": {
       "pmid": "34130605",
@@ -982,6 +1164,19 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "57869c464449ccd0284ad282": {
+      "pmid": "42203150",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "0c624973728c382d6bfe1680b192734f689f9eb6742c11217d989828fb059a21",
+      "title": "Hydration attenuates incidental iliac vein stenosis detected by magnetic resonance imaging in deliberately fasted asymptomatic individuals.",
+      "year": "2026",
+      "journal": "J Vasc Surg Venous Lymphat Disord",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "57a56038b19a624078a06279": {
       "pmid": "32749493",
       "where": "abstract",
@@ -1130,6 +1325,20 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "6b1f57fb7a92369540dcdc61": {
+      "pmid": "32698717",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "5005c56020d782cf75b70238aaa76c41d4ee2f78035af10f09c407732fc01ff7",
+      "title": "Microhematuria: AUA/SUFU Guideline.",
+      "year": "2020",
+      "journal": "J Urol",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "6d42636fb9757a81c8f00b97": {
       "pmid": "32339046",
       "where": "abstract",
@@ -1162,6 +1371,20 @@
       "journal": "Med Clin North Am",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "6e51c45acbb1a46844b9bd35": {
+      "pmid": "32698717",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "5005c56020d782cf75b70238aaa76c41d4ee2f78035af10f09c407732fc01ff7",
+      "title": "Microhematuria: AUA/SUFU Guideline.",
+      "year": "2020",
+      "journal": "J Urol",
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "checked_on": "2026-12-31"
     },
     "6f0acf905ea4edf42dea5c97": {
       "pmid": "34732752",
@@ -1270,6 +1493,22 @@
       "journal": "JACC Cardiovasc Imaging",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "77682d15ae97ee4220598ec5": {
+      "pmid": "39034930",
+      "where": "full_text",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "e9d208cc32ab71b27465a599df8ffb925f482f25adeb0e2aaaccf495dcc95c3b",
+      "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+      "year": "2024",
+      "journal": "Circ Cardiovasc Interv",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "checked_on": "2026-12-31"
     },
     "7772e485a2f993a2de282f07": {
       "pmid": "37847271",
@@ -1389,6 +1628,32 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "830e76b5ed2d4fef4f179c7d": {
+      "pmid": "14560232",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "c0d765e40c9ab617d3b9f04586c692765b83d64d064f0d7033e0fed925410e1d",
+      "title": "Definition of venous reflux in lower-extremity veins.",
+      "year": "2003",
+      "journal": "J Vasc Surg",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "879899a51774a77969bb1eef": {
+      "pmid": "23674014",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "a44bfe94d8b91225b5301ae8d913258d37511fe1052363a99f002770cb307de4",
+      "title": "Incidental detection of nutcracker phenomenon on multidetector CT in an asymptomatic population: prevalence and associated findings.",
+      "year": "2013",
+      "journal": "J Comput Assist Tomogr",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "87d476dee7e797e2d00fdb38": {
       "pmid": "25980576",
       "where": "full_text",
@@ -1461,6 +1726,19 @@
       ],
       "checked_on": "2026-12-26"
     },
+    "8f14d283a0f8b0f393b253d2": {
+      "pmid": "23674014",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "a44bfe94d8b91225b5301ae8d913258d37511fe1052363a99f002770cb307de4",
+      "title": "Incidental detection of nutcracker phenomenon on multidetector CT in an asymptomatic population: prevalence and associated findings.",
+      "year": "2013",
+      "journal": "J Comput Assist Tomogr",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "93093eef284a692360027af6": {
       "pmid": "35234349",
       "where": "abstract",
@@ -1497,6 +1775,36 @@
         "Review"
       ],
       "checked_on": "2026-12-26"
+    },
+    "966cb38d542bf4bd19a888bc": {
+      "pmid": "18690280",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "9f8181508bbf587101036786176ed464a52d36036fdc1c03d0b4260f333155dc",
+      "title": "Systematic review of lumbar provocation discography in asymptomatic subjects with a meta-analysis of false-positive rates.",
+      "year": "2008",
+      "journal": "Pain Physician",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "975b24ab763b145d6da60c2a": {
+      "pmid": "39034930",
+      "where": "full_text",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "e9d208cc32ab71b27465a599df8ffb925f482f25adeb0e2aaaccf495dcc95c3b",
+      "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+      "year": "2024",
+      "journal": "Circ Cardiovasc Interv",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "checked_on": "2026-12-31"
     },
     "97e7cbe975b7e9af494a8d82": {
       "pmid": "40526155",
@@ -1638,6 +1946,33 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "a084d8ab36074a2bbec96b4b": {
+      "pmid": "34143286",
+      "where": "full_text",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "3b9f25cf0877cab5c5061f0a013704611209a38943824fcec16f3e2a85ef142c",
+      "title": "Diagnostic interval for non-screening patients undergoing mammography during the COVID-19 pandemic.",
+      "year": "2022",
+      "journal": "Eur Radiol",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "a21ab2ce9f0e9ccb0d1b363b": {
+      "pmid": "41670166",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "08ae617bb25257e85891b93097724e453dc8e17814c4af2511fbe17f73643a9e",
+      "title": "Diagnostic and Screening Laboratory Tests in the Assessment of Patients With Small Fiber Neuropathy: An Evidence-Based Review-Report of the American Association of Neuromuscular and Electrodiagnostic Medicine Small Fiber Neuropathy Task Force.",
+      "year": "2026",
+      "journal": "Muscle Nerve",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "a413d6818d4acf710326b5f1": {
       "pmid": "27887750",
       "where": "abstract",
@@ -1703,6 +2038,21 @@
       "journal": "Nat Rev Neurol",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "a6f0505d80b7b5c6a73ef25e": {
+      "pmid": "27472937",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "a5188878433c27d2095e06135726188886253dfbec30befdad2880c3fc1b1b5a",
+      "title": "Radiological appearances of corpus luteum cysts and their imaging mimics.",
+      "year": "2016",
+      "journal": "Abdom Radiol (NY)",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "checked_on": "2026-12-31"
     },
     "a82f8f72c42cc826b99bbcf4": {
       "pmid": "36346411",
@@ -1814,6 +2164,20 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "b4e9a3a575a4a576d60c4c7c": {
+      "pmid": "41141964",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "9d3a974948cb109e122b0d330981233e7802ca149de7d181b7e435c2e7cdac0c",
+      "title": "Prevalence, diagnosis, and clinical significance of lumbosacral transitional vertebrae: A systematic review and narrative analysis.",
+      "year": "2025",
+      "journal": "Brain Spine",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "b5ce600f67a879d8938314d7": {
       "pmid": "39680399",
       "where": "full_text",
@@ -1829,6 +2193,20 @@
         "Review"
       ],
       "checked_on": "2026-12-26"
+    },
+    "bae2c4462342dc0fd85dec1c": {
+      "pmid": "37572778",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "6e183d367a085e6722e65d8572e443b238920160adb1419f5ee8d076146c3533",
+      "title": "Prevalence and predictors of radiological left common iliac vein compression in asymptomatic patients.",
+      "year": "2024",
+      "journal": "J Vasc Surg Venous Lymphat Disord",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "checked_on": "2026-12-31"
     },
     "baf0fefeeb74dcb091e5c006": {
       "pmid": "26174784",
@@ -1929,6 +2307,35 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "c6e52d3bb1e4437008804437": {
+      "pmid": "27914110",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "45c853e77584793af160cd5bca9662554858c8472f75442541ea3c6d49e57d17",
+      "title": "Physical exercise for the treatment of non-ulcerated chronic venous insufficiency.",
+      "year": "2016",
+      "journal": "Cochrane Database Syst Rev",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "c6fdbb951417d5de0579ed2f": {
+      "pmid": "33894171",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "b18c4e9deeb4c800d6aa2f7048e63722b4168c60c537ec8a921e1e7bbc7b3618",
+      "title": "Polyclonal hypergammaglobulinaemia: assessment, clinical interpretation, and management.",
+      "year": "2021",
+      "journal": "Lancet Haematol",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "c8dee9f8a75263c2b0b7068b": {
       "pmid": "9933194",
       "where": "abstract",
@@ -1940,6 +2347,19 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "cac3b9636db1154ef3cea7b1": {
+      "pmid": "35679042",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "1de0c340dc050c64c7086017be1304e5d116564dc413e44a7a77b4a9f85bd35f",
+      "title": "Diagnostic Performance of the Ovarian-Adnexal Reporting and Data System (O-RADS) Ultrasound Risk Score in Women in the United States.",
+      "year": "2022",
+      "journal": "JAMA Netw Open",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "cb65d723dabba440b2b218ed": {
       "pmid": "31287527",
       "where": "abstract",
@@ -1950,6 +2370,21 @@
       "journal": "JAMA",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "cc3e4740b2c5a9fbb8c8f3e4": {
+      "pmid": "27472937",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "a5188878433c27d2095e06135726188886253dfbec30befdad2880c3fc1b1b5a",
+      "title": "Radiological appearances of corpus luteum cysts and their imaging mimics.",
+      "year": "2016",
+      "journal": "Abdom Radiol (NY)",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "checked_on": "2026-12-31"
     },
     "ccfbc8227774525cabb0685c": {
       "pmid": "31006560",
@@ -2199,6 +2634,19 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "e44eb1aa1de554bb45bba3b8": {
+      "pmid": "1831587",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "c2baa5f544a9ef352bd2fdbdfed03ca42ca9b904f2846403811bb56b66b60833",
+      "title": "Diagnostic accuracy of the resting electrocardiogram in detection and estimation of left atrial enlargement: an echocardiographic correlation in 551 patients.",
+      "year": "1991",
+      "journal": "Am Heart J",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "e4d6ab67df89e77d704d973b": {
       "pmid": "39651986",
       "where": "full_text",
@@ -2256,6 +2704,20 @@
       "journal": "Am Fam Physician",
       "publication_types": [],
       "checked_on": "2026-12-26"
+    },
+    "e9f83e71fa2f6d5e1fd8532b": {
+      "pmid": "18690280",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "9f8181508bbf587101036786176ed464a52d36036fdc1c03d0b4260f333155dc",
+      "title": "Systematic review of lumbar provocation discography in asymptomatic subjects with a meta-analysis of false-positive rates.",
+      "year": "2008",
+      "journal": "Pain Physician",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "checked_on": "2026-12-31"
     },
     "ead1f067cfb6f4893c579633": {
       "pmid": "32690622",
@@ -2347,6 +2809,19 @@
       "publication_types": [],
       "checked_on": "2026-12-26"
     },
+    "f38206d34efa511eb8db29da": {
+      "pmid": "15111841",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "510e5b4f98508973c4a81a313d080108040008439395d66ef70c8627b97ea046",
+      "title": "Iliac vein compression in an asymptomatic patient population.",
+      "year": "2004",
+      "journal": "J Vasc Surg",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "checked_on": "2026-12-31"
+    },
     "f3dade09ad30adfdc040af06": {
       "pmid": "31250563",
       "where": "abstract",
@@ -2400,6 +2875,20 @@
         "Review"
       ],
       "checked_on": "2026-12-26"
+    },
+    "f822a487cf6664fdb7bd6509": {
+      "pmid": "33894171",
+      "where": "abstract",
+      "via": "pubmed@2026-12-31",
+      "source_sha256": "b18c4e9deeb4c800d6aa2f7048e63722b4168c60c537ec8a921e1e7bbc7b3618",
+      "title": "Polyclonal hypergammaglobulinaemia: assessment, clinical interpretation, and management.",
+      "year": "2021",
+      "journal": "Lancet Haematol",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "checked_on": "2026-12-31"
     },
     "f91b6b1fbe5327b5a01715bc": {
       "pmid": "25980576",

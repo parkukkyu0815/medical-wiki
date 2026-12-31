@@ -1,0 +1,272 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Circ Cardiovasc Interv",
+    "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+    "year": "2024"
+   },
+   "id": "c1",
+   "level": "consensus",
+   "pmid": "39034930",
+   "quote": "A nonthrombotic iliac vein lesion is defined as the extrinsic compression of the iliac vein.",
+   "section": "정의",
+   "status": "verified",
+   "text": "골반의 장골정맥이 바깥에서 눌린 상태다.",
+   "via": "pubmed@2026-12-31",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Vasc Surg Venous Lymphat Disord",
+    "title": "Prevalence and predictors of radiological left common iliac vein compression in asymptomatic patients.",
+    "year": "2024"
+   },
+   "id": "c2",
+   "level": "cross_sectional",
+   "pmid": "37572778",
+   "quote": "Prevalence of venous stenosis was higher in females than males (58.1% vs 42.2%",
+   "section": "증상이 없어도 흔한 모양",
+   "status": "verified",
+   "text": "증상이 없는 1,698명의 CT에서 지름이 절반 이상 눌린 경우가 여성 58.1%, 남성 42.2%였다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Vasc Surg",
+    "title": "Iliac vein compression in an asymptomatic patient population.",
+    "year": "2004"
+   },
+   "id": "c3",
+   "level": "cross_sectional",
+   "pmid": "15111841",
+   "quote": "24% (n = 12) of patients had greater than 50% compression",
+   "section": "증상이 없어도 흔한 모양",
+   "status": "verified",
+   "text": "다른 연구의 무증상 50명에서는 24%가 절반 넘게 눌려 있었다. 재는 방법과 대상에 따라 빈도가 크게 다르다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Vasc Bras",
+    "title": "Prevalence of left iliac vein compression on computed tomography scans from a population.",
+    "year": "2020"
+   },
+   "id": "c4",
+   "level": "cross_sectional",
+   "pmid": "34178055",
+   "quote": "compression found on tomography images is not the only finding to consider when treating a patient",
+   "section": "증상이 없어도 흔한 모양",
+   "status": "verified",
+   "text": "CT에서 보이는 눌림만으로 치료를 정하지 않는다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Circ Cardiovasc Interv",
+    "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+    "year": "2024"
+   },
+   "id": "c5",
+   "level": "consensus",
+   "pmid": "39034930",
+   "quote": "NIVL typically leads to asymmetrical swelling and seldom presents with symmetrical bilateral edema.",
+   "section": "증상과의 관계",
+   "status": "verified",
+   "text": "한쪽 다리가 더 붓는 것이 보통이고 양쪽이 똑같이 붓는 일은 드물다.",
+   "via": "pubmed@2026-12-31",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Circ Cardiovasc Interv",
+    "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+    "year": "2024"
+   },
+   "id": "c6",
+   "level": "consensus",
+   "pmid": "39034930",
+   "quote": "The final diagnosis and intention to treat, however, are based on clinical evaluation and venography/IVUS.",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "최종 진단과 치료 결정은 진찰과 정맥조영술·혈관 안 초음파를 바탕으로 한다.",
+   "via": "pubmed@2026-12-31",
+   "where": "full_text"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Vasc Surg Venous Lymphat Disord",
+    "title": "Hydration attenuates incidental iliac vein stenosis detected by magnetic resonance imaging in deliberately fasted asymptomatic individuals.",
+    "year": "2026"
+   },
+   "id": "c7",
+   "level": "cohort",
+   "pmid": "42203150",
+   "quote": "In deliberately fasted individuals, intravascular hydration increased left iliac vein size and reduced the apparent degree of IVS on MRI.",
+   "section": "검사와 한계",
+   "status": "verified",
+   "text": "굶은 건강한 14명에서 수액을 맞은 뒤 심한 눌림이 줄었다. 수분 상태가 영상에 영향을 줄 수 있다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Circ Cardiovasc Interv",
+    "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+    "year": "2024"
+   },
+   "id": "c8",
+   "level": "consensus",
+   "pmid": "39034930",
+   "quote": "Prophylactic stent placement for NIVL is inappropriate in asymptomatic patients to prevent possible future venous thromboembolism events.",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "증상이 없는 사람에게 앞으로의 혈전을 막으려고 스텐트를 넣는 것은 적절하지 않다.",
+   "via": "pubmed@2026-12-31",
+   "where": "full_text"
+  },
+  {
+   "id": "c9",
+   "section": "응급 위험 신호",
+   "status": "unverified",
+   "text": "한쪽 다리가 갑자기 붓고 아프면 심부정맥혈전증을 확인하러 바로 진료받는다. 숨참이나 가슴 통증이 함께 있으면 119에 연락한다."
+  }
+ ],
+ "criteria": [],
+ "domain": "혈관",
+ "hpo": [],
+ "id": "iliac-vein-compression",
+ "kind": "disease",
+ "links": [],
+ "related": [
+  "chronic-venous-disease",
+  "deep-vein-thrombosis",
+  "venous-duplex-ultrasound",
+  "leg-swelling"
+ ],
+ "review": {
+  "last_checked": "2026-12-31",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "검사와 한계": [
+   {
+    "id": "c6",
+    "level": "consensus",
+    "pmid": "39034930",
+    "status": "verified",
+    "text": "최종 진단과 치료 결정은 진찰과 정맥조영술·혈관 안 초음파를 바탕으로 한다.",
+    "where": "full_text"
+   },
+   {
+    "id": "c7",
+    "level": "cohort",
+    "pmid": "42203150",
+    "status": "verified",
+    "text": "굶은 건강한 14명에서 수액을 맞은 뒤 심한 눌림이 줄었다. 수분 상태가 영상에 영향을 줄 수 있다.",
+    "where": "abstract"
+   }
+  ],
+  "응급 위험 신호": [
+   {
+    "id": "c9",
+    "status": "unverified",
+    "text": "한쪽 다리가 갑자기 붓고 아프면 심부정맥혈전증을 확인하러 바로 진료받는다. 숨참이나 가슴 통증이 함께 있으면 119에 연락한다."
+   }
+  ],
+  "정의": [
+   {
+    "id": "c1",
+    "level": "consensus",
+    "pmid": "39034930",
+    "status": "verified",
+    "text": "골반의 장골정맥이 바깥에서 눌린 상태다.",
+    "where": "full_text"
+   }
+  ],
+  "증상과의 관계": [
+   {
+    "id": "c5",
+    "level": "consensus",
+    "pmid": "39034930",
+    "status": "verified",
+    "text": "한쪽 다리가 더 붓는 것이 보통이고 양쪽이 똑같이 붓는 일은 드물다.",
+    "where": "full_text"
+   }
+  ],
+  "증상이 없어도 흔한 모양": [
+   {
+    "id": "c2",
+    "level": "cross_sectional",
+    "pmid": "37572778",
+    "status": "verified",
+    "text": "증상이 없는 1,698명의 CT에서 지름이 절반 이상 눌린 경우가 여성 58.1%, 남성 42.2%였다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c3",
+    "level": "cross_sectional",
+    "pmid": "15111841",
+    "status": "verified",
+    "text": "다른 연구의 무증상 50명에서는 24%가 절반 넘게 눌려 있었다. 재는 방법과 대상에 따라 빈도가 크게 다르다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c4",
+    "level": "cross_sectional",
+    "pmid": "34178055",
+    "status": "verified",
+    "text": "CT에서 보이는 눌림만으로 치료를 정하지 않는다.",
+    "where": "abstract"
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c8",
+    "level": "consensus",
+    "pmid": "39034930",
+    "status": "verified",
+    "text": "증상이 없는 사람에게 앞으로의 혈전을 막으려고 스텐트를 넣는 것은 적절하지 않다.",
+    "where": "full_text"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "혈관외과",
+   "focus": "정맥질환"
+  },
+  {
+   "dept": "영상의학과",
+   "focus": "인터벤션"
+  }
+ ],
+ "symptoms": [
+  "다리 부기",
+  "다리 무거움",
+  "다리 통증"
+ ],
+ "terms": [
+  "메이터너 증후군",
+  "장골정맥 압박",
+  "비혈전성 장골정맥 병변",
+  "May-Thurner",
+  "NIVL"
+ ],
+ "test_keys": [],
+ "title": "장골정맥 압박(메이터너 증후군)",
+ "title_en": "Iliac vein compression (May-Thurner syndrome)",
+ "version": "1"
+}

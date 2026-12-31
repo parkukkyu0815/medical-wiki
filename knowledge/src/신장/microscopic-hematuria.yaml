@@ -1,0 +1,33 @@
+id: microscopic-hematuria
+title: 현미경적 혈뇨
+title_en: Microscopic hematuria
+kind: symptom
+domain: 신장
+terms: [혈뇨, 현미경적 혈뇨, 소변 잠혈, 요잠혈, 소변 적혈구, microhematuria, hematuria]
+specialties:
+  - {dept: 비뇨의학과}
+  - {dept: 신장내과}
+version: 1
+last_checked: 2026-12-31
+related: [chronic-kidney-disease, nutcracker-phenomenon, health-checkup]
+sections:
+  정의:
+    - t: 현미경으로 본 소변에서 적혈구가 한 시야에 3개 이상일 때다.
+      p: "32698717"
+      q: "Microhematuria should be defined as ≥ 3 red blood cells per high power field on microscopic evaluation of a single specimen."
+      l: guideline
+    - 시험지의 잠혈 반응만으로는 정하지 않는다. 시험지와 현미경 결과가 어긋나면 이유를 묻는다.
+  다시 검사할 때:
+    - t: 부인과나 악성이 아닌 비뇨기 원인이 있으면 그것이 나은 뒤 소변검사를 다시 한다.
+      p: "32698717"
+      q: "clinicians should repeat urinalysis following resolution of the gynecologic or non-malignant genitourinary cause"
+      l: guideline
+    - 생리 중에는 피가 섞일 수 있으므로 검사 때 생리 여부를 알린다.
+  평가 방법:
+    - t: 비뇨기 암의 위험도에 따라 나누고 그에 맞춰 검사한다.
+      p: "32698717"
+      q: "Patients with microhematuria should be classified based on their risk of genitourinary malignancy and evaluated with a risk-based strategy."
+      l: guideline
+    - 이 지침은 2025년에 개정되었다(PMID 40013563). 초록에 세부 내용이 없어 바뀐 위험도 분류는 이 문서에서 확인하지 못했다.
+  서둘러 진료받을 때:
+    - 소변이 눈에 띄게 붉거나 핏덩이가 나오고, 소변이 막히거나, 열과 옆구리 통증이 함께 있으면 바로 진료받는다.

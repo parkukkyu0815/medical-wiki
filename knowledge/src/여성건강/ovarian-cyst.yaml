@@ -1,0 +1,33 @@
+id: ovarian-cyst
+title: 난소의 물혹(난소 낭종)
+title_en: Ovarian cyst
+kind: disease
+domain: 여성건강
+terms: [난소 낭종, 난소 물혹, 황체 낭종, 부속기 낭종, corpus luteum, adnexal cyst, O-RADS]
+specialties:
+  - {dept: 산부인과}
+version: 1
+last_checked: 2026-12-31
+related: []
+sections:
+  정상적으로 생기는 것:
+    - t: 황체 낭종은 배란 뒤 생기는 정상 구조로, 생리 주기 후반과 임신 초기에 보인다.
+      p: "27472937"
+      q: "Corpus luteum cysts are normal post-ovulatory structures seen in the ovaries through the second half of the menstrual cycle and the first trimester of pregnancy."
+      l: review
+    - t: 전형적인 모습은 1~3 cm이고 벽이 두껍고 혈관이 많다.
+      p: "27472937"
+      q: "is of a 1- to 3-cm cyst with a thick crenulated vascularized wall"
+      l: review
+  구별이 필요한 것:
+    - t: 자궁내막종, 자궁외임신, 난소 종양 등이 비슷하게 보일 때가 있다.
+      p: "27472937"
+      q: "similar imaging findings may be seen with endometrioma, ectopic pregnancy, tuboovarian abscess, red degeneration of a fibroid, and ovarian neoplasia"
+      l: review
+  초음파 분류:
+    - t: 초음파 O-RADS 2로 분류된 병변 657개 가운데 악성은 3개(0.5%)였다.
+      p: "35679042"
+      q: "The frequency of malignant neoplasm for O-RADS US 2 was 0.5% (3 of 657 lesions"
+      l: cohort
+  응급 위험 신호:
+    - 갑자기 심한 아랫배 통증, 어지럼, 식은땀이 있거나 임신 가능성이 있는데 배가 아프면 바로 응급실로 간다.

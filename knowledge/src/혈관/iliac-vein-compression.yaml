@@ -1,0 +1,53 @@
+id: iliac-vein-compression
+title: 장골정맥 압박(메이터너 증후군)
+title_en: Iliac vein compression (May-Thurner syndrome)
+kind: disease
+domain: 혈관
+terms: [메이터너 증후군, 장골정맥 압박, 비혈전성 장골정맥 병변, May-Thurner, NIVL]
+symptoms: [다리 부기, 다리 무거움, 다리 통증]
+specialties:
+  - {dept: 혈관외과, focus: 정맥질환}
+  - {dept: 영상의학과, focus: 인터벤션}
+version: 1
+last_checked: 2026-12-31
+related: [chronic-venous-disease, deep-vein-thrombosis, venous-duplex-ultrasound, leg-swelling]
+sections:
+  정의:
+    - t: 골반의 장골정맥이 바깥에서 눌린 상태다.
+      p: "39034930"
+      q: "A nonthrombotic iliac vein lesion is defined as the extrinsic compression of the iliac vein."
+      l: consensus
+  증상이 없어도 흔한 모양:
+    - t: 증상이 없는 1,698명의 CT에서 지름이 절반 이상 눌린 경우가 여성 58.1%, 남성 42.2%였다.
+      p: "37572778"
+      q: "Prevalence of venous stenosis was higher in females than males (58.1% vs 42.2%"
+      l: cross_sectional
+    - t: 다른 연구의 무증상 50명에서는 24%가 절반 넘게 눌려 있었다. 재는 방법과 대상에 따라 빈도가 크게 다르다.
+      p: "15111841"
+      q: "24% (n = 12) of patients had greater than 50% compression"
+      l: cross_sectional
+    - t: CT에서 보이는 눌림만으로 치료를 정하지 않는다.
+      p: "34178055"
+      q: "compression found on tomography images is not the only finding to consider when treating a patient"
+      l: cross_sectional
+  증상과의 관계:
+    - t: 한쪽 다리가 더 붓는 것이 보통이고 양쪽이 똑같이 붓는 일은 드물다.
+      p: "39034930"
+      q: "NIVL typically leads to asymmetrical swelling and seldom presents with symmetrical bilateral edema."
+      l: consensus
+  검사와 한계:
+    - t: 최종 진단과 치료 결정은 진찰과 정맥조영술·혈관 안 초음파를 바탕으로 한다.
+      p: "39034930"
+      q: "The final diagnosis and intention to treat, however, are based on clinical evaluation and venography/IVUS."
+      l: consensus
+    - t: 굶은 건강한 14명에서 수액을 맞은 뒤 심한 눌림이 줄었다. 수분 상태가 영상에 영향을 줄 수 있다.
+      p: "42203150"
+      q: "In deliberately fasted individuals, intravascular hydration increased left iliac vein size and reduced the apparent degree of IVS on MRI."
+      l: cohort
+  치료 원칙:
+    - t: 증상이 없는 사람에게 앞으로의 혈전을 막으려고 스텐트를 넣는 것은 적절하지 않다.
+      p: "39034930"
+      q: "Prophylactic stent placement for NIVL is inappropriate in asymptomatic patients to prevent possible future venous thromboembolism events."
+      l: consensus
+  응급 위험 신호:
+    - 한쪽 다리가 갑자기 붓고 아프면 심부정맥혈전증을 확인하러 바로 진료받는다. 숨참이나 가슴 통증이 함께 있으면 119에 연락한다.

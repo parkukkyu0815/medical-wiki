@@ -1,0 +1,29 @@
+id: nutcracker-phenomenon
+title: 왼쪽 신장 정맥 압박(호두까기 현상)
+title_en: Nutcracker phenomenon
+kind: disease
+domain: 신장
+terms: [호두까기 증후군, 호두까기 현상, 좌신정맥 압박, nutcracker syndrome, left renal vein compression]
+specialties:
+  - {dept: 신장내과}
+  - {dept: 비뇨의학과}
+version: 1
+last_checked: 2026-12-31
+related: [microscopic-hematuria]
+sections:
+  정의:
+    - 왼쪽 신장 정맥이 대동맥과 위창자간막동맥 사이에서 눌린 모양이다. 모양만 있으면 '현상', 그 때문에 증상이 있으면 '증후군'이라고 부른다.
+  증상이 없어도 흔한 모양:
+    - t: 신장 기증 예정자 99명 가운데 23명은 50~70%, 4명은 70% 넘게 좁아져 있었다.
+      p: "23674014"
+      q: "Twenty-three patients had 50% to 70% stenosis, and 4 patients had greater than 70% stenosis of the left renal vein."
+      l: cross_sectional
+    - t: 건강한 사람에게서도 CT 기준에 맞는 모양이 자주 보였다.
+      p: "32335330"
+      q: "The NCP and NCS CT criteria were present with a high frequency in healthy individuals."
+      l: cross_sectional
+  해석할 때:
+    - t: CT의 눌린 모양은 호두까기 증후군에만 나타나는 소견이 아니다.
+      p: "23674014"
+      q: "common incidental CT findings and nonspecific for the diagnosis of nutcracker syndrome"
+      l: cross_sectional

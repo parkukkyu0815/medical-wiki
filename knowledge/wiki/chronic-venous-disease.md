@@ -3,10 +3,10 @@
 <!-- 자동 생성 파일. knowledge/src의 원본을 고치고 scripts/build_index.py를 실행하세요. -->
 
 - 검토 상태: **근거 문장 대조됨(의료진 검토 없음)**
-- 마지막 근거 확인일: 2026-12-26 / 문서 판: 2
+- 마지막 근거 확인일: 2026-12-31 / 문서 판: 3
 - 같은 말·약어: 하지정맥류, 정맥류, 정맥부전, 정맥 역류, 다리 부종, 다리 무거움, varicose veins, chronic venous insufficiency, CVI
 - 관련 진료과: 혈관외과(정맥질환), 흉부외과(정맥질환)
-- 주장 10개 중 원문 문장 확인 5개, 미확인 5개
+- 주장 11개 중 원문 문장 확인 6개, 미확인 5개
 
 일반 의학 정보이며 개인에 대한 진단이나 처방이 아닙니다.
 
@@ -30,7 +30,8 @@
 
 - 오래 서 있기 피하기, 운동, 다리 올리기, 체중 감량, 압박이 보존 치료다. [c8, PMID 31150188, 종설]
 - 궤양이 없는 정맥류에서 압박스타킹이 효과적인지는 근거가 충분하지 않다. [c9, PMID 31150188, 종설]
-- 말초동맥질환이 있으면 압박스타킹이 해로울 수 있으므로 먼저 확인한다. [c10, 미확인]
+- 운동 치료의 효과를 판단하기에는 근거가 아직 부족하다. 시험이 2개, 참가자가 54명뿐이었다. [c10, PMID 27914110, 체계적 고찰]
+- 말초동맥질환이 있으면 압박스타킹이 해로울 수 있으므로 먼저 확인한다. [c11, 미확인]
 
 ## 근거 문장
 
@@ -41,6 +42,7 @@
 | c6 | [22178437](https://pubmed.ncbi.nlm.nih.gov/22178437/) | 초록 | Reflux measurements in the superficial veins were more repeatable (P < .05) when performed in the morning with the patient standing |
 | c8 | [31150188](https://pubmed.ncbi.nlm.nih.gov/31150188/) | 초록 | Conservative treatment options include external compression; lifestyle modifications, such as avoidance of prolonged standing and straining, exercise |
 | c9 | [31150188](https://pubmed.ncbi.nlm.nih.gov/31150188/) | 초록 | There is not enough evidence to determine if compression stockings are effective in the treatment of varicose veins in the absence of active or healed venous ulcers. |
+| c10 | [27914110](https://pubmed.ncbi.nlm.nih.gov/27914110/) | 초록 | There is currently insufficient evidence available to assess the efficacy of physical exercise in people with CVI. |
 
 ## 관련 문서
 
@@ -48,3 +50,5 @@
 - [venous-duplex-ultrasound](venous-duplex-ultrasound.md)
 - [leg-swelling](leg-swelling.md)
 - [peripheral-artery-disease](peripheral-artery-disease.md)
+- [iliac-vein-compression](iliac-vein-compression.md)
+- [air-plethysmography](air-plethysmography.md)

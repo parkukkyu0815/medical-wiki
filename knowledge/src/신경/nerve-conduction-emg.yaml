@@ -8,8 +8,8 @@ symptoms: [저림·감각 저하, 근력 저하]
 specialties:
   - {dept: 신경과, focus: 말초신경}
   - {dept: 재활의학과, focus: 근전도}
-version: 1
-last_checked: 2026-12-26
+version: 2
+last_checked: 2026-12-31
 related: [cervical-radiculopathy, low-back-pain, vitamin-b12-deficiency, diabetes-mellitus]
 sections:
   무엇을 보나:
@@ -23,7 +23,14 @@ sections:
       p: "39028782"
       q: "An abnormal nerve conduction study is useful for ruling in CTS, but a normal test does not necessarily exclude it"
       l: review
-    - "가는 신경(소섬유)만 다친 경우에는 신경전도검사가 정상일 수 있다."
+    - t: "소섬유신경병증은 신경전도검사가 정상인 상태에서 신경병 통증과 이상 감각, 자율신경 증상으로 나타난다."
+      p: "41670166"
+      q: "Small fiber neuropathy (SFN) presents with neuropathic pain, dysesthesia, and autonomic symptoms in the context of normal nerve conduction studies"
+      l: review
+    - t: "소섬유신경병증을 혼자서 확정할 만큼 정확한 검사는 없다."
+      p: "41670166"
+      q: "No test offers enough sensitivity or specificity to serve as a stand-alone gold standard."
+      l: review
   결과에 영향을 주는 것:
     - "손발이 차면 속도가 느리게 나온다. 증상이 생긴 직후에는 변화가 아직 안 보일 수 있다. 키, 나이, 부기도 영향을 준다."
   검사 전에 알릴 것:

@@ -110,7 +110,24 @@
    "where": "abstract"
   },
   {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Cochrane Database Syst Rev",
+    "title": "Physical exercise for the treatment of non-ulcerated chronic venous insufficiency.",
+    "year": "2016"
+   },
    "id": "c10",
+   "level": "systematic_review",
+   "pmid": "27914110",
+   "quote": "There is currently insufficient evidence available to assess the efficacy of physical exercise in people with CVI.",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "운동 치료의 효과를 판단하기에는 근거가 아직 부족하다. 시험이 2개, 참가자가 54명뿐이었다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "id": "c11",
    "section": "치료 원칙",
    "status": "unverified",
    "text": "말초동맥질환이 있으면 압박스타킹이 해로울 수 있으므로 먼저 확인한다."
@@ -126,10 +143,12 @@
   "deep-vein-thrombosis",
   "venous-duplex-ultrasound",
   "leg-swelling",
-  "peripheral-artery-disease"
+  "peripheral-artery-disease",
+  "iliac-vein-compression",
+  "air-plethysmography"
  ],
  "review": {
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "reviewer": null,
   "status": "source_checked"
  },
@@ -203,6 +222,14 @@
    },
    {
     "id": "c10",
+    "level": "systematic_review",
+    "pmid": "27914110",
+    "status": "verified",
+    "text": "운동 치료의 효과를 판단하기에는 근거가 아직 부족하다. 시험이 2개, 참가자가 54명뿐이었다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c11",
     "status": "unverified",
     "text": "말초동맥질환이 있으면 압박스타킹이 해로울 수 있으므로 먼저 확인한다."
    }
@@ -239,5 +266,5 @@
  ],
  "title": "만성 정맥질환과 하지정맥류",
  "title_en": "Chronic venous disease",
- "version": "2"
+ "version": "3"
 }

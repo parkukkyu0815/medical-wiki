@@ -1,0 +1,93 @@
+{
+ "claims": [
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Eur Radiol",
+    "title": "Diagnostic interval for non-screening patients undergoing mammography during the COVID-19 pandemic.",
+    "year": "2022"
+   },
+   "id": "c1",
+   "level": "cohort",
+   "pmid": "34143286",
+   "quote": "Incomplete—need additional imaging evaluation (and/or prior mammograms for comparison)",
+   "section": "결과의 뜻",
+   "status": "verified",
+   "text": "0은 평가가 끝나지 않았다는 뜻이다. 추가 영상이나 예전 사진과의 비교가 필요하다.",
+   "via": "pubmed@2026-12-31",
+   "where": "full_text"
+  },
+  {
+   "id": "c2",
+   "section": "결과의 뜻",
+   "status": "unverified",
+   "text": "0은 암이라는 뜻이 아니다. 추가 검사 뒤에 최종 분류를 다시 받는다."
+  },
+  {
+   "id": "c3",
+   "section": "다음에 할 일",
+   "status": "unverified",
+   "text": "결과지에 0이 적혀 있으면 추가 촬영이나 초음파를 언제 어디서 받을지 정하고, 예전 유방 영상이 있으면 가져간다."
+  }
+ ],
+ "criteria": [],
+ "domain": "영상",
+ "hpo": [],
+ "id": "mammography-bi-rads",
+ "kind": "test",
+ "links": [],
+ "related": [
+  "health-checkup"
+ ],
+ "review": {
+  "last_checked": "2026-12-31",
+  "reviewer": null,
+  "status": "draft"
+ },
+ "sections": {
+  "결과의 뜻": [
+   {
+    "id": "c1",
+    "level": "cohort",
+    "pmid": "34143286",
+    "status": "verified",
+    "text": "0은 평가가 끝나지 않았다는 뜻이다. 추가 영상이나 예전 사진과의 비교가 필요하다.",
+    "where": "full_text"
+   },
+   {
+    "id": "c2",
+    "status": "unverified",
+    "text": "0은 암이라는 뜻이 아니다. 추가 검사 뒤에 최종 분류를 다시 받는다."
+   }
+  ],
+  "다음에 할 일": [
+   {
+    "id": "c3",
+    "status": "unverified",
+    "text": "결과지에 0이 적혀 있으면 추가 촬영이나 초음파를 언제 어디서 받을지 정하고, 예전 유방 영상이 있으면 가져간다."
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "영상의학과",
+   "focus": "유방"
+  },
+  {
+   "dept": "유방외과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "유방촬영",
+  "유방암 검진",
+  "치밀유방",
+  "미세석회화",
+  "BI-RADS",
+  "mammography"
+ ],
+ "test_keys": [],
+ "title": "유방촬영 결과의 BI-RADS 분류",
+ "title_en": "BI-RADS categories in mammography",
+ "version": "1"
+}

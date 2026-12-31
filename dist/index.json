@@ -1440,18 +1440,20 @@
     "heart-failure",
     "premature-beats"
    ],
-   "version": "1",
+   "version": "2",
    "criteria": [],
    "path": "dist/docs/echocardiography.json",
    "markdown": "knowledge/wiki/echocardiography.md",
-   "sha256": "7ec2994124b66ecc4823ca822f8a378b06c9168190b45330873abb80d20da06e",
+   "sha256": "d645ad08e93cca525aa28cba345191877dceadb2669763ea5099c2e2244167a1",
    "review_status": "source_checked",
-   "last_checked": "2026-12-26",
-   "claims": 6,
-   "claims_verified": 2,
+   "last_checked": "2026-12-31",
+   "claims": 8,
+   "claims_verified": 4,
    "pmids": [
+    "1831587",
     "29272561",
-    "31171260"
+    "31171260",
+    "40079340"
    ]
   },
   {
@@ -2137,18 +2139,19 @@
     "vitamin-b12-deficiency",
     "diabetes-mellitus"
    ],
-   "version": "1",
+   "version": "2",
    "criteria": [],
    "path": "dist/docs/nerve-conduction-emg.json",
    "markdown": "knowledge/wiki/nerve-conduction-emg.md",
-   "sha256": "a837ed5c4e498a8b2735e00ae967fb1e469170f009d9956079507e7cd44bdbb9",
+   "sha256": "32c9b1d11f50b0bb4bb005ea683269972c2509d330ee5cd058c863cbda6f83df",
    "review_status": "source_checked",
-   "last_checked": "2026-12-26",
-   "claims": 6,
-   "claims_verified": 2,
+   "last_checked": "2026-12-31",
+   "claims": 7,
+   "claims_verified": 4,
    "pmids": [
     "31307609",
-    "39028782"
+    "39028782",
+    "41670166"
    ]
   },
   {
@@ -2397,6 +2400,89 @@
    ]
   },
   {
+   "id": "microscopic-hematuria",
+   "title": "현미경적 혈뇨",
+   "title_en": "Microscopic hematuria",
+   "kind": "symptom",
+   "domain": "신장",
+   "terms": [
+    "혈뇨",
+    "현미경적 혈뇨",
+    "소변 잠혈",
+    "요잠혈",
+    "소변 적혈구",
+    "microhematuria",
+    "hematuria"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "비뇨의학과"
+    },
+    {
+     "dept": "신장내과"
+    }
+   ],
+   "related": [
+    "chronic-kidney-disease",
+    "nutcracker-phenomenon",
+    "health-checkup"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/microscopic-hematuria.json",
+   "markdown": "knowledge/wiki/microscopic-hematuria.md",
+   "sha256": "ea0e0ba72a2d78224485cce1f9b4809491ed163c3f81d10007c6657530acbb2b",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-31",
+   "claims": 7,
+   "claims_verified": 3,
+   "pmids": [
+    "32698717"
+   ]
+  },
+  {
+   "id": "nutcracker-phenomenon",
+   "title": "왼쪽 신장 정맥 압박(호두까기 현상)",
+   "title_en": "Nutcracker phenomenon",
+   "kind": "disease",
+   "domain": "신장",
+   "terms": [
+    "호두까기 증후군",
+    "호두까기 현상",
+    "좌신정맥 압박",
+    "nutcracker syndrome",
+    "left renal vein compression"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "신장내과"
+    },
+    {
+     "dept": "비뇨의학과"
+    }
+   ],
+   "related": [
+    "microscopic-hematuria"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/nutcracker-phenomenon.json",
+   "markdown": "knowledge/wiki/nutcracker-phenomenon.md",
+   "sha256": "ec48ac0a17b5fc6821727a9e6ab7f98f7b96069793db63db332284bd272b2240",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-31",
+   "claims": 4,
+   "claims_verified": 3,
+   "pmids": [
+    "23674014",
+    "32335330"
+   ]
+  },
+  {
    "id": "supplement-interactions",
    "title": "영양제가 약과 검사에 주는 영향",
    "title_en": "Supplement effects on drugs and tests",
@@ -2434,6 +2520,43 @@
     "28153426",
     "37998726",
     "38613937"
+   ]
+  },
+  {
+   "id": "ovarian-cyst",
+   "title": "난소의 물혹(난소 낭종)",
+   "title_en": "Ovarian cyst",
+   "kind": "disease",
+   "domain": "여성건강",
+   "terms": [
+    "난소 낭종",
+    "난소 물혹",
+    "황체 낭종",
+    "부속기 낭종",
+    "corpus luteum",
+    "adnexal cyst",
+    "O-RADS"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "산부인과"
+    }
+   ],
+   "related": [],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/ovarian-cyst.json",
+   "markdown": "knowledge/wiki/ovarian-cyst.md",
+   "sha256": "2b8b2ead17ac81ab7d937e56f8f959f516684e33ec4dd30fd847e3d4133f2914",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-31",
+   "claims": 5,
+   "claims_verified": 4,
+   "pmids": [
+    "27472937",
+    "35679042"
    ]
   },
   {
@@ -2477,6 +2600,47 @@
    ]
   },
   {
+   "id": "mammography-bi-rads",
+   "title": "유방촬영 결과의 BI-RADS 분류",
+   "title_en": "BI-RADS categories in mammography",
+   "kind": "test",
+   "domain": "영상",
+   "terms": [
+    "유방촬영",
+    "유방암 검진",
+    "치밀유방",
+    "미세석회화",
+    "BI-RADS",
+    "mammography"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "영상의학과",
+     "focus": "유방"
+    },
+    {
+     "dept": "유방외과"
+    }
+   ],
+   "related": [
+    "health-checkup"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/mammography-bi-rads.json",
+   "markdown": "knowledge/wiki/mammography-bi-rads.md",
+   "sha256": "b0f26455ec887a6c2c95e40d2fb9afef839feb24aa6b6a06b0e706dd1d4ae150",
+   "review_status": "draft",
+   "last_checked": "2026-12-31",
+   "claims": 3,
+   "claims_verified": 1,
+   "pmids": [
+    "34143286"
+   ]
+  },
+  {
    "id": "spine-imaging",
    "title": "척추 영상검사를 읽을 때",
    "title_en": "Reading spine imaging",
@@ -2515,18 +2679,68 @@
     "cervical-radiculopathy",
     "cauda-equina-syndrome"
    ],
-   "version": "1",
+   "version": "2",
    "criteria": [],
    "path": "dist/docs/spine-imaging.json",
    "markdown": "knowledge/wiki/spine-imaging.md",
-   "sha256": "fb254a0a2d83079ffbb77b350ca6b9aa5effb6ffce2976160bfac588d4402727",
+   "sha256": "c41aa8f5ace16ea0c74c635a1ccadd66707deb74706565cb30a2a850248845fa",
    "review_status": "source_checked",
-   "last_checked": "2026-12-26",
-   "claims": 6,
-   "claims_verified": 3,
+   "last_checked": "2026-12-31",
+   "claims": 10,
+   "claims_verified": 6,
    "pmids": [
+    "18690280",
     "25430861",
-    "34322188"
+    "34322188",
+    "41141964"
+   ]
+  },
+  {
+   "id": "air-plethysmography",
+   "title": "공기용적맥파검사(APG)",
+   "title_en": "Air plethysmography",
+   "kind": "test",
+   "domain": "혈관",
+   "terms": [
+    "공기용적맥파검사",
+    "공기 혈량측정",
+    "APG",
+    "venous filling index",
+    "VFI",
+    "ejection fraction",
+    "residual volume fraction"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "다리 무거움",
+    "다리 부기"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과",
+     "focus": "정맥질환"
+    },
+    {
+     "dept": "재활의학과"
+    }
+   ],
+   "related": [
+    "chronic-venous-disease",
+    "venous-duplex-ultrasound"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/air-plethysmography.json",
+   "markdown": "knowledge/wiki/air-plethysmography.md",
+   "sha256": "3fc73cdb1bc523517ab5d4418de3a49aa055caa8ef0bc053fd426b12af6a58b7",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-31",
+   "claims": 6,
+   "claims_verified": 4,
+   "pmids": [
+    "9576079",
+    "10535722",
+    "31000064"
    ]
   },
   {
@@ -2568,20 +2782,23 @@
     "deep-vein-thrombosis",
     "venous-duplex-ultrasound",
     "leg-swelling",
-    "peripheral-artery-disease"
+    "peripheral-artery-disease",
+    "iliac-vein-compression",
+    "air-plethysmography"
    ],
-   "version": "2",
+   "version": "3",
    "criteria": [],
    "path": "dist/docs/chronic-venous-disease.json",
    "markdown": "knowledge/wiki/chronic-venous-disease.md",
-   "sha256": "3cfb3f2d823c99e60b969183b6ff9e991e25c2dfb0bd43d42f03a1412f6b1bc0",
+   "sha256": "463181aa4903ca584bef0eccaad506e2bbe9504201c0a00f8335cd7abf4f3de1",
    "review_status": "source_checked",
-   "last_checked": "2026-12-26",
-   "claims": 10,
-   "claims_verified": 5,
+   "last_checked": "2026-12-31",
+   "claims": 11,
+   "claims_verified": 6,
    "pmids": [
     "9933194",
     "22178437",
+    "27914110",
     "31150188"
    ]
   },
@@ -2636,6 +2853,58 @@
    "claims_verified": 4,
    "pmids": [
     "29399531"
+   ]
+  },
+  {
+   "id": "iliac-vein-compression",
+   "title": "장골정맥 압박(메이터너 증후군)",
+   "title_en": "Iliac vein compression (May-Thurner syndrome)",
+   "kind": "disease",
+   "domain": "혈관",
+   "terms": [
+    "메이터너 증후군",
+    "장골정맥 압박",
+    "비혈전성 장골정맥 병변",
+    "May-Thurner",
+    "NIVL"
+   ],
+   "test_keys": [],
+   "symptoms": [
+    "다리 부기",
+    "다리 무거움",
+    "다리 통증"
+   ],
+   "specialties": [
+    {
+     "dept": "혈관외과",
+     "focus": "정맥질환"
+    },
+    {
+     "dept": "영상의학과",
+     "focus": "인터벤션"
+    }
+   ],
+   "related": [
+    "chronic-venous-disease",
+    "deep-vein-thrombosis",
+    "venous-duplex-ultrasound",
+    "leg-swelling"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/iliac-vein-compression.json",
+   "markdown": "knowledge/wiki/iliac-vein-compression.md",
+   "sha256": "6bb6d31f3c3e5b70f2017d0adf89e6314453e8bf961bedc49e7a4948b590f7b5",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-31",
+   "claims": 9,
+   "claims_verified": 8,
+   "pmids": [
+    "15111841",
+    "34178055",
+    "37572778",
+    "39034930",
+    "42203150"
    ]
   },
   {
@@ -2774,19 +3043,22 @@
    ],
    "related": [
     "chronic-venous-disease",
-    "deep-vein-thrombosis"
+    "deep-vein-thrombosis",
+    "iliac-vein-compression",
+    "air-plethysmography"
    ],
-   "version": "1",
+   "version": "2",
    "criteria": [],
    "path": "dist/docs/venous-duplex-ultrasound.json",
    "markdown": "knowledge/wiki/venous-duplex-ultrasound.md",
-   "sha256": "8537c7f08e6d7534d1ffc5a433f58b9b86c7ddacf38621aafc73251e07d87026",
+   "sha256": "3162929ae48f72a12135273e42ced3918a518d0d13f5cc2b3246971bc8adf717",
    "review_status": "source_checked",
-   "last_checked": "2026-12-26",
-   "claims": 6,
-   "claims_verified": 4,
+   "last_checked": "2026-12-31",
+   "claims": 7,
+   "claims_verified": 5,
    "pmids": [
     "9933194",
+    "14560232",
     "22178437",
     "28081660"
    ]
@@ -2846,6 +3118,46 @@
     "34028001",
     "39941219",
     "41033542"
+   ]
+  },
+  {
+   "id": "polyclonal-hypergammaglobulinemia",
+   "title": "다클론성 감마글로불린 증가",
+   "title_en": "Polyclonal hypergammaglobulinemia",
+   "kind": "concept",
+   "domain": "혈액",
+   "terms": [
+    "감마글로불린 증가",
+    "다클론성 감마글로불린혈증",
+    "단백전기영동",
+    "면역고정검사",
+    "polyclonal gammopathy",
+    "SPEP"
+   ],
+   "test_keys": [],
+   "symptoms": [],
+   "specialties": [
+    {
+     "dept": "혈액내과"
+    },
+    {
+     "dept": "류마티스내과"
+    }
+   ],
+   "related": [
+    "reference-range"
+   ],
+   "version": "1",
+   "criteria": [],
+   "path": "dist/docs/polyclonal-hypergammaglobulinemia.json",
+   "markdown": "knowledge/wiki/polyclonal-hypergammaglobulinemia.md",
+   "sha256": "c6226413fedbce648dafd68b3a5fe129a29289a7ea2306031be468415a29cf5c",
+   "review_status": "source_checked",
+   "last_checked": "2026-12-31",
+   "claims": 4,
+   "claims_verified": 3,
+   "pmids": [
+    "33894171"
    ]
   },
   {
@@ -2912,9 +3224,9 @@
   "41824590"
  ],
  "counts": {
-  "docs": 59,
-  "claims": 390,
-  "claims_verified": 211,
+  "docs": 66,
+  "claims": 437,
+  "claims_verified": 246,
   "hospitals": 17,
   "doctors": 1031,
   "devices": 6,
@@ -2922,5 +3234,5 @@
   "doctors_verified": 1020,
   "devices_verified": 3
  },
- "content_sha256": "4c0bc5feff47ec06ea6f348b1a40ad04dfca2115efcc01453acb0db596e25b95"
+ "content_sha256": "9a596d8d2675fdc74d3991e7465726263dd6d434c6c88af4b26f55f0a26b32a9"
 }

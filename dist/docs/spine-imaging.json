@@ -52,19 +52,76 @@
    "where": "abstract"
   },
   {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Brain Spine",
+    "title": "Prevalence, diagnosis, and clinical significance of lumbosacral transitional vertebrae: A systematic review and narrative analysis.",
+    "year": "2025"
+   },
    "id": "c4",
+   "level": "systematic_review",
+   "pmid": "41141964",
+   "quote": "The mean prevalence of LSTV is 15.3 %, ranging from 4.5 % to 35.6 %",
+   "section": "이행성 척추",
+   "status": "verified",
+   "text": "허리와 엉치뼈 사이의 모양이 다른 이행성 척추는 평균 15.3%에서 보였고 연구마다 4.5~35.6%로 달랐다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Pain Physician",
+    "title": "Systematic review of lumbar provocation discography in asymptomatic subjects with a meta-analysis of false-positive rates.",
+    "year": "2008"
+   },
+   "id": "c5",
+   "level": "systematic_review",
+   "pmid": "18690280",
+   "quote": "Lumbar provocation discography is a controversial diagnostic test.",
+   "section": "추간판조영",
+   "status": "verified",
+   "text": "논란이 있는 검사다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Pain Physician",
+    "title": "Systematic review of lumbar provocation discography in asymptomatic subjects with a meta-analysis of false-positive rates.",
+    "year": "2008"
+   },
+   "id": "c6",
+   "level": "systematic_review",
+   "pmid": "18690280",
+   "quote": "a false-positive rate of 9.3% per patient and 6.0% per disc is obtained",
+   "section": "추간판조영",
+   "status": "verified",
+   "text": "증상이 없는 사람을 대상으로 한 연구들을 모은 분석에서 거짓 양성은 환자 9.3%, 디스크 6.0%였다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "id": "c7",
+   "section": "추간판조영",
+   "status": "unverified",
+   "text": "평소 통증이 똑같이 재현됐는지와 비교용 디스크의 결과를 함께 봐야 해석할 수 있다."
+  },
+  {
+   "id": "c8",
    "section": "해석할 때",
    "status": "unverified",
    "text": "영상에서 보이는 위치와 실제 저림·근력 저하의 위치가 맞는지가 중요하다. 판독문의 '돌출·탈출·팽윤'은 병원과 판독자에 따라 다르게 쓰일 수 있다."
   },
   {
-   "id": "c5",
+   "id": "c9",
    "section": "비교할 때",
    "status": "unverified",
    "text": "같은 부위, 같은 방식(MRI·CT, 조영 여부)인지 확인하고 새 병원에는 판독지와 영상 CD를 함께 가져간다."
   },
   {
-   "id": "c6",
+   "id": "c10",
    "section": "언제 급한가",
    "status": "unverified",
    "text": "대소변 장애, 안장 부위 감각 저하, 빠르게 진행하는 근력 저하가 있으면 영상 예약을 기다리지 말고 응급실로 간다."
@@ -82,23 +139,33 @@
   "cauda-equina-syndrome"
  ],
  "review": {
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "reviewer": null,
   "status": "source_checked"
  },
  "sections": {
   "비교할 때": [
    {
-    "id": "c5",
+    "id": "c9",
     "status": "unverified",
     "text": "같은 부위, 같은 방식(MRI·CT, 조영 여부)인지 확인하고 새 병원에는 판독지와 영상 CD를 함께 가져간다."
    }
   ],
   "언제 급한가": [
    {
-    "id": "c6",
+    "id": "c10",
     "status": "unverified",
     "text": "대소변 장애, 안장 부위 감각 저하, 빠르게 진행하는 근력 저하가 있으면 영상 예약을 기다리지 말고 응급실로 간다."
+   }
+  ],
+  "이행성 척추": [
+   {
+    "id": "c4",
+    "level": "systematic_review",
+    "pmid": "41141964",
+    "status": "verified",
+    "text": "허리와 엉치뼈 사이의 모양이 다른 이행성 척추는 평균 15.3%에서 보였고 연구마다 4.5~35.6%로 달랐다.",
+    "where": "abstract"
    }
   ],
   "증상이 없어도 흔한 소견": [
@@ -127,9 +194,32 @@
     "where": "abstract"
    }
   ],
+  "추간판조영": [
+   {
+    "id": "c5",
+    "level": "systematic_review",
+    "pmid": "18690280",
+    "status": "verified",
+    "text": "논란이 있는 검사다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c6",
+    "level": "systematic_review",
+    "pmid": "18690280",
+    "status": "verified",
+    "text": "증상이 없는 사람을 대상으로 한 연구들을 모은 분석에서 거짓 양성은 환자 9.3%, 디스크 6.0%였다.",
+    "where": "abstract"
+   },
+   {
+    "id": "c7",
+    "status": "unverified",
+    "text": "평소 통증이 똑같이 재현됐는지와 비교용 디스크의 결과를 함께 봐야 해석할 수 있다."
+   }
+  ],
   "해석할 때": [
    {
-    "id": "c4",
+    "id": "c8",
     "status": "unverified",
     "text": "영상에서 보이는 위치와 실제 저림·근력 저하의 위치가 맞는지가 중요하다. 판독문의 '돌출·탈출·팽윤'은 병원과 판독자에 따라 다르게 쓰일 수 있다."
    }
@@ -165,5 +255,5 @@
  "test_keys": [],
  "title": "척추 영상검사를 읽을 때",
  "title_en": "Reading spine imaging",
- "version": "1"
+ "version": "2"
 }

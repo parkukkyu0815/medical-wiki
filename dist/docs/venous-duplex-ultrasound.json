@@ -58,7 +58,24 @@
    "where": "abstract"
   },
   {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "J Vasc Surg",
+    "title": "Definition of venous reflux in lower-extremity veins.",
+    "year": "2003"
+   },
    "id": "c5",
+   "level": "cross_sectional",
+   "pmid": "14560232",
+   "quote": "The cutoff value for reflux in the superficial and deep calf veins is greater than 500 ms. However, the reflux cutoff value for the femoropopliteal veins should be greater than 1000 ms.",
+   "section": "역류로 보는 시간",
+   "status": "verified",
+   "text": "표재정맥과 종아리 깊은 정맥은 0.5초, 넙다리·오금정맥은 1초를 넘을 때 역류로 보자고 했다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "id": "c6",
    "section": "병원마다 결과가 다를 때",
    "status": "unverified",
    "text": "먼저 자세(선 자세·누운 자세), 유발 방법(손 압박·자동 커프·발살바), 시각, 정맥 구간, 기준 시간(예: 0.5초)이 같은지 본다. 같지 않으면 나빠졌다거나 좋아졌다고 말할 수 없다."
@@ -70,7 +87,7 @@
     "title": "What are the symptoms of varicose veins? Edinburgh vein study cross sectional population survey.",
     "year": "1999"
    },
-   "id": "c6",
+   "id": "c7",
    "level": "cross_sectional",
    "pmid": "9933194",
    "quote": "the level of agreement between the presence of symptoms and trunk varices was too low to be of clinical value",
@@ -89,10 +106,12 @@
  "links": [],
  "related": [
   "chronic-venous-disease",
-  "deep-vein-thrombosis"
+  "deep-vein-thrombosis",
+  "iliac-vein-compression",
+  "air-plethysmography"
  ],
  "review": {
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "reviewer": null,
   "status": "source_checked"
  },
@@ -132,14 +151,24 @@
   ],
   "병원마다 결과가 다를 때": [
    {
-    "id": "c5",
+    "id": "c6",
     "status": "unverified",
     "text": "먼저 자세(선 자세·누운 자세), 유발 방법(손 압박·자동 커프·발살바), 시각, 정맥 구간, 기준 시간(예: 0.5초)이 같은지 본다. 같지 않으면 나빠졌다거나 좋아졌다고 말할 수 없다."
    }
   ],
+  "역류로 보는 시간": [
+   {
+    "id": "c5",
+    "level": "cross_sectional",
+    "pmid": "14560232",
+    "status": "verified",
+    "text": "표재정맥과 종아리 깊은 정맥은 0.5초, 넙다리·오금정맥은 1초를 넘을 때 역류로 보자고 했다.",
+    "where": "abstract"
+   }
+  ],
   "증상과의 관계": [
    {
-    "id": "c6",
+    "id": "c7",
     "level": "cross_sectional",
     "pmid": "9933194",
     "status": "verified",
@@ -174,5 +203,5 @@
  ],
  "title": "정맥 역류 초음파",
  "title_en": "Venous duplex ultrasound",
- "version": "1"
+ "version": "2"
 }

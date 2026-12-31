@@ -1,0 +1,135 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "section": "정의",
+   "status": "unverified",
+   "text": "여러 종류의 항체가 함께 늘어난 상태다. 한 종류만 늘어난 단클론성 증가와는 다르며 면역고정검사로 구별한다."
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Lancet Haematol",
+    "title": "Polyclonal hypergammaglobulinaemia: assessment, clinical interpretation, and management.",
+    "year": "2021"
+   },
+   "id": "c2",
+   "level": "review",
+   "pmid": "33894171",
+   "quote": "Polyclonal hypergammaglobulinaemia is most commonly caused by liver disease, immune dysregulation, or inflammation",
+   "section": "흔한 원인",
+   "status": "verified",
+   "text": "간 질환, 면역 조절 이상, 염증이 가장 흔하다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Lancet Haematol",
+    "title": "Polyclonal hypergammaglobulinaemia: assessment, clinical interpretation, and management.",
+    "year": "2021"
+   },
+   "id": "c3",
+   "level": "review",
+   "pmid": "33894171",
+   "quote": "Measuring serum concentrations of C-reactive protein and IgG subclasses are helpful in diagnosis.",
+   "section": "도움이 되는 검사",
+   "status": "verified",
+   "text": "CRP와 IgG 종류별 농도가 진단에 도움이 된다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  },
+  {
+   "checked_on": "2026-12-31",
+   "cite": {
+    "journal": "Lancet Haematol",
+    "title": "Polyclonal hypergammaglobulinaemia: assessment, clinical interpretation, and management.",
+    "year": "2021"
+   },
+   "id": "c4",
+   "level": "review",
+   "pmid": "33894171",
+   "quote": "In most cases, managing polyclonal hypergammaglobulinaemia simply involves treating the underlying condition.",
+   "section": "치료 원칙",
+   "status": "verified",
+   "text": "대부분은 원인이 되는 병을 치료한다.",
+   "via": "pubmed@2026-12-31",
+   "where": "abstract"
+  }
+ ],
+ "criteria": [],
+ "domain": "혈액",
+ "hpo": [],
+ "id": "polyclonal-hypergammaglobulinemia",
+ "kind": "concept",
+ "links": [],
+ "related": [
+  "reference-range"
+ ],
+ "review": {
+  "last_checked": "2026-12-31",
+  "reviewer": null,
+  "status": "source_checked"
+ },
+ "sections": {
+  "도움이 되는 검사": [
+   {
+    "id": "c3",
+    "level": "review",
+    "pmid": "33894171",
+    "status": "verified",
+    "text": "CRP와 IgG 종류별 농도가 진단에 도움이 된다.",
+    "where": "abstract"
+   }
+  ],
+  "정의": [
+   {
+    "id": "c1",
+    "status": "unverified",
+    "text": "여러 종류의 항체가 함께 늘어난 상태다. 한 종류만 늘어난 단클론성 증가와는 다르며 면역고정검사로 구별한다."
+   }
+  ],
+  "치료 원칙": [
+   {
+    "id": "c4",
+    "level": "review",
+    "pmid": "33894171",
+    "status": "verified",
+    "text": "대부분은 원인이 되는 병을 치료한다.",
+    "where": "abstract"
+   }
+  ],
+  "흔한 원인": [
+   {
+    "id": "c2",
+    "level": "review",
+    "pmid": "33894171",
+    "status": "verified",
+    "text": "간 질환, 면역 조절 이상, 염증이 가장 흔하다.",
+    "where": "abstract"
+   }
+  ]
+ },
+ "specialties": [
+  {
+   "dept": "혈액내과"
+  },
+  {
+   "dept": "류마티스내과"
+  }
+ ],
+ "symptoms": [],
+ "terms": [
+  "감마글로불린 증가",
+  "다클론성 감마글로불린혈증",
+  "단백전기영동",
+  "면역고정검사",
+  "polyclonal gammopathy",
+  "SPEP"
+ ],
+ "test_keys": [],
+ "title": "다클론성 감마글로불린 증가",
+ "title_en": "Polyclonal hypergammaglobulinemia",
+ "version": "1"
+}

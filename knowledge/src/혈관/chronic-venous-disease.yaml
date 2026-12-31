@@ -9,9 +9,9 @@ test_keys: [reflux_time]
 specialties:
   - {dept: 혈관외과, focus: 정맥질환}
   - {dept: 흉부외과, focus: 정맥질환}
-version: 2
-last_checked: 2026-12-26
-related: [deep-vein-thrombosis, venous-duplex-ultrasound, leg-swelling, peripheral-artery-disease]
+version: 3
+last_checked: 2026-12-31
+related: [deep-vein-thrombosis, venous-duplex-ultrasound, leg-swelling, peripheral-artery-disease, iliac-vein-compression, air-plethysmography]
 sections:
   정의:
     - 다리 정맥의 판막이나 벽에 문제가 생겨 피가 거꾸로 흐르거나 고이는 상태를 통틀어 말한다.
@@ -41,4 +41,8 @@ sections:
       p: "31150188"
       q: "There is not enough evidence to determine if compression stockings are effective in the treatment of varicose veins in the absence of active or healed venous ulcers."
       l: review
+    - t: 운동 치료의 효과를 판단하기에는 근거가 아직 부족하다. 시험이 2개, 참가자가 54명뿐이었다.
+      p: "27914110"
+      q: "There is currently insufficient evidence available to assess the efficacy of physical exercise in people with CVI."
+      l: systematic_review
     - 말초동맥질환이 있으면 압박스타킹이 해로울 수 있으므로 먼저 확인한다.

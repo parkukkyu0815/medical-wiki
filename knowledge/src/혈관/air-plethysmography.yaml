@@ -1,0 +1,35 @@
+id: air-plethysmography
+title: 공기용적맥파검사(APG)
+title_en: Air plethysmography
+kind: test
+domain: 혈관
+terms: [공기용적맥파검사, 공기 혈량측정, APG, venous filling index, VFI, ejection fraction, residual volume fraction]
+symptoms: [다리 무거움, 다리 부기]
+specialties:
+  - {dept: 혈관외과, focus: 정맥질환}
+  - {dept: 재활의학과}
+version: 1
+last_checked: 2026-12-31
+related: [chronic-venous-disease, venous-duplex-ultrasound]
+sections:
+  무엇을 보나:
+    - 종아리에 공기주머니를 감고 자세를 바꾸거나 까치발을 하면서 다리 부피가 변하는 것을 재, 정맥 역류와 종아리 근육 펌프를 본다.
+  수치의 뜻:
+    - t: 정맥 충만 지수(VFI)는 역류를 잘 알려 준다.
+      p: "9576079"
+      q: "The VFI measured by APG is an excellent predictor of venous reflux"
+      l: cross_sectional
+    - t: 한 연구는 정상과 만성 정맥부전을 가르는 VFI 값을 2.67 mL/s로 잡았다. 기관마다 기준이 다를 수 있다.
+      p: "10535722"
+      q: "Discrimination analysis derived a VFI value of 2.67 mL/s as a cutoff point between normal limbs and limbs with CVI"
+      l: cross_sectional
+  결과의 한계:
+    - t: 박출률과 잔류 용적률은 진단에 보태 주는 것이 적었다.
+      p: "9576079"
+      q: "The ejection fraction and residual volume fraction, individually or in combination with the VFI, add little to the diagnostic value of APG"
+      l: cross_sectional
+    - t: 종아리 펌프가 실제로 고장 난 경우는 드물었다.
+      p: "31000064"
+      q: "Calf pump ejection is a powerful and plastic compensatory mechanism, and calf pump failure is rare."
+      l: cohort
+    - 까치발을 제대로 하지 못하면 박출률이 낮게 나올 수 있다. 한 번 한 값과 여러 번 한 뒤의 값이 서로 맞는지 함께 본다.

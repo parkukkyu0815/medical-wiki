@@ -9,8 +9,8 @@ specialties:
   - {dept: 영상의학과, focus: 척추}
   - {dept: 재활의학과, focus: 척추}
   - {dept: 신경외과, focus: 척추}
-version: 1
-last_checked: 2026-12-26
+version: 2
+last_checked: 2026-12-31
 related: [low-back-pain, cervical-radiculopathy, cauda-equina-syndrome]
 sections:
   증상이 없어도 흔한 소견:
@@ -26,6 +26,21 @@ sections:
       p: "34322188"
       q: "It is essential to differentiate likely natural and age-related findings from pathological abnormalities to make an accurate diagnosis"
       l: review
+  이행성 척추:
+    - t: "허리와 엉치뼈 사이의 모양이 다른 이행성 척추는 평균 15.3%에서 보였고 연구마다 4.5~35.6%로 달랐다."
+      p: "41141964"
+      q: "The mean prevalence of LSTV is 15.3 %, ranging from 4.5 % to 35.6 %"
+      l: systematic_review
+  추간판조영:
+    - t: "논란이 있는 검사다."
+      p: "18690280"
+      q: "Lumbar provocation discography is a controversial diagnostic test."
+      l: systematic_review
+    - t: "증상이 없는 사람을 대상으로 한 연구들을 모은 분석에서 거짓 양성은 환자 9.3%, 디스크 6.0%였다."
+      p: "18690280"
+      q: "a false-positive rate of 9.3% per patient and 6.0% per disc is obtained"
+      l: systematic_review
+    - "평소 통증이 똑같이 재현됐는지와 비교용 디스크의 결과를 함께 봐야 해석할 수 있다."
   해석할 때:
     - "영상에서 보이는 위치와 실제 저림·근력 저하의 위치가 맞는지가 중요하다. 판독문의 '돌출·탈출·팽윤'은 병원과 판독자에 따라 다르게 쓰일 수 있다."
   비교할 때:
