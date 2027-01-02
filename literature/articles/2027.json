@@ -1,0 +1,861 @@
+{
+  "articles": [
+    {
+      "pmid": "43245194",
+      "doi": "10.1097/MD.0000000000052096",
+      "title": "Efficacy and safety of fixed-dose S-amlodipine/telmisartan combination versus monotherapy in essential hypertension: A systematic review and meta-analysis.",
+      "journal": "Medicine (Baltimore)",
+      "published": "2026-Dec-28",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245194/",
+      "topics": [
+        "research-hypertension"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43246387",
+      "doi": "10.3389/fendo.2026.2016926",
+      "title": "Effects of GLP-1-based therapies on DXA-measured whole-body lean mass in adults with type 2 diabetes: a systematic review and meta-analysis of randomized trials.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246387/",
+      "topics": [
+        "research-diabetes"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "diabetes-mellitus",
+        "osteoporosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43246605",
+      "doi": "10.3389/fpubh.2026.1980801",
+      "title": "Beyond the cost of chronic Chagas cardiomyopathy: a systematic review of direct medical costs, care models, and methodological gaps.",
+      "journal": "Front Public Health",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246605/",
+      "topics": [
+        "research-heart-failure"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "heart-failure"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43246824",
+      "doi": "10.3389/fendo.2026.1992150",
+      "title": "Continuous glucose monitoring for diabetes management across the chronic kidney disease continuum: a scoping review.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Scoping Review",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246824/",
+      "topics": [
+        "research-chronic-kidney-disease"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "hba1c-test",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43246910",
+      "doi": "10.3389/fcimb.2026.1983171",
+      "title": "Gut microbiota alpha-diversity in patients with osteoarthritis versus controls: a systematic review and meta-analysis of observational studies.",
+      "journal": "Front Cell Infect Microbiol",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246910/",
+      "topics": [
+        "research-osteoarthritis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43249819",
+      "doi": "10.3389/fpubh.2026.2027070",
+      "title": "The effects of message framing on self-management behavior among young and middle-aged hypertensive patients: a randomized controlled trial.",
+      "journal": "Front Public Health",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249819/",
+      "topics": [
+        "research-hypertension"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43251239",
+      "doi": "10.13702/j.1000-0607.20251210",
+      "title": "[Effects of low-frequency pulsed electromagnetic fields combined with thunder fire moxibustion on muscle function and inflammatory factor levels in patients with primary osteoporosis].",
+      "journal": "Zhen Ci Yan Jiu",
+      "published": "2026-Dec-25",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "English Abstract"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Aged",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251239/",
+      "topics": [
+        "research-osteoporosis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "osteoporosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43251240",
+      "doi": "10.13702/j.1000-0607.20251218",
+      "title": "[Clinical study on transcutaneous auricular vagus nerve stimulation combined with western medicine in the treatment of Parkinson's disease with orthostatic hypotension].",
+      "journal": "Zhen Ci Yan Jiu",
+      "published": "2026-Dec-25",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "English Abstract"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Male",
+        "Female",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251240/",
+      "topics": [
+        "research-orthostatic"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "orthostatic-hypotension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43251477",
+      "doi": "10.1177/03331024261511848",
+      "title": "Eptinezumab treatment is associated with longer interictal periods and improvements in migraine-related quality of life: Post hoc analysis of the DELIVER trial.",
+      "journal": "Cephalalgia",
+      "published": "2026-Dec",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251477/",
+      "topics": [
+        "research-migraine"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "migraine"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43252314",
+      "doi": "10.55730/1300-0144.6424",
+      "title": "Effect of isokinetic exercise of the contralateral limb in patients with unilateral painful knee osteoarthritis: a randomized controlled trial.",
+      "journal": "Turk J Med Sci",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252314/",
+      "topics": [
+        "research-osteoarthritis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43253005",
+      "doi": "10.1002/pds.70579",
+      "title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
+      "journal": "Pharmacoepidemiol Drug Saf",
+      "published": "2027-Jan",
+      "publication_types": [
+        "Journal Article",
+        "Network Meta-Analysis",
+        "Systematic Review",
+        "Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253005/",
+      "topics": [
+        "research-insomnia"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "insomnia"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43253593",
+      "doi": "10.2196/109329",
+      "title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+      "journal": "J Med Internet Res",
+      "published": "2026-Dec-29",
+      "publication_types": [
+        "Journal Article",
+        "Network Meta-Analysis",
+        "Systematic Review",
+        "Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253593/",
+      "topics": [
+        "research-hypertension"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "echocardiography",
+        "hypertension"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43255511",
+      "doi": "10.3389/fendo.2026.1991922",
+      "title": "Cerebral blood flow alterations in type 2 diabetes mellitus: a systematic review and meta-analysis of perfusion MRI studies with an exploratory synthesis of neurovascular coupling.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255511/",
+      "topics": [
+        "research-diabetes"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43255552",
+      "doi": "10.3389/fendo.2026.2017233",
+      "title": "Efficacy, safety, and immunogenicity of semaglutide tablets in Indian adults with type 2 diabetes mellitus: a randomized, double-blind, active-controlled, phase 3 non-inferiority study.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III",
+        "Equivalence Trial",
+        "Clinical Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255552/",
+      "topics": [
+        "research-diabetes"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43255554",
+      "doi": "10.3389/fendo.2026.1914621",
+      "title": "Efficacy and safety of triple therapy with RAS inhibitors, SGLT2 inhibitors, and finerenone in chronic kidney disease and type 2 diabetes mellitus: a systematic review and meta-analysis.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255554/",
+      "topics": [
+        "research-diabetes",
+        "research-chronic-kidney-disease"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43256880",
+      "doi": "10.7189/jogh.16.04305",
+      "title": "School-based supplementation with iron and folic acid or multiple micronutrient tablets to address anaemia among adolescents in Burkina Faso and Zanzibar, Tanzania: a pooled analysis of two cluster-randomised trials.",
+      "journal": "J Glob Health",
+      "published": "2026-Dec-30",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Adolescent",
+        "Child",
+        "Male",
+        "Female"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256880/",
+      "topics": [
+        "research-iron-deficiency"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "iron-deficiency"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43257186",
+      "doi": "10.3791/72296",
+      "title": "A Randomized Double-Blind Trial of Huayu Xiaozhong Fumigation with Diacerein for Early-to-Mid-Stage Knee Osteoarthritis.",
+      "journal": "J Vis Exp",
+      "published": "2026-Dec-08",
+      "publication_types": [
+        "Journal Article",
+        "Video-Audio Media",
+        "Randomized Controlled Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257186/",
+      "topics": [
+        "research-osteoarthritis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43257245",
+      "doi": "10.3791/74099",
+      "title": "Nurse-Coordinated Outpatient Care with Structured Education and Checklist Support in Adults with Type 2 Diabetes Undergoing CGM and Thyroid Testing.",
+      "journal": "J Vis Exp",
+      "published": "2026-Dec-11",
+      "publication_types": [
+        "Journal Article",
+        "Video-Audio Media",
+        "Randomized Controlled Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Adult"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257245/",
+      "topics": [
+        "research-diabetes"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43257386",
+      "doi": "10.3791/75313",
+      "title": "Active Gait Retraining for Knee Adduction Moment and Pain in Adults with Knee Osteoarthritis: A Systematic Review and Meta-analysis.",
+      "journal": "J Vis Exp",
+      "published": "2026-Dec-15",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Video-Audio Media",
+        "Meta-Analysis"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257386/",
+      "topics": [
+        "research-osteoarthritis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43257833",
+      "doi": "10.1371/journal.pone.0364862",
+      "title": "Completeness of reporting in exercise interventions for osteoporosis: A systematic review using TIDieR, CERT, and SAGER guidelines.",
+      "journal": "PLoS One",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans",
+        "Female"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257833/",
+      "topics": [
+        "research-osteoporosis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "osteoporosis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43257912",
+      "doi": "10.1371/journal.pone.0365139",
+      "title": "Voltage-guided stepwise versus conventional circumferential pulmonary vein isolation in atrial fibrillation: A multicenter randomized non-inferiority trial.",
+      "journal": "PLoS One",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Equivalence Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257912/",
+      "topics": [
+        "research-atrial-fibrillation"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43258051",
+      "doi": "10.2196/109606",
+      "title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.",
+      "journal": "J Med Internet Res",
+      "published": "2026-Dec-30",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Adult",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258051/",
+      "topics": [
+        "research-insomnia"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "insomnia"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43263186",
+      "doi": "10.1302/0301-620X.109B1.BJJ-2026-0593.R1",
+      "title": "Is robotic arm-assisted knee arthroplasty cost-effective? : evidence from the RACER-Knee trial.",
+      "journal": "Bone Joint J",
+      "published": "2027-Jan-01",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Aged",
+        "Male"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263186/",
+      "topics": [
+        "research-osteoarthritis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43263792",
+      "doi": "10.1155/prm/1805442",
+      "title": "Efficacy of Hip-Knee-Ankle-Targeted Tuina for Knee Osteoarthritis: A Randomized Controlled Trial.",
+      "journal": "Pain Res Manag",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "level": "rct",
+      "population_mesh": [
+        "Humans",
+        "Female",
+        "Male",
+        "Aged"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263792/",
+      "topics": [
+        "research-osteoarthritis"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43263954",
+      "doi": "10.2519/jospt.2026.14184",
+      "title": "How Effective Is Resistance Training as a Treatment for Low Back Pain? A Systematic Review With Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "J Orthop Sports Phys Ther",
+      "published": "2027-Jan",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263954/",
+      "topics": [
+        "research-low-back-pain"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "low-back-pain"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    },
+    {
+      "pmid": "43264080",
+      "doi": "10.3389/fendo.2026.2055347",
+      "title": "Association of diabetes mellitus with mortality and hospitalization in HFpEF: a systematic review and meta-analysis.",
+      "journal": "Front Endocrinol (Lausanne)",
+      "published": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "level": "systematic_review",
+      "population_mesh": [
+        "Humans"
+      ],
+      "retracted": false,
+      "corrections": [],
+      "has_abstract": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264080/",
+      "topics": [
+        "research-heart-failure"
+      ],
+      "first_seen": "2027-01-02",
+      "docs": [
+        "diabetes-mellitus",
+        "echocardiography",
+        "heart-failure",
+        "air-plethysmography"
+      ],
+      "reviewed": false,
+      "findings": null,
+      "limitations": null,
+      "note": "내용 미검토. 제목만으로 결론을 쓰지 않는다."
+    }
+  ]
+}

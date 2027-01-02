@@ -3,7 +3,7 @@
 
 제목과 서지 정보만 모은 목록입니다. 내용을 읽기 전에는 결론을 적지 마세요.
 
-대기 403건 (앞 200건만 표시)
+대기 431건 (앞 200건만 표시)
 
 | 우선 | PMID | 제목 | 종류 | 이유 | 관련 문서 |
 |---|---|---|---|---|---|
@@ -83,6 +83,8 @@
 | 1 | [40900603](https://pubmed.ncbi.nlm.nih.gov/40900603/) | Hypothyroidism: A Review. | review | 정정 공고 | hypothyroidism |
 | 1 | [40900603](https://pubmed.ncbi.nlm.nih.gov/40900603/) | Hypothyroidism: A Review. | review | 정정 공고 | hypothyroidism |
 | 1 | [41824590](https://pubmed.ncbi.nlm.nih.gov/41824590/) | 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. | guideline | 정정 공고 | dyslipidemia |
+| 1 | [27914110](https://pubmed.ncbi.nlm.nih.gov/27914110/) | Physical exercise for the treatment of non-ulcerated chronic venous insufficiency. | systematic_review | 개정판 발표 | chronic-venous-disease |
+| 1 | [39034930](https://pubmed.ncbi.nlm.nih.gov/39034930/) | Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society. | consensus | 정정 공고 | iliac-vein-compression |
 | 2 | [42766240](https://pubmed.ncbi.nlm.nih.gov/42766240/) | Utility and best practices for clinical diagnostic testing of the autonomic nervous system: A Consensus Statement Endorsed by the American Autonomic Society and the American Association of Neuromuscular & Electrodiagnostic Medicine. | review | 새 근거 |  |
 | 2 | [43046868](https://pubmed.ncbi.nlm.nih.gov/43046868/) | Evaluation of the European Society of Cardiology guideline-based risk stratification of syncope patients in the emergency department: a post hoc analysis of the SYNERGY trial. | unknown | 새 근거 | atrial-fibrillation, vasovagal-syncope |
 | 2 | [43008539](https://pubmed.ncbi.nlm.nih.gov/43008539/) | Autonomic syncope admissions: Evaluation of current practice and application of the ESC guideline on syncope. | unknown | 새 근거 | vasovagal-syncope, orthostatic-hypotension |
@@ -205,5 +207,3 @@
 | 2 | [43188052](https://pubmed.ncbi.nlm.nih.gov/43188052/) | Low-dose combination antihypertensive therapy versus standard therapy in adults with hypertension: a systematic review and meta-analysis of randomized controlled trials. | systematic_review | 새 근거 | hypertension |
 | 2 | [43182493](https://pubmed.ncbi.nlm.nih.gov/43182493/) | Effects of Tai Chi and high-intensity interval training on blood pressure control: a systematic review and meta-analysis. | systematic_review | 새 근거 |  |
 | 2 | [43175065](https://pubmed.ncbi.nlm.nih.gov/43175065/) | Synthesising Evidence on the Relationship Between Genetics, Diet and Blood Pressure: A Systematic Review of Observational and Intervention Studies. | systematic_review | 새 근거 | hypertension |
-| 2 | [43172302](https://pubmed.ncbi.nlm.nih.gov/43172302/) | Hypertensive choroidopathy and ocular manifestations: A systematic review of case reports on clinical presentation, imaging, pathophysiology, and management. | systematic_review | 새 근거 | hypertension |
-| 2 | [43171616](https://pubmed.ncbi.nlm.nih.gov/43171616/) | Beyond Blood Pressure: A Systematic Review of the Effects of Antihypertensive Drug Classes on Endothelial-Related Outcomes and Arterial Stiffness in Adults with Hypertension. | systematic_review | 새 근거 | hypertension |

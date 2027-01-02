@@ -5548,6 +5548,402 @@
       "priority": 1,
       "found_on": "2026-12-26",
       "status": "open"
+    },
+    {
+      "key": "43251240:새 근거",
+      "pmid": "43251240",
+      "title": "[Clinical study on transcutaneous auricular vagus nerve stimulation combined with western medicine in the treatment of Parkinson's disease with orthostatic hypotension].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251240/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "orthostatic-hypotension"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43257912:새 근거",
+      "pmid": "43257912",
+      "title": "Voltage-guided stepwise versus conventional circumferential pulmonary vein isolation in atrial fibrillation: A multicenter randomized non-inferiority trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257912/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "atrial-fibrillation"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43253593:새 근거",
+      "pmid": "43253593",
+      "title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253593/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "echocardiography",
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43249819:새 근거",
+      "pmid": "43249819",
+      "title": "The effects of message framing on self-management behavior among young and middle-aged hypertensive patients: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249819/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43245194:새 근거",
+      "pmid": "43245194",
+      "title": "Efficacy and safety of fixed-dose S-amlodipine/telmisartan combination versus monotherapy in essential hypertension: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245194/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hypertension"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43264080:새 근거",
+      "pmid": "43264080",
+      "title": "Association of diabetes mellitus with mortality and hospitalization in HFpEF: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264080/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "echocardiography",
+        "heart-failure",
+        "air-plethysmography"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43246605:새 근거",
+      "pmid": "43246605",
+      "title": "Beyond the cost of chronic Chagas cardiomyopathy: a systematic review of direct medical costs, care models, and methodological gaps.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246605/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "heart-failure"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43251477:새 근거",
+      "pmid": "43251477",
+      "title": "Eptinezumab treatment is associated with longer interictal periods and improvements in migraine-related quality of life: Post hoc analysis of the DELIVER trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251477/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "migraine"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43258051:새 근거",
+      "pmid": "43258051",
+      "title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258051/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43253005:새 근거",
+      "pmid": "43253005",
+      "title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253005/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "insomnia"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43263954:새 근거",
+      "pmid": "43263954",
+      "title": "How Effective Is Resistance Training as a Treatment for Low Back Pain? A Systematic Review With Meta-Analysis of Randomized Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263954/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "low-back-pain"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43263792:새 근거",
+      "pmid": "43263792",
+      "title": "Efficacy of Hip-Knee-Ankle-Targeted Tuina for Knee Osteoarthritis: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263792/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43263186:새 근거",
+      "pmid": "43263186",
+      "title": "Is robotic arm-assisted knee arthroplasty cost-effective? : evidence from the RACER-Knee trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263186/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43257386:새 근거",
+      "pmid": "43257386",
+      "title": "Active Gait Retraining for Knee Adduction Moment and Pain in Adults with Knee Osteoarthritis: A Systematic Review and Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257386/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43257186:새 근거",
+      "pmid": "43257186",
+      "title": "A Randomized Double-Blind Trial of Huayu Xiaozhong Fumigation with Diacerein for Early-to-Mid-Stage Knee Osteoarthritis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257186/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43252314:새 근거",
+      "pmid": "43252314",
+      "title": "Effect of isokinetic exercise of the contralateral limb in patients with unilateral painful knee osteoarthritis: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252314/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "knee-osteoarthritis"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43246910:새 근거",
+      "pmid": "43246910",
+      "title": "Gut microbiota alpha-diversity in patients with osteoarthritis versus controls: a systematic review and meta-analysis of observational studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246910/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43257245:새 근거",
+      "pmid": "43257245",
+      "title": "Nurse-Coordinated Outpatient Care with Structured Education and Checklist Support in Adults with Type 2 Diabetes Undergoing CGM and Thyroid Testing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257245/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43255554:새 근거",
+      "pmid": "43255554",
+      "title": "Efficacy and safety of triple therapy with RAS inhibitors, SGLT2 inhibitors, and finerenone in chronic kidney disease and type 2 diabetes mellitus: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255554/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43255552:새 근거",
+      "pmid": "43255552",
+      "title": "Efficacy, safety, and immunogenicity of semaglutide tablets in Indian adults with type 2 diabetes mellitus: a randomized, double-blind, active-controlled, phase 3 non-inferiority study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255552/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43255511:새 근거",
+      "pmid": "43255511",
+      "title": "Cerebral blood flow alterations in type 2 diabetes mellitus: a systematic review and meta-analysis of perfusion MRI studies with an exploratory synthesis of neurovascular coupling.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255511/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43246387:새 근거",
+      "pmid": "43246387",
+      "title": "Effects of GLP-1-based therapies on DXA-measured whole-body lean mass in adults with type 2 diabetes: a systematic review and meta-analysis of randomized trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246387/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "diabetes-mellitus",
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43257833:새 근거",
+      "pmid": "43257833",
+      "title": "Completeness of reporting in exercise interventions for osteoporosis: A systematic review using TIDieR, CERT, and SAGER guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257833/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43251239:새 근거",
+      "pmid": "43251239",
+      "title": "[Effects of low-frequency pulsed electromagnetic fields combined with thunder fire moxibustion on muscle function and inflammatory factor levels in patients with primary osteoporosis].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251239/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "osteoporosis"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43246824:새 근거",
+      "pmid": "43246824",
+      "title": "Continuous glucose monitoring for diabetes management across the chronic kidney disease continuum: a scoping review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246824/",
+      "level": "systematic_review",
+      "reason": "새 근거",
+      "docs": [
+        "hba1c-test",
+        "chronic-kidney-disease"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "43256880:새 근거",
+      "pmid": "43256880",
+      "title": "School-based supplementation with iron and folic acid or multiple micronutrient tablets to address anaemia among adolescents in Burkina Faso and Zanzibar, Tanzania: a pooled analysis of two cluster-randomised trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256880/",
+      "level": "rct",
+      "reason": "새 근거",
+      "docs": [
+        "iron-deficiency"
+      ],
+      "priority": 2,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "27914110:UpdateIn:37314059",
+      "pmid": "27914110",
+      "title": "Physical exercise for the treatment of non-ulcerated chronic venous insufficiency.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27914110/",
+      "level": "systematic_review",
+      "reason": "개정판 발표",
+      "docs": [
+        "chronic-venous-disease"
+      ],
+      "priority": 1,
+      "found_on": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "key": "39034930:ErratumIn:39189881",
+      "pmid": "39034930",
+      "title": "Consensus Statement on the Management of Nonthrombotic Iliac Vein Lesions From the VIVA Foundation, the American Venous Forum, and the American Vein and Lymphatic Society.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39034930/",
+      "level": "consensus",
+      "reason": "정정 공고",
+      "docs": [
+        "iliac-vein-compression"
+      ],
+      "priority": 1,
+      "found_on": "2027-01-02",
+      "status": "open"
     }
   ]
 }

@@ -3214,10 +3214,12 @@
  },
  "retracted_pmids": [],
  "corrected_pmids": [
+  "27914110",
   "29509871",
   "32749493",
   "36049498",
   "38828931",
+  "39034930",
   "39885176",
   "40526155",
   "40900603",
@@ -3234,5 +3236,5 @@
   "doctors_verified": 1020,
   "devices_verified": 3
  },
- "content_sha256": "9a596d8d2675fdc74d3991e7465726263dd6d434c6c88af4b26f55f0a26b32a9"
+ "content_sha256": "cd0e3b3b6bc507877e476de42e2c48627141e5301255ab751ba2ffede9ac25a5"
 }

@@ -161,169 +161,169 @@
       "last_found": 14
     },
     "research-orthostatic": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
       ],
       "last_found": 1
     },
     "research-syncope": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
       ],
       "last_found": 0
     },
     "research-atrial-fibrillation": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
       ],
-      "last_found": 20
+      "last_found": 1
     },
     "research-hypertension": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 32
-    },
-    "research-heart-failure": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 21
-    },
-    "research-dyslipidemia": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 12
-    },
-    "research-venous-disease": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
       ],
       "last_found": 3
     },
-    "research-venous-thromboembolism": {
-      "last_success": "2026-12-26",
+    "research-heart-failure": {
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 2
+    },
+    "research-dyslipidemia": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 0
+    },
+    "research-venous-disease": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 0
+    },
+    "research-venous-thromboembolism": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 0
+    },
+    "research-migraine": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 1
+    },
+    "research-restless-legs": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 0
+    },
+    "research-sleep-apnea": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 0
+    },
+    "research-insomnia": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 2
+    },
+    "research-low-back-pain": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 1
+    },
+    "research-osteoarthritis": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
       ],
       "last_found": 6
     },
-    "research-migraine": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 10
-    },
-    "research-restless-legs": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 1
-    },
-    "research-sleep-apnea": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 3
-    },
-    "research-insomnia": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 13
-    },
-    "research-low-back-pain": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 23
-    },
-    "research-osteoarthritis": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 11
-    },
     "research-diabetes": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
       ],
-      "last_found": 55
+      "last_found": 5
     },
     "research-thyroid": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 0
+    },
+    "research-osteoporosis": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
+      ],
+      "last_found": 2
+    },
+    "research-chronic-kidney-disease": {
+      "last_success": "2027-01-02",
+      "last_window": [
+        "2026-12-23",
+        "2027-01-02"
       ],
       "last_found": 1
     },
-    "research-osteoporosis": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 8
-    },
-    "research-chronic-kidney-disease": {
-      "last_success": "2026-12-26",
-      "last_window": [
-        "2026-11-26",
-        "2026-12-26"
-      ],
-      "last_found": 15
-    },
     "research-iron-deficiency": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
       ],
       "last_found": 1
     },
     "research-screening": {
-      "last_success": "2026-12-26",
+      "last_success": "2027-01-02",
       "last_window": [
-        "2026-11-26",
-        "2026-12-26"
+        "2026-12-23",
+        "2027-01-02"
       ],
-      "last_found": 7
+      "last_found": 0
     }
   },
   "retraction_check": {
-    "at": "2026-12-27T22:52:03Z",
-    "checked": 426,
+    "at": "2027-01-02T00:56:15Z",
+    "checked": 474,
     "not_returned": 0
   }
 }
